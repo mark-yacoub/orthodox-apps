@@ -1,0 +1,133 @@
+# =============================================================================
+#  Ethiopian & Eritrean apps  (Ethiopian & Eritrean Orthodox Tewahedo Churches)
+# =============================================================================
+#  Made an app, website, or API from this tradition? Add it at the END of this
+#  file and open a pull request. Copy a block from apps/_TEMPLATE.toml, which
+#  documents every field. Ratings, download counts, icons, and screenshots are
+#  pulled from the App Store / Google Play automatically.
+# =============================================================================
+
+[tradition]
+name   = "Ethiopian & Eritrean"
+family = "oriental"   # oriental | eastern
+color  = "#34D399"
+
+
+[[app]]
+id          = "tewahedo-app"
+title       = "Tewahedo"
+subtitle    = "Bahire Hasab Calendar, Gitsawe & Liturgical Prayers"
+developer   = "Mahibere Kidusan (EOTC)"
+audience    = "tradition"
+categories  = ["liturgy", "calendar"]
+description = "Official Mahibere Kidusan app integrating the traditional Bahire Hasab calendar calculator, daily Gitsawe readings, Wudase Mariam prayers, and church directory."
+features    = ["Bahire Hasab automated feast and fast calculations", "Gitsawe daily lectionary guide", "Wudase Mariam and canonical prayer books", "Church locator and directory"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/tewahedo/id720274202"
+android = "https://play.google.com/store/apps/details?id=com.MkUs.tewahedo"
+web     = "https://eotcmk.org/e/"
+
+
+[[app]]
+id          = "mezgebe-haymanot"
+title       = "Mezgebe Haymanot"
+subtitle    = "Ethiopian & Eritrean Orthodox Tewahedo Prayer Book & Hymnals"
+developer   = "Biranna Tech (Getahun Ayalew)"
+audience    = "tradition"
+categories  = ["liturgy", "hymns"]
+description = "The largest mobile collection of Ethiopian Orthodox Tewahedo Church spiritual texts, Ge'ez prayers, Wudase Mariam, Melka Michael, and liturgical hymnals in Ge'ez, Amharic, Tigrinya, and English."
+features    = ["Complete Ge'ez script typography and translations", "Wudase Mariam, Yaredic Zema hymnals, and Melka saints", "Full offline access with customizable reading themes", "Multi-lingual side-by-side text display"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/mezgebe-haymanot/id1490688435"
+android = "https://play.google.com/store/apps/details?id=org.goranda.mezgebehaymanotpro"
+
+
+[[app]]
+id          = "beta-masaheft"
+title       = "Beta maṣāḥəft DTS API"
+subtitle    = "Ethiopic Manuscripts & Ge'ez Text Retrieval API"
+developer   = "University of Hamburg"
+audience    = "orthodox"
+categories  = ["developer"]
+api         = true
+since       = 2016
+description = "Distributed Text Services (DTS) compliant RESTful API enabling programmatic catalog navigation and TEI XML document retrieval for the vast corpus of Classical Ethiopic (Ge'ez) manuscripts."
+features    = ["DTS Collections, Navigation, and Document endpoints", "Direct retrieval of Ethiopic homilies, prayers, and manuscripts", "TEI XML and JSON-LD standards", "Academic digital humanities research infrastructure"]
+tech_stack  = ["DTS", "JSON-LD", "TEI XML", "eXist-db", "Ge'ez"]
+
+[app.links]
+web    = "https://betamasaheft.eu/"
+github = "https://github.com/BetaMasaheft"
+docs   = "https://betamasaheft.eu/api/dts"
+
+
+[[app]]
+id          = "ethiopian-bible-geezapps"
+title       = "Ethiopian Bible"
+subtitle    = "Complete Ethiopian Orthodox Tewahedo Bible with 81 Books"
+developer   = "GeezApps"
+audience    = "tradition"
+categories  = ["scripture"]
+description = "Complete Ethiopian Orthodox Tewahedo Bible containing all 81 canonical books in Amharic alongside English (KJV), Tigrinya, and Afaan Oromoo translations, featuring the Book of Enoch, Jubilees, Meqabyan, and liturgical fast tracker."
+features    = ["Complete 81 books of the Ethiopian Orthodox Biblical Canon in Amharic", "Deuterocanonical texts including 1 Enoch, Jubilees, and 1-3 Meqabyan", "Side-by-side parallel reading across Amharic, English (KJV), Tigrinya, and Afaan Oromoo", "Integrated Ethiopian (Ge'ez) calendar, feast days, and fasting tracker", "Full-text offline search, custom bookmarks, highlights, and reading plans"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/bible-ethiopian/id6754571086"
+android = "https://play.google.com/store/apps/details?id=com.geezapps.ethiopianbible"
+web     = "https://ethiopianbible.geezapps.com/"
+
+
+[[app]]
+id          = "tewahedo-orthodox"
+title       = "Tewahedo Orthodox"
+subtitle    = "Ethiopian Orthodox Qeddase Liturgy, Prayers & Church Directory"
+developer   = "BEREKET NIGUSSIE"
+audience    = "tradition"
+categories  = ["liturgy"]
+description = "Comprehensive multilingual Qeddase companion and directory for the Ethiopian and Eritrean Orthodox Tewahedo Church, featuring the complete Divine Liturgy in Ge'ez, transliteration, and English, alongside canonical prayer texts and a global parish directory."
+features    = ["Complete Ethiopian Orthodox Divine Liturgy (Qeddase) in Ge'ez script, phonetics, and English translation", "Daily assigned services, today's liturgy selector, and seasonal Paschal/Easter texts", "Global directory of canonical Tewahedo parishes and monasteries with local service hours", "Traditional Ethiopian Bahire Hasab calendar integration with Ge'ez numerals", "Offline access for liturgical services and bookmarking for favorite prayers"]
+
+[app.links]
+ios = "https://apps.apple.com/app/tewahedo-orthodox/id6762590237"
+web = "https://tewahedoresources.com"
+
+
+[[app]]
+id          = "gitsawe"
+title       = "Gitsawe"
+subtitle    = "EOTC Lectionary, Sinksar & Liturgical Calendar"
+developer   = "Kemekol"
+audience    = "tradition"
+categories  = ["calendar"]
+description = "Comprehensive spiritual companion for the Ethiopian Orthodox Tewahedo Church (EOTC) delivering daily Gitsawe lectionary readings, Synaxarium (Senkesar) commemorations, Divine Liturgy (Kidase) anaphora guides, and fasting calendar."
+features    = ["Daily Gitsawe lectionary (Pauline Epistles, Acts, Psalms, and Gospels)", "Synaxarium (Senkesar) daily commemorations of saints and martyrs", "Divine Liturgy (Kidase) guide with daily appointed Anaphoras (Akote'te Qurban)", "Ethiopian liturgical calendar with fasts, feasts, and holy days", "Daily canonical prayers collection"]
+screenshots = [
+  "https://play-lh.googleusercontent.com/ZP8OVX0cZPt_Qu5_gbYjQa-o_RxKl0JlUtNXOksFk2bvRpoR0URcNIVymztPWP3a0H1OEaDXNEm32TvyW0TjQg=w720-h1280",
+  "https://play-lh.googleusercontent.com/NTfNno_SQbb6qxyIqW00DrN1r6abTnCUUdTwezArIY81MG5_ONGKrOxHMyeuSMuhD1GyJN3lxwr1RjRcVwndAQ=w720-h1280",
+  "https://play-lh.googleusercontent.com/-WoYkSBVVmgngNS8miniLrOzyoqFXqy_wA1RAN_UQJpvO36FS33j79T1Wri6xEjEwnXGUf6z9LI4cT6GR1N_Dw=w720-h1280",
+  "https://play-lh.googleusercontent.com/tqWt3KB2MCjoF6fmXDORJiJJE9j5rPOuiASKZyvol9d3x_B6LO4OkUZbL2MvyiySU_MORkO6k3djfHqCErrHYZw=w720-h1280",
+  "https://play-lh.googleusercontent.com/8V-dB6bkrhXGgD3-R7tl8bgBp7vRt1u7jDcNK_RFkjCbQiJOztoXQ6jinxZ1SM8dhrBk1QJv58AJbF0qEpDI=w720-h1280",
+  "https://play-lh.googleusercontent.com/DTM9OcQaoxkTgrMkyDhERDVAmDQn9-iLOljCTkAt81l7zjMMDPgzxVvtDSfQMUZdwUvZzzBFbv8We9kaCqtOQQ=w720-h1280",
+]
+icon        = "https://play-lh.googleusercontent.com/txdGlyefKVk5YBgP7SelAdyo5KPYLgst9HhZrK79r3Lco2dMNFoO3krJCM3GWUPhGWWp9kOMlt-OCqT5BhN-jw=s512"
+
+[app.links]
+android = "https://play.google.com/store/apps/details?id=com.kemekol.gitsawe"
+
+
+[[app]]
+id          = "bete-tselot"
+title       = "Bete Tselot"
+subtitle    = "Ethiopian Orthodox Prayer Book, Wudase Mariam & Liturgical Chants"
+developer   = "Kidus Abebe"
+audience    = "tradition"
+categories  = ["liturgy", "hymns"]
+description = "Comprehensive Ethiopian Orthodox Tewahedo daily prayer companion featuring complete text and audio liturgical chants for Wudase Mariam, Yezewetir Tselot, Melka Kidusan, and Anqetse Birhan in Ge'ez, Amharic, Tigrinya, English, and Afaan Oromo."
+features    = ["Complete Wudase Mariam (Praises of Mary) weekly cycle", "Yezewetir Tselot (Daily Prayers) and Liturgical Kidase guidance", "Melka Kidusan and Saint intercessory prayers", "Five-language text support: Ge'ez, Amharic, Tigrinya, English, and Afaan Oromo", "100% ad-free offline prayer book"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/bete-tselot/id451350221"
+android = "https://play.google.com/store/apps/details?id=com.kiduel.bete_tselot"
+web     = "https://betetselot.org/"

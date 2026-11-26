@@ -1,0 +1,120 @@
+# =============================================================================
+#  Armenian apps  (Armenian Apostolic Church)
+# =============================================================================
+#  Made an app, website, or API from this tradition? Add it at the END of this
+#  file and open a pull request. Copy a block from apps/_TEMPLATE.toml, which
+#  documents every field. Ratings, download counts, icons, and screenshots are
+#  pulled from the App Store / Google Play automatically.
+# =============================================================================
+
+[tradition]
+name   = "Armenian"
+family = "oriental"   # oriental | eastern
+color  = "#FB923C"
+
+
+[[app]]
+id          = "daily-worship-armenian"
+title       = "Daily Worship (Armenian)"
+subtitle    = "Armenian Apostolic Church Liturgical Calendar & Book of Hours"
+developer   = "Tigran Khachatryan"
+audience    = "tradition"
+categories  = ["liturgy", "calendar"]
+description = "Primary liturgical resource for the Armenian Apostolic Church, featuring the Armenian liturgical calendar, daily Scripture readings, and the Zhamagirk (Book of Hours) for the nine canonical daily services."
+features    = ["Armenian Apostolic Zhamagirk (Book of Hours)", "Daily scripture lectionary and feast commemorations", "Classical Armenian (Grabar) hours, with modern Armenian, English, and Russian texts", "Explanations of fast days, major feasts, and each Hour, plus prayers of St. Nerses"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/daily-worship/id492407486"
+android = "https://play.google.com/store/apps/details?id=com.application.daily_worship.activity"
+
+
+[[app]]
+id          = "fast-and-pray"
+title       = "Fast & Pray"
+subtitle    = "Armenian Apostolic Spiritual Calendar & Fasting Companion"
+developer   = "Fr. Mesrop Ash / Fast & Pray Team"
+audience    = "tradition"
+categories  = ["calendar"]
+description = "Personal spiritual practice companion tracking Armenian Apostolic fasting seasons, daily prayer rules, scripture readings, and charitable milestones."
+features    = ["Armenian fasting season notifications and tracker", "Daily scripture and meditation guides", "Prayer rule companion and spiritual progress journal", "Modern clean UI"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/fast-pray/id6739975074"
+android = "https://play.google.com/store/apps/details?id=com.stjohn.bahk"
+web     = "https://fastandpray.app"
+
+
+[[app]]
+id          = "vemkar"
+title       = "Vemkar"
+subtitle    = "Armenian Apostolic Sermons, Liturgical Podcasts & Daily Lectionary"
+developer   = "Eastern Diocese of the Armenian Church of America"
+audience    = "tradition"
+categories  = ["sermons", "liturgy"]
+description = "Official digital ministry and educational platform of the Eastern Diocese of the Armenian Church of America. Vemkar (meaning consecrated altar stone) provides Armenian sermons, daily Scripture lectionary, liturgical podcast series, sacred music, and parish connectivity."
+features    = ["Vemkar Topical Series, video lectures, and spiritual podcasts", "Daily Scripture readings and feast commemorations of the Armenian Church", "Armenian spiritual, liturgical, and sacred choral music streaming", "Prayer requests and parish directory connection"]
+
+[app.links]
+ios = "https://apps.apple.com/app/vemkar/id421691043"
+web = "https://vemkar.us/"
+
+
+[[app]]
+id          = "kiraki-armenian"
+title       = "Kiraki (Կիրակի)"
+subtitle    = "Armenian Church Liturgical Companion, Giragatsouyts & Music Scores"
+developer   = "Sacred Music Council of the Armenian Church"
+audience    = "tradition"
+categories  = ["liturgy", "hymns"]
+description = "Official liturgical and musical companion by the Sacred Music Council of the Eastern Diocese of the Armenian Church of America, providing weekly Giragatsouyts lectionary readings, liturgical music scores, and choir audio tutorials for every Sunday Badarak."
+features    = ["Giragatsouyts liturgical calendar and Sunday lectionary readings", "Full music scores and notation for Sunday Divine Liturgy variables", "Audio recordings and tutorials for choir directors and singers", "Pew book texts with Classical Armenian, transliteration, and English"]
+
+[app.links]
+ios = "https://apps.apple.com/app/kiraki/id1437006900"
+web = "https://armenianchurchmusic.org/resources/kiraki-mobile-app"
+
+
+[[app]]
+id          = "khachkar"
+title       = "Khachkar"
+subtitle    = "Armenian Apostolic Bible, Badarak Liturgy & Prayer Companion"
+developer   = "Eduard Ohanian"
+audience    = "tradition"
+categories  = ["scripture", "liturgy"]
+description = "Comprehensive Armenian Apostolic companion featuring the complete Old and New Testament across Armenian, English, Dutch, German, and Russian, the full Badarak (Divine Liturgy) with phonetic pronunciation, the 'Havadov Khostovanim' prayer cycle, liturgical fasting calendar, and church directory."
+features    = ["5-language Bible (Armenian, English, Dutch, German, Russian) with 365-day reading plan", "Complete Badarak (Divine Liturgy) with Armenian phonetic pronunciation", "Havadov Khostovanim 24-hour prayer cycle across 5 languages", "Armenian Apostolic liturgical calendar and 10 fasting periods countdown", "Armenian saints, monasteries directory, and church parish locator", "Fully offline with complete privacy protection and zero tracking"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/khachkar/id6793219581"
+android = "https://play.google.com/store/apps/details?id=com.khachkar.khachkar"
+web     = "https://khachkarapp.com"
+
+
+[[app]]
+id          = "armchurch"
+title       = "ArmChurch"
+subtitle    = "Armenian Apostolic Church Guide, Feasts & Directory"
+developer   = "Esterox LLC"
+audience    = "tradition"
+categories  = ["calendar"]
+description = "Official Armenian Apostolic Church guide platform connecting clergy and believers with feast calendars, church directories, clergy profiles, ritual information, and daily prayer guidance."
+features    = ["Comprehensive Armenian liturgical feast calendar with descriptions & notifications", "Interactive church locator with navigation map and parish history", "Priest directory with clergy biographies and parish contacts", "Guidance on canonical church rituals and service appointments", "Occasional and daily prayer collections"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/armchurch/id6443700675"
+android = "https://play.google.com/store/apps/details?id=armchurch.esterox.am"
+
+
+[[app]]
+id          = "armenian-church-music-archive"
+title       = "Armenian Church Music Archive"
+subtitle    = "Sacred Music Library, Liturgical Scores & Audio Chant Archive"
+developer   = "Sacred Music Council of the Armenian Church Eastern Diocese"
+audience    = "tradition"
+categories  = ["hymns"]
+since       = 2017
+description = "Comprehensive digital library preserving Armenian Church sacred music traditions, providing choral sheet music scores, audio chant recordings, Divine Liturgy (Soorp Badarak) arrangements, and choir educational resources."
+features    = ["e-Sharagan digital library of Armenian liturgical scores and sheet music", "Audio chant recordings covering Sunday Divine Liturgy (Soorp Badarak)", "Hymns and kanons for Daily Hours (Night, Morning, Sunrise, Evening, and Peace)", "Feast day hymnography including Great Lent, Holy Week, Nativity, and Assumption", "Educational resources, choir director guides, and liturgical pronunciation tutorials"]
+
+[app.links]
+web = "https://armenianchurchmusic.org/"

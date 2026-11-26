@@ -1,0 +1,50 @@
+{
+  "families": [
+    {
+      "id": "oriental",
+      "name": "Oriental Orthodox"
+    },
+    {
+      "id": "eastern",
+      "name": "Eastern Orthodox"
+    }
+  ],
+  "traditions": [
+    {
+      "id": "armenian",
+      "name": "Armenian",
+      "family": "oriental",
+      "color": "#FB923C"
+    },
+    {
+      "id": "coptic",
+      "name": "Coptic",
+      "family": "oriental",
+      "color": "#38BDF8"
+    },
+    {
+      "id": "ethiopian",
+      "name": "Ethiopian & Eritrean",
+      "family": "oriental",
+      "color": "#34D399"
+    },
+    {
+      "id": "syriac",
+      "name": "Syriac",
+      "family": "oriental",
+      "color": "#F472B6"
+    },
+    {
+      "id": "greek",
+      "name": "Greek / Byzantine",
+      "family": "eastern",
+      "color": "#60A5FA"
+    },
+    {
+      "id": "slavic",
+      "name": "Slavic / Russian",
+      "family": "eastern",
+      "color": "#C084FC"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+# =============================================================================
+#  Slavic / Russian apps  (Russian, Serbian, Ukrainian, Bulgarian, OCA & other Slavic Eastern Orthodox churches)
+# =============================================================================
+#  Made an app, website, or API from this tradition? Add it at the END of this
+#  file and open a pull request. Copy a block from apps/_TEMPLATE.toml, which
+#  documents every field. Ratings, download counts, icons, and screenshots are
+#  pulled from the App Store / Google Play automatically.
+# =============================================================================
+
+[tradition]
+name   = "Slavic / Russian"
+family = "eastern"   # oriental | eastern
+color  = "#C084FC"
+
+
+[[app]]
+id          = "orthoprax"
+title       = "OrthoPrax"
+subtitle    = "Comprehensive Orthodox Liturgical Calendar, Saints & Prayers"
+developer   = "St. Sebastian Orthodox Press, Inc."
+audience    = "eastern"
+categories  = ["liturgy", "calendar"]
+description = "All-in-one liturgical companion featuring Old and New Julian calendars, detailed hagiography with high-resolution iconography, fasting rules, daily scripture, and St. Nikolai of Ohrid's Prologue."
+features    = ["Dual calendar support (Old Julian and Revised Julian Calendar)", "The Prologue of Ohrid daily readings and reflections", "Curated iconography gallery and professional audio narration", "Comprehensive prayer rule book"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/orthoprax/id1078949915"
+android = "https://play.google.com/store/apps/details?id=com.icxclife.orthoprax"
+web     = "https://orthoprax.info/"
+
+
+[[app]]
+id          = "orthocal-info"
+title       = "Orthocal.info API"
+subtitle    = "Slavic & Greek Orthodox Calendar & Lectionary API"
+developer   = "Brian Glass"
+audience    = "eastern"
+categories  = ["developer"]
+api         = true
+since       = 2018
+description = "Developer-friendly REST API and web service computing daily liturgical readings, saint commemorations, and fasting guidelines for Slavic (OCA, ROCOR) and Greek (GOA, Antiochian) traditions across Old and New calendars."
+features    = ["RESTful JSON API with daily readings & fasting status", "Old Julian & Revised Julian calendar engines", "iCal feed exports and Model Context Protocol (MCP) server support", "Open-source Python / Django implementation"]
+tech_stack  = ["Python", "Django", "Django REST framework", "PostgreSQL", "iCal"]
+
+[app.links]
+web    = "https://orthocal.info/"
+github = "https://github.com/brianglass/orthocal-python"
+docs   = "https://orthocal.info/api"
+
+
+[[app]]
+id          = "orthodox-calendar"
+title       = "Orthodox Calendar"
+subtitle    = "Julian Calendar, Daily Scripture, Saints & Troparions"
+developer   = "David Leselidze"
+audience    = "tradition"
+categories  = ["calendar"]
+description = "Comprehensive Julian (Old Calendar) liturgical companion featuring lives of the saints, icons, daily Scripture readings, fasting rules, and troparions/kontakions in English and Russian, powered by Holy Trinity Russian Orthodox Church."
+features    = ["Julian Calendar (Old Style) feast days and fasting regulations", "Daily Epistle and Gospel Scripture readings", "Lives of the Saints and commemorated icon galleries", "Troparions and kontakions for daily services and feasts", "Dual language support (English and Russian)"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/orthodox-calendar/id381641703"
+android = "https://play.google.com/store/apps/details?id=com.holytrinityorthodox.orthodoxcalendar"
+web     = "https://www.holytrinityorthodox.com/htc/orthodox-calendar/"
+
+
+[[app]]
+id          = "kandilo"
+title       = "Kandilo: Orthodox Calendar"
+subtitle    = "Orthodox Fasting Calendar, Saints & Daily Prayer Rule"
+developer   = "Branko Borota / MightyS"
+audience    = "eastern"
+categories  = ["calendar", "liturgy"]
+description = "A quiet, respectful daily companion for Orthodox Christian life featuring fasting rules, feast days, saint commemorations, readable prayer books, and prayer rope counters across 15 Orthodox traditions."
+features    = ["Fasting guidelines and liturgical calendar across 15 Eastern Orthodox traditions", "Old Julian and Revised Julian calendar support computed fully offline", "Comprehensive daily prayer rule companion with komboskini prayer rope counter", "Multilingual support across 10 languages (English, Serbian, Russian, Greek, Romanian, and more)"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/kandilo-orthodox-calendar/id6787754645"
+android = "https://play.google.com/store/apps/details?id=com.mightys.kandilo"
+web     = "https://mightys.dev/kandilo/"
+
+
+[[app]]
+id          = "oca-daily-readings"
+title       = "OCA Daily Readings & Saints"
+subtitle    = "Official Orthodox Church in America Lectionary & Lives of the Saints"
+developer   = "Orthodox Church in America"
+audience    = "eastern"
+categories  = ["calendar"]
+since       = 1996
+description = "The official daily lectionary, liturgical calendar, and synaxarion of the Orthodox Church in America, providing daily Epistle and Gospel readings, comprehensive Lives of the Saints, liturgical troparia and kontakia hymns, and sacred iconography."
+features    = ["Daily Epistle and Gospel scripture readings with full biblical text", "Comprehensive Lives of the Saints (Synaxarion) hagiographies", "Troparia and Kontakia liturgical hymns with musical tone designations", "High-resolution saint icons and feast day commemorations", "Interactive lectionary search by calendar date or Scripture citation"]
+
+[app.links]
+web = "https://www.oca.org/readings"
+
+
+[[app]]
+id          = "pray-always"
+title       = "Pray Always †"
+subtitle    = "Orthodox Christian Daily Prayer Book & Rule"
+developer   = "Negnet Solutions / Saint Alexis Press"
+audience    = "eastern"
+categories  = ["liturgy"]
+description = "Comprehensive Eastern Orthodox prayer book from Negnet Solutions and Saint Alexis Press, featuring Morning and Evening canonical prayers, the Jesus Prayer rule, prayers before and after Holy Communion, and seasonal troparia."
+features    = ["Full morning and evening canonical prayer rule", "Prayers of preparation and thanksgiving for Holy Communion", "Interactive Jesus Prayer rope counter in English, Greek, or Russian", "Traditional (King James) and Contemporary English prayer texts"]
+
+[app.links]
+ios = "https://apps.apple.com/app/pray-always/id467806204"
+
+
+[[app]]
+id          = "ponomar-project"
+title       = "Ponomar Project"
+subtitle    = "Church Slavonic Liturgical Texts, Perpetual Menologion & Typography Suite"
+developer   = "Aleksandr Andreev / Slavonic Computing Initiative"
+audience    = "tradition"
+categories  = ["liturgy", "language"]
+since       = 2006
+description = "Open-source liturgical computing suite providing a perpetual Menologion, Paschalion, and daily lectionary according to the Slavonic Typicon, alongside a comprehensive digital library of Church Slavonic liturgical texts and standard-setting Unicode typography."
+features    = ["Perpetual Menologion, Paschalion, and daily scripture lectionary", "Digital library of modern and pre-Nikonian liturgical books", "Church Slavonic Unicode fonts and OpenType typography suite", "Keyboard drivers, text converters, and Znamenny/Kievan musical notation fonts"]
+
+[app.links]
+web    = "https://ponomar.net/"
+github = "https://github.com/typiconman/ponomar"
+docs   = "https://sci.ponomar.net/"
+
+
+[[app]]
+id          = "orthochristian"
+title       = "OrthoChristian.com"
+subtitle    = "English Pravoslavie Portal, Patristic Homilies & Liturgical Calendar"
+developer   = "Sretensky Monastery / Pravoslavie.ru"
+audience    = "eastern"
+categories  = ["sermons", "patristics"]
+since       = 1999
+description = "The premier English-language portal of Pravoslavie.ru published by Moscow's Sretensky Monastery, offering daily liturgical calendar readings, fasting guidelines, patristic homilies, Orthodox world news, and dogmatic apologetics."
+features    = ["Daily liturgical calendar with fasting guidelines, Old and New Style dates, and saint lives", "Comprehensive library of patristic homilies, pastoral guidance, and sermons", "In-depth theological essays, contemporary apologetics, and dogmatic defense", "Global Orthodox news, missionary reports, and monastic life profiles"]
+
+[app.links]
+web = "https://orthochristian.com/"
+
+
+[[app]]
+id          = "holy-trinity-publications"
+title       = "Holy Trinity Publications"
+subtitle    = "Jordanville Liturgical, Patristic & Apologetics eReader"
+developer   = "Holy Trinity Publications (Jordanville)"
+audience    = "tradition"
+categories  = ["liturgy", "patristics"]
+description = "Official mobile eReader and digital library of Holy Trinity Publications, the venerable publishing arm of Holy Trinity Monastery in Jordanville, New York (ROCOR). Provides access to classic Jordanville liturgical service books, Jordanville prayer books, Lives of Saints, patristic writings, and Orthodox apologetics."
+features    = ["Official Jordanville prayer book and liturgical service texts", "Patristic writings and historical Orthodox apologetics", "Digital sync across iOS, Android, and web browser reader", "Customizable typography, night mode, bookmarks, and offline reading"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/holy-trinity-publications/id6642696415"
+android = "https://play.google.com/store/apps/details?id=uk.co.glassboxx.hty"
+web     = "https://holytrinitypublications.com/"
+
+
+[[app]]
+id          = "st-tikhons-liturgical-library"
+title       = "St. Tikhon's Monastery Music Resource"
+subtitle    = "Orthodox Choral Scores, Hymns & Build a Service Tool"
+developer   = "St. Tikhon's Orthodox Monastery"
+audience    = "tradition"
+categories  = ["hymns", "liturgy"]
+since       = 2021
+description = "Official online liturgical music library and service planning tool from America's oldest Orthodox monastery, offering English choral scores, 1-click downloads, and the dynamic Build a Service™ assembly engine."
+features    = ["Build a Service™ dynamic step-by-step liturgical service assembly and score printing", "Extensive choral catalog for Divine Liturgy, Great Vespers, Matins, and Great Lent", "Arrangements for mixed SATB, two-part (SA/TB), and male choirs", "Slavic chant traditions (Znamenny, Kievan, Optina, Moscow Common) adapted into English"]
+
+[app.links]
+web = "https://sainttikhonsmusic.com/"

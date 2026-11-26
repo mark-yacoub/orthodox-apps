@@ -1,0 +1,152 @@
+# =============================================================================
+#  Greek / Byzantine apps  (Greek, Antiochian & other Byzantine-rite Eastern Orthodox churches)
+# =============================================================================
+#  Made an app, website, or API from this tradition? Add it at the END of this
+#  file and open a pull request. Copy a block from apps/_TEMPLATE.toml, which
+#  documents every field. Ratings, download counts, icons, and screenshots are
+#  pulled from the App Store / Google Play automatically.
+# =============================================================================
+
+[tradition]
+name   = "Greek / Byzantine"
+family = "eastern"   # oriental | eastern
+color  = "#60A5FA"
+
+
+[[app]]
+id          = "goarch-daily-readings"
+title       = "Daily Readings (GOARCH)"
+subtitle    = "Greek Orthodox Daily Epistles, Gospels & Fasting Calendar"
+developer   = "Greek Orthodox Archdiocese of America"
+audience    = "tradition"
+categories  = ["calendar"]
+description = "Official Greek Orthodox lectionary and chapel app, providing daily Gospel and Epistle readings, saints of the day according to the Ecumenical Patriarchate, and fasting guidelines."
+features    = ["Daily Scripture readings (Epistle and Gospel)", "Lives of the Saints and feast day commemorations", "Fasting guidelines and liturgical calendar indicator", "Context-sensitive daily canonical prayers"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/daily-readings/id516000464"
+android = "https://play.google.com/store/apps/details?id=org.goarch.dailyreadings2"
+web     = "https://www.goarch.org/chapel"
+
+
+[[app]]
+id          = "ancient-faith-radio"
+title       = "Ancient Faith"
+subtitle    = "24/7 Orthodox Radio, Live Shows & Premier Podcasts"
+developer   = "Ancient Faith Ministries"
+audience    = "orthodox"
+categories  = ["sermons"]
+description = "Continuous 24/7 streaming Orthodox music and spoken-word programming, live call-in programs, and over 100 podcast series covering Orthodox theology, history, and spiritual life."
+features    = ["24/7 Music and Talk streaming radio stations", "100+ podcast series with offline downloading", "Daily Orthodox audio reflections and saint lives", "Live call-in programs and access to the Ancient Faith Store"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/ancient-faith/id542980935"
+android = "https://play.google.com/store/apps/details?id=com.ancientfaithministries.ancientfaithradio.prod"
+web     = "https://www.ancientfaith.com/"
+
+
+[[app]]
+id          = "ages-digital-chant-stand"
+title       = "Digital Chant Stand"
+subtitle    = "Byzantine Liturgical Texts, Scores & Chant Audio"
+developer   = "Greek Orthodox Archdiocese of America"
+audience    = "tradition"
+categories  = ["liturgy", "hymns"]
+description = "Premier digital platform for Byzantine liturgical chanting, generating service texts, Byzantine neumatic notation, western staff scores, and practice audio for daily Divine Liturgies, Vespers, and Orthros."
+features    = ["Automated daily Byzantine service text assembly", "Byzantine notation (neumes) and Western musical notation scores", "Side-by-side Greek and English chant texts", "Practice audio recordings for choir masters and chanters"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/digital-chant-stand/id891132857"
+android = "https://play.google.com/store/apps/details?id=com.agesinitiatives.servicebook"
+web     = "https://dcs.goarch.org/"
+
+
+[[app]]
+id          = "stanthonysmonastery-music"
+title       = "The Divine Music Project"
+subtitle    = "Byzantine & Western Chant Scores for Orthodox Liturgies"
+developer   = "St. Anthony's Greek Orthodox Monastery"
+audience    = "tradition"
+categories  = ["hymns"]
+since       = 2005
+description = "Monumental ecclesiastical music library curated by St. Anthony's Greek Orthodox Monastery, providing over 6,000 pages of authentic Byzantine and Western staff sheet music in Greek, Elizabethan English, and Modern English for Divine Liturgies, Vespers, Orthros, and feast services according to Athonite tradition."
+features    = ["More than 6,000 pages of printable Byzantine chant sheet music", "Dual notation available in authentic Byzantine neumes and Western staff notation", "Liturgical scope covering Chrysostom, Basil, James, and Presanctified Divine Liturgies", "Hymnography provided in Greek, Elizabethan English, and Modern English", "Extensive hymns for Vespers, Orthros, the Sacraments, and Menaion feast days"]
+
+[app.links]
+web = "https://stanthonysmonastery.org/pages/the-divine-music-project"
+
+
+[[app]]
+id          = "patristic-nectar"
+title       = "Patristic Nectar"
+subtitle    = "Catechetical Lectures, Patristic Audiobooks & Homilies"
+developer   = "Orthodox Christian Ministries (Fr. Josiah Trenham)"
+audience    = "orthodox"
+categories  = ["patristics", "sermons"]
+description = "Premier Eastern Orthodox audio lecture and educational app offering thousands of hours of catechetical series, patristic homilies, church history courses, audiobooks of the Holy Fathers, and liturgical reflections."
+features    = ["Extensive audio library of patristic homilies and theological lectures", "Full-length courses on Orthodox church history and the Fathers", "Original translations of patristic writings in audio format", "Offline playback support and curated thematic learning tracks"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/patristic-nectar/id6502949324"
+android = "https://play.google.com/store/apps/details?id=org.patristicnectar.app"
+web     = "https://patristicnectar.org/"
+
+
+[[app]]
+id          = "orthodox-bible-byteblocks"
+title       = "Orthodox Bible"
+subtitle    = "Complete Orthodox Canon with Septuagint & Daily Lectionary"
+developer   = "ByteBlocks, LLC"
+audience    = "orthodox"
+categories  = ["scripture"]
+description = "Dedicated Orthodox study Bible app providing the complete canon of Holy Scripture including the Septuagint (LXX) Old Testament deuterocanonical books, liturgical lectionary readings, reading plans, and cross-references."
+features    = ["Complete Eastern Orthodox biblical canon with Septuagint Old Testament", "Daily church lectionary scripture readings integration", "Custom reading plans and verse bookmarks with personal study notes", "Offline access with search across all books of the canon"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/orthodox-bible/id6446212792"
+android = "https://play.google.com/store/apps/details?id=com.bds.orthodox_bible"
+web     = "https://www.orthodoxbible.app/"
+
+
+[[app]]
+id          = "greek-orthodox-calendar"
+title       = "Greek Orthodox Calendar"
+subtitle    = "Daily Saints, Fasting Rules & Name Day Directory"
+developer   = "Tsolias Software"
+audience    = "tradition"
+categories  = ["calendar"]
+description = "One of the earliest and most trusted Greek Orthodox liturgical calendars on iOS, providing comprehensive daily saint commemorations, strict fasting rules, liturgical Gospel/Epistle readings, and Greek name days."
+features    = ["Accurate daily fasting rules according to the Greek Orthodox typikon", "Comprehensive Greek name day lookup and feast celebrations", "Daily Epistle and Gospel lectionary readings", "Custom reminders for major feasts and saint commemorations"]
+
+[app.links]
+ios = "https://apps.apple.com/app/greek-orthodox-calendar/id303474817"
+
+
+[[app]]
+id          = "byzantine-ison"
+title       = "Byzantine Ison"
+subtitle    = "Vocal Isokratema Drone Companion for Chanters"
+developer   = "HONEST INDUSTRIES TECH S.R.L."
+audience    = "tradition"
+categories  = ["hymns"]
+description = "Specialized digital isokratis (ison drone) audio utility designed specifically for Byzantine music cantors, choir directors, and students, utilizing recorded natural human vocal samples across the Byzantine scale (low Ga to high Ni)."
+features    = ["Natural recorded human vocal ison samples across the Byzantine scale (low Ga to high Ni, including Zo flat)", "Predefined vocal collections (natural vocals and vocals with bass) plus custom collection creation", "Real-time fine pitch adjustment for individual tones or for all notes while playing", "Clean interface designed for one-handed operation at the chant stand"]
+
+[app.links]
+ios = "https://apps.apple.com/app/byzantine-ison/id1632053084"
+web = "https://isonapp.com/"
+
+
+[[app]]
+id          = "othos-orthodox"
+title       = "Othos: Orthodox Christian Life"
+subtitle    = "Daily Prayer Book, Synaxarion & Liturgical Companion"
+developer   = "Constantine Skenderis"
+audience    = "tradition"
+categories  = ["liturgy"]
+description = "Modern, beautifully designed personal prayer book and daily liturgical guide, featuring the Morning and Evening prayers, a digital Jesus Prayer rope, the Divine Liturgy of St. John Chrysostom, and daily Synaxarion readings."
+features    = ["Morning and evening prayer rules with a digital Jesus Prayer rope", "Daily Synaxarion with lives of the saints, troparia, and name days", "Order of the Divine Liturgy of St. John Chrysostom", "Fasting guidelines and liturgical calendar integration"]
+
+[app.links]
+ios = "https://apps.apple.com/app/othos-orthodox-christian-life/id6760598530"
+web = "https://othos.life/"

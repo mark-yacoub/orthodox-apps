@@ -1,0 +1,60 @@
+# =============================================================================
+#  TEMPLATE: copy the block below to the END of your tradition's file
+#  (apps/coptic.toml, apps/greek.toml, ...), fill it in, and open a pull request.
+#
+#  This file is not loaded by the site; files starting with "_" are ignored.
+#  Check your entry locally with:  python3 scripts/build_catalog.py --check
+# =============================================================================
+
+[[app]]
+# Unique id, lowercase-with-dashes. Used in URLs and image folders.
+id          = "my-app"
+title       = "My Orthodox App"
+# One short line (90 characters max).
+subtitle    = "Daily readings, prayers & hymns"
+# Person, company, parish, or diocese that makes the app.
+developer   = "St. Mark Parish"
+
+# Who is the app for?
+#   "tradition"  only this file's tradition (e.g. a Coptic-only app in coptic.toml)
+#   "oriental"   all Oriental Orthodox (Coptic, Ethiopian & Eritrean, Syriac, Armenian, ...)
+#   "eastern"    all Eastern Orthodox (Greek, Slavic, Antiochian, ...)
+#   "orthodox"   all Orthodox Christians
+#   "christian"  all Christians
+audience    = "tradition"
+
+# 1 primary category, optionally 1 secondary, primary first. Choose from:
+#   liturgy      Liturgy & Daily Prayers
+#   scripture    Holy Scripture
+#   patristics   Patristics & Church History
+#   sermons      Sermons & Podcasts
+#   apologetics  Apologetics
+#   hymns        Hymns, Chants & Psalmody
+#   calendar     Parish, Calendar & Fasting
+#   language     Language & Dictionaries
+#   games        Games & Quizzes (trivia, kids games, learning games)
+#   developer    Developer APIs & open data
+categories  = ["liturgy"]
+
+description = "Two or three sentences on what the app does and who it helps."
+# Up to 6 short bullet points (optional).
+features    = ["Feature one", "Feature two", "Feature three"]
+
+# --- Optional -----------------------------------------------------------------
+# since       = 2018         # Year launched. Recommended for websites; store apps get it automatically.
+# api         = true         # Set if this is (or includes) a public developer API.
+# tech_stack  = ["Python"]   # Developer APIs only.
+#
+# Store apps get their icon, screenshots, rating, and downloads from the App Store / Google Play
+# automatically. For websites, either list image URLs here or add files to
+#   assets/icons/<id>.png  and  assets/screenshots/<id>/1.png, 2.png, ...  (portrait 9:16)
+# icon        = "https://example.com/icon.png"
+# screenshots = ["https://example.com/shot1.png", "https://example.com/shot2.png"]
+
+[app.links]
+# Include the ones that apply. At least one is required.
+ios     = "https://apps.apple.com/app/my-app/id123456789"
+android = "https://play.google.com/store/apps/details?id=com.example.myapp"
+web     = "https://example.com"
+# github = "https://github.com/me/my-app"
+# docs   = "https://example.com/api-docs"

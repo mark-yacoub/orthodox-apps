@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OrthodoxApps — The Orthodox App Store & Developer Hub</title>
+  <meta name="description" content="A curated showcase of mobile apps, websites, liturgical tools, dictionaries, apologetics resources, and developer APIs across the Orthodox Christian world.">
+
+  <!-- OpenGraph Metadata -->
+  <meta property="og:title" content="OrthodoxApps — Orthodox App Store & Developer Hub">
+  <meta property="og:description" content="Discover software, liturgical readers, study Bibles, dictionaries, and APIs made by and for the Orthodox community.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://orthodoxapps.com">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Sticky Site Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="/" class="brand-wrapper" onclick="setTradition('all'); return false;">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M11 2v6H5v4h6v10h2V12h6V8h-6V2h-2z" />
+          <circle cx="12" cy="10" r="1.5" fill="#0B111E" />
+        </svg>
+        <h1 class="brand-title">Orthodox<span>Apps</span></h1>
+      </a>
+
+      <nav class="header-nav">
+        <a href="#category-liturgy" class="nav-link">Liturgy</a>
+        <a href="#category-scripture" class="nav-link">Scripture</a>
+        <a href="#category-patristics" class="nav-link">Patristics & History</a>
+        <a href="#category-sermons" class="nav-link">Sermons</a>
+        <a href="#category-apologetics" class="nav-link">Apologetics</a>
+        <a href="#category-hymns" class="nav-link">Hymns</a>
+        <a href="#category-calendar" class="nav-link">Calendar</a>
+        <a href="#category-language" class="nav-link">Language</a>
+        <a href="#category-games" class="nav-link">Games</a>
+        <a href="#developer-hub" class="nav-link">Dev APIs</a>
+        <a href="https://github.com/mark-yacoub/orthodox-apps" target="_blank" rel="noopener noreferrer" class="btn-github-contribute">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+          </svg>
+          Contribute on GitHub
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sticky Tradition Filter Bar -->
+  <div class="tradition-bar-wrapper">
+    <div class="tradition-container">
+      <!-- Tradition chips are rendered by js/app.js from data/traditions.json -->
+    </div>
+  </div>
+
+  <!-- Sticky Category Navigation Bar -->
+  <div class="category-bar-wrapper" id="category-bar-wrapper">
+    <div class="category-container" id="category-container">
+      <button class="category-chip active" data-category="category-liturgy" onclick="scrollToCategory('category-liturgy')">
+        <span class="category-chip-icon">📖</span>
+        <span>Liturgy</span>
+      </button>
+      <button class="category-chip" data-category="category-scripture" onclick="scrollToCategory('category-scripture')">
+        <span class="category-chip-icon">✝️</span>
+        <span>Scripture</span>
+      </button>
+      <button class="category-chip" data-category="category-patristics" onclick="scrollToCategory('category-patristics')">
+        <span class="category-chip-icon">📜</span>
+        <span>Patristics & History</span>
+      </button>
+      <button class="category-chip" data-category="category-sermons" onclick="scrollToCategory('category-sermons')">
+        <span class="category-chip-icon">🎙️</span>
+        <span>Sermons</span>
+      </button>
+      <button class="category-chip" data-category="category-apologetics" onclick="scrollToCategory('category-apologetics')">
+        <span class="category-chip-icon">🛡️</span>
+        <span>Apologetics</span>
+      </button>
+      <button class="category-chip" data-category="category-hymns" onclick="scrollToCategory('category-hymns')">
+        <span class="category-chip-icon">🎵</span>
+        <span>Hymns</span>
+      </button>
+      <button class="category-chip" data-category="category-calendar" onclick="scrollToCategory('category-calendar')">
+        <span class="category-chip-icon">📅</span>
+        <span>Calendar</span>
+      </button>
+      <button class="category-chip" data-category="category-language" onclick="scrollToCategory('category-language')">
+        <span class="category-chip-icon">🔤</span>
+        <span>Language</span>
+      </button>
+      <button class="category-chip" data-category="category-games" onclick="scrollToCategory('category-games')">
+        <span class="category-chip-icon">🎲</span>
+        <span>Games</span>
+      </button>
+      <button class="category-chip" data-category="developer-hub" onclick="scrollToCategory('developer-hub')">
+        <span class="category-chip-icon">⚡</span>
+        <span>Dev APIs</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Main Catalog Feed -->
+  <main class="main-catalog">
+    <div id="catalog-container">
+      <!-- Dynamically rendered by js/app.js -->
+    </div>
+
+    <!-- Interactive Developer Corner & API Sandbox -->
+    <div id="developer-corner-container">
+      <!-- Dynamically rendered by js/app.js -->
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-tagline">OrthodoxApps • Uniting Christian Software & Liturgical Tools</div>
+      <div class="footer-links">
+        <a href="https://github.com/mark-yacoub/orthodox-apps" target="_blank" rel="noopener noreferrer">Contribute on GitHub</a>
+        <a href="#developer-hub">Developer API Hub</a>
+        <a href="https://copticreader.org/" target="_blank" rel="noopener noreferrer">Coptic Reader</a>
+        <a href="https://catenabible.com/" target="_blank" rel="noopener noreferrer">Catena Bible</a>
+        <a href="https://orthocal.info/" target="_blank" rel="noopener noreferrer">Orthocal.info</a>
+      </div>
+      <div class="footer-copy">
+        Free and open community directory for Coptic, Eastern, Ethiopian, Syriac, and Armenian Orthodox Christian tools.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Screenshot Lightbox Carousel Modal -->
+  <div id="lightbox-modal" class="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true"></div>
+
+  <!-- App Bootstrap -->
+  <script src="js/app.js"></script>
+</body>
+</html>

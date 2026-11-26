@@ -1,0 +1,240 @@
+# =============================================================================
+#  Coptic apps  (Coptic Orthodox Church of Alexandria)
+# =============================================================================
+#  Made an app, website, or API from this tradition? Add it at the END of this
+#  file and open a pull request. Copy a block from apps/_TEMPLATE.toml, which
+#  documents every field. Ratings, download counts, icons, and screenshots are
+#  pulled from the App Store / Google Play automatically.
+# =============================================================================
+
+[tradition]
+name   = "Coptic"
+family = "oriental"   # oriental | eastern
+color  = "#38BDF8"
+
+
+[[app]]
+id          = "coptic-reader"
+title       = "Coptic Reader"
+subtitle    = "Complete Liturgical, Katameros, Agpeya & Hymns Library"
+developer   = "Diocese of the Southern United States"
+audience    = "tradition"
+categories  = ["liturgy"]
+description = "Comprehensive official digital prayer book containing the entirety of the Coptic Orthodox Church's liturgical texts, daily Agpeya prayers, full Katameros readings, Psalmody, and Feast rites in Coptic, Arabic, and English."
+features    = ["Dynamic service generation based on the church calendar", "Trilingual side-by-side text (Coptic, English, Arabic)", "Full Agpeya, Katameros, Synaxarium, and Divine Liturgies", "Presentation mode for church projector display"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/coptic-reader/id649434138"
+android = "https://play.google.com/store/apps/details?id=com.app.copticreader"
+web     = "https://copticreader.org/"
+
+
+[[app]]
+id          = "catena-bible"
+title       = "Catena: Bible & Commentaries"
+subtitle    = "Verse-by-Verse Early Church Fathers Commentary"
+developer   = "Catena"
+audience    = "orthodox"
+categories  = ["scripture", "patristics"]
+description = "Read the Holy Scriptures accompanied by thousands of verse-by-verse patristic commentaries from the Early Church Fathers (St. Athanasius, St. John Chrysostom, St. Basil, St. Cyril of Alexandria, St. Augustine, and more)."
+features    = ["Early Church Fathers verse-by-verse commentary", "Original Greek Septuagint (LXX) and Hebrew cross-references", "Multiple Bible translations in English, Arabic, and other languages", "Community reflections and patristic search"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/catena-bible-commentaries/id1218663640"
+android = "https://play.google.com/store/apps/details?id=com.catena"
+web     = "https://catenabible.com/"
+
+
+[[app]]
+id          = "upper-room-media"
+title       = "Upper Room Media"
+subtitle    = "Orthodox Sermons, Podcasts, Lectures & Bible Studies"
+developer   = "Upper Room Media"
+audience    = "tradition"
+categories  = ["sermons"]
+description = "Rich spiritual media library featuring thousands of audio sermons, chapter-by-chapter Bible studies, and podcasts across global Orthodox speakers including Fr. Daoud Lamei and HE Archbishop Angaelos."
+features    = ["Curated topic playlists and speaker channels", "Offline audio downloads & background playback", "Verse-by-verse audio Bible commentaries", "Worship music, teaching videos, daily readings, and CarPlay support"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/upper-room-media/id1172592102"
+android = "https://play.google.com/store/apps/details?id=com.subsplashconsulting.s_9XTSHD"
+web     = "https://upperroommedia.org/"
+github  = "https://github.com/upperroommedia/web-app"
+
+
+[[app]]
+id          = "hcoc-hymns"
+title       = "CopticHymns"
+subtitle    = "Definitive Academic Coptic Hymnology & Master Audio"
+developer   = "Heritage of the Coptic Orthodox Church (HCOC)"
+audience    = "tradition"
+categories  = ["hymns"]
+description = "The definitive academic audio library of Coptic Orthodox hymns by Deacon Albair Mikhail and HCOC, preserving ancient chant traditions with pristine audio, hymn classes, and lectures."
+features    = ["HCOC choir and Deacon Albair audio recordings based on the El-Batanouny heritage", "Step-by-step seasonal hymn classes and lectures on Coptic music and rites", "Full liturgical and seasonal hymn productions spanning the Coptic church year", "Offline hymn download support"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/coptichymns/id1477533226"
+android = "https://play.google.com/store/apps/details?id=com.subsplashconsulting.s_728JTS"
+web     = "https://copticheritage.org/"
+
+
+[[app]]
+id          = "remnqymi"
+title       = "remnqymi (ⲣⲉⲙⲛ̀Ⲭⲏⲙⲓ)"
+subtitle    = "Comprehensive Coptic-Arabic-English Lexicon & Flashcards Suite"
+developer   = "Pishoy G. (pishoyg)"
+audience    = "tradition"
+categories  = ["language"]
+since       = 2024
+description = "Rich Coptic language learning platform offering the Crum online dictionary, Anki spaced-repetition flashcard decks, Bohairic-English Bible ebooks, and Kindle dictionaries."
+features    = ["Online Crum Coptic-English and English-Coptic dictionary search", "Vocabulary flashcard decks for spaced repetition learning via Anki", "Bohairic-English bilingual Bible available as downloadable ebook", "Experimental Kindle dictionary for in-book lookup on e-readers"]
+
+[app.links]
+web    = "https://remnqymi.com/"
+github = "https://github.com/pishoyg/coptic"
+
+
+[[app]]
+id          = "tasbeha-org"
+title       = "Tasbeha.org"
+subtitle    = "The Premier Digital Coptic Hymnology & Alhan Library"
+developer   = "Tasbeha.org Community"
+audience    = "tradition"
+categories  = ["hymns"]
+since       = 2000
+description = "Pioneering community hub preserving thousands of Coptic hymns, midnight praises, audio recordings by master cantors (Cantor Ibrahim Ayad, Cantor Gad Lewis, Higher Institute of Coptic Studies), musical text lyrics, and forums."
+features    = ["Comprehensive Coptic hymn audio archive with master cantors", "Text, transliteration, and English/Arabic translation for all chants", "Interactive line-by-line hymn lessons, Coptic reading guides, and liturgical books", "Community discussion forum"]
+
+[app.links]
+web = "https://tasbeha.org/"
+
+
+[[app]]
+id          = "ready-apologia"
+title       = "Ready Apologia"
+subtitle    = "Christian Apologetics, Biblical Manuscripts & Islamic Sources"
+developer   = "Catena"
+audience    = "christian"
+categories  = ["apologetics"]
+since       = 2026
+description = "Primary-source Christian apologetics platform pairing Bible and Qur'an verses with ancient manuscript scans, Early Church Fathers testimonies, classical tafsir, Sahih hadiths, and answers to biblical objections."
+features    = ["Verse-by-verse Bible and Qur'an reader with high-resolution ancient manuscript scans", "Early Church Fathers citations, pre-Nicene history, and core Christian doctrine directories", "Answers to alleged Bible contradictions paired with verse-tagged apologist video clips", "Comparative Islamic primary sources: unabridged Tafsir al-Tabari and Ibn Kathir, Companion Codices, and Sahih hadiths"]
+
+[app.links]
+web = "https://readyapologia.com/"
+
+
+[[app]]
+id          = "coptic-dictionary-online"
+title       = "Coptic Dictionary Online"
+subtitle    = "Academic Coptic Lexicon & Morphological Database"
+developer   = "Coptic Scriptorium / KELLIA"
+audience    = "tradition"
+categories  = ["language"]
+api         = true
+since       = 2016
+description = "Comprehensive digital lexicon containing over 11,500 Coptic headwords across Sahidic, Bohairic, Akhmimic, Fayyumic, and other dialects, with machine-readable TEI XML and JSON endpoints."
+features    = ["Machine-actionable TEI XML and JSON entry endpoints", "Over 11,500 linked headwords and morphological entries", "Integration with Coptic Scriptorium corpus frequency data", "Scholarly citation linking"]
+tech_stack  = ["TEI XML", "REST API", "Digital Humanities"]
+
+[app.links]
+web    = "https://coptic-dictionary.org/"
+github = "https://github.com/KELLIA/dictionary"
+
+
+[[app]]
+id          = "coptic-io"
+title       = "coptic.io API"
+subtitle    = "TypeScript REST & GraphQL API for Coptic Calendar"
+developer   = "Abanob Mikaeel"
+audience    = "tradition"
+categories  = ["developer"]
+api         = true
+since       = 2023
+description = "Modern open-source TypeScript monorepo providing @coptic/core algorithms for Coptic date conversion, Easter computus calculations, and GraphQL/REST endpoints for daily readings."
+features    = ["Zero-dependency @coptic/core TypeScript calendar calculations", "GraphQL playground and JSON endpoints", "Synaxarium and daily Katameros query engine", "MIT-licensed community infrastructure"]
+tech_stack  = ["TypeScript", "Node.js", "GraphQL", "Hono", "Cloudflare Workers"]
+
+[app.links]
+web    = "https://coptic.io/"
+github = "https://github.com/abanobmikaeel/coptic.io"
+docs   = "https://coptic.io/docs"
+
+
+[[app]]
+id          = "katameros-api"
+title       = "Katameros.app API"
+subtitle    = ".NET Core Engine for Coptic Lectionary Readings"
+developer   = "Pierre Said"
+audience    = "tradition"
+categories  = ["developer"]
+api         = true
+since       = 2020
+description = ".NET Core and SQL engine delivering automated daily Katameros readings according to the Coptic synodal calendar, supporting multiple Bible translations."
+features    = ["Clean RESTful JSON endpoints", "Multi-translation Bible mapping", "Dynamic feast day shift calculations", "Open-source repository"]
+tech_stack  = [".NET Core", "C#", "ASP.NET Core", "Entity Framework", "SQLite"]
+
+[app.links]
+github = "https://github.com/pierresaid/katameros-api"
+
+
+[[app]]
+id          = "toutbabahator"
+title       = "ToutBabaHator API"
+subtitle    = "Daily Coptic Readings & Synaxarium JSON Feeds"
+developer   = "Mark Mina"
+audience    = "tradition"
+categories  = ["developer"]
+api         = true
+since       = 2018
+description = "Public RESTful JSON API and embeddable web widgets providing full daily Coptic lectionary readings, Pauline Epistles, Catholic Epistles, Acts, and Synaxarium."
+features    = ["Structured JSON responses for all four lections", "English texts for Vespers, Matins, Liturgy, and Synaxarium", "Embeddable HTML/iframe widgets for church websites", "Publicly accessible endpoints"]
+tech_stack  = ["PHP", "REST API", "JSON", "Web"]
+
+[app.links]
+web = "https://toutbabahator.com/"
+
+
+[[app]]
+id          = "spirit-and-truth"
+title       = "Spirit & Truth"
+subtitle    = "Holy Pascha, Coptic Liturgical Texts & Patristic Commentary"
+developer   = "Diocese of Los Angeles (ACTS Theological School)"
+audience    = "tradition"
+categories  = ["liturgy", "scripture"]
+description = "Educational and spiritual companion developed by the Coptic Orthodox Diocese of Los Angeles and Saint Athanasius & Saint Cyril Theological School, immersing believers into Holy Pascha, liturgical prayers, and patristic commentary across English, Coptic, and Arabic."
+features    = ["Comprehensive Pascha (Holy Week) liturgical flow and prayers", "Trilingual texts in Coptic, English, and Arabic", "Patristic commentaries integrated directly with biblical readings", "Study mode for word origins and presentation mode for external displays"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/in-spirit-and-truth/id1498587179"
+android = "https://play.google.com/store/apps/details?id=org.lacopts.spiritAndTruth"
+web     = "https://spiritandtruth.app/"
+
+
+[[app]]
+id          = "coptic-vine"
+title       = "Coptic Vine"
+subtitle    = "Liturgical books, prayer canon, hymns & hymn lessons, one account"
+developer   = "Coptic Vine"
+audience    = "tradition"
+categories  = ["liturgy", "hymns"]
+description = "A family of Coptic Orthodox web apps that share one account. Books has the Psalmody, Liturgy, Agpeya, Lectionary, Bible and Holy Week, with today's readings and saints. Canon tracks your daily prayer rule, and Music and Learn carry hymns from Coptic cantors and choirs with synchronized lyrics and seasonal lessons."
+features    = ["Books: Psalmody, Liturgy, Agpeya, Lectionary, Bible & Holy Week with today's readings and saints", "Canon: daily hours, Bible reading, metanias and fasts, with reminders", "Music: hymns and songs with synchronized Coptic, English & Arabic lyrics", "Learn: seasonal hymn lesson sets taught by cantors, with progress tracking", "Artists portal for cantors and choirs to publish releases and lessons", "One account syncs language, bookmarks, canon and progress across apps"]
+
+[app.links]
+web = "https://copticvine.ca/"
+
+
+[[app]]
+id          = "miaphy"
+title       = "Miaphy"
+subtitle    = "A daily Oriental Orthodox trivia pilgrimage"
+developer   = "Miaphy.site"
+audience    = "oriental"
+categories  = ["games"]
+since       = 2026
+description = "A daily trivia game across the Oriental Orthodox world. Seven questions a day, one for each hour of prayer, each with many right answers, and the rarer your answer the farther your pilgrim walks. The road runs from Alexandria through Scetis, Jerusalem, Antioch, Tur Abdin, Etchmiadzin, Aksum and Lalibela to the Malankara coast."
+features    = ["Seven new questions every day, one for each hour of prayer", "Many right answers per question; rarer answers score more", "30-second candle timer per question", "Daily leaderboard of pilgrims", "Pilgrim route across Coptic, Syriac, Armenian, Ethiopian & Malankara holy sites"]
+
+[app.links]
+web = "https://miaphy.site/"

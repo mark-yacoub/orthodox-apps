@@ -1,0 +1,111 @@
+# =============================================================================
+#  Syriac apps  (Syriac Orthodox Church of Antioch)
+# =============================================================================
+#  Made an app, website, or API from this tradition? Add it at the END of this
+#  file and open a pull request. Copy a block from apps/_TEMPLATE.toml, which
+#  documents every field. Ratings, download counts, icons, and screenshots are
+#  pulled from the App Store / Google Play automatically.
+# =============================================================================
+
+[tradition]
+name   = "Syriac"
+family = "oriental"   # oriental | eastern
+color  = "#F472B6"
+
+
+[[app]]
+id          = "qadishapp"
+title       = "Qadishapp"
+subtitle    = "Syriac Orthodox Liturgical Calendar, Hymn Library & Books"
+developer   = "Andreas Sunal / trabdin"
+audience    = "tradition"
+categories  = ["calendar", "hymns"]
+description = "Comprehensive digital platform for the Syriac Orthodox Church, including the full liturgical calendar, daily scripture readings, liturgical books, and rich hymn audio recordings."
+features    = ["Syriac Orthodox liturgical calendar with fasts & feasts", "Extensive audio library of traditional Beth Gazo chants", "Classical Syriac editor & multilingual Bible (incl. Peshitta & Turoyo)", "Daily biblical readings, liturgical books & 24/7 hymn radio"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/qadishapp/id1208042418"
+android = "https://play.google.com/store/apps/details?id=com.trabdin.qadishapp"
+web     = "https://trabdin.com/"
+
+
+[[app]]
+id          = "qleedo"
+title       = "Qleedo+ (Orthodox Prayers)"
+subtitle    = "Syriac Prayer Guide & Daily Canonical Lectionary"
+developer   = "Qleedo Foundation"
+audience    = "tradition"
+categories  = ["liturgy"]
+description = "All-in-one daily prayer guide automatically indexed to the Syriac Orthodox liturgical calendar, displaying prayers, saint commemorations, and scripture readings according to the canonical hour."
+features    = ["Automated prayer indexing by church calendar hour", "Scripture-based thoughts and saint profiles", "Multi-language daily, Lenten, and Sheemo prayers (English & Malayalam)", "Searchable Holy Bible, sacraments, church media, and parish finder"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/qleedo/id1015279062"
+android = "https://play.google.com/store/apps/details?id=com.mediaindia.qleedo"
+web     = "https://qleedo.org/"
+
+
+[[app]]
+id          = "beth-gazo-portal"
+title       = "Beth Gazo Portal"
+subtitle    = "West Syriac Liturgical Music & Chants Database"
+developer   = "Beth Mardutho: The Syriac Institute / Dr. George Kiraz"
+audience    = "tradition"
+categories  = ["hymns"]
+description = "The primary digital reference for West Syriac liturgical music, providing the full Syriac text of the Beth Gazo hymnal accompanied by master audio recordings from multiple renowned chanters."
+features    = ["Complete Syriac text of the Beth Gazo hymnal with Garshuni preferences", "Master chant recordings by multiple traditional chanters", "Dynamic cloud database backend updating chants and texts continuously", "Selectable default chanter audio playback with Qolo/Rish Qolo search and favorites"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/beth-gazo-portal/id1349667529"
+android = "https://play.google.com/store/apps/details?id=com.bethmardutho.bathgazo"
+web     = "https://bethmardutho.org/"
+
+
+[[app]]
+id          = "lrd"
+title       = "LRD"
+subtitle    = "Malankara Orthodox Liturgical Rites, Shehimo & Prayers"
+developer   = "Diocese of South-West America (MOSC)"
+audience    = "tradition"
+categories  = ["liturgy"]
+description = "Official liturgical resource of the Malankara Orthodox Syrian Church (Diocese of South-West America), featuring dynamic 'Pray Now' hourly prayers, the complete Shehimo (Book of Common Prayer), Holy Qurbono texts, liturgical calendar with lectionary, and RSV Bible."
+features    = ["Pray Now dynamic hourly prayer generation", "Complete Shehimo (Book of Common Prayer) and Holy Qurbono", "Integrated Liturgical Calendar and Bible lectionary", "Background audio accompaniment and night mode prayer screen"]
+
+[app.links]
+ios     = "https://apps.apple.com/app/lrd/id1469981420"
+android = "https://play.google.com/store/apps/details?id=org.dswa.lrd"
+web     = "https://lrdministry.org/"
+
+
+[[app]]
+id          = "margonitho-sor"
+title       = "Margoneetho: Syriac Orthodox Resources"
+subtitle    = "Digital Repository of Syriac Liturgy, Patristics & Heritage"
+developer   = "Syriac Orthodox Resources / Dr. Thomas Joseph"
+audience    = "tradition"
+categories  = ["patristics", "liturgy"]
+since       = 1996
+description = "Pioneering academic and ecclesiastical repository established to preserve and disseminate the heritage, liturgical anaphoras, patristic writings, and theology of the Syriac Orthodox Church of Antioch."
+features    = ["Extensive Syriac liturgy translations and Holy Qurbono anaphoras", "Comprehensive patristic biographies and writings of Early Church Fathers", "Historical documentation of the Patriarchate of Antioch and global dioceses", "Academic bibliographic guides and classical Syriac resources"]
+
+[app.links]
+web = "http://syriacorthodoxresources.org/"
+
+
+[[app]]
+id          = "sedra-srophe"
+title       = "Sedra / Srophé Syriac Digital Tools"
+subtitle    = "Syriac Lexical Database & Digital Humanities REST API"
+developer   = "Beth Mardutho / Srophé Project"
+audience    = "tradition"
+categories  = ["developer", "language"]
+api         = true
+since       = 2015
+description = "Comprehensive Syriac linguistic database and digital reference architecture providing open RESTful APIs, OpenAPI documentation, and Linked Open Data for over 65,000 Syriac word forms, lexemes, roots, and cultural heritage records."
+features    = ["RESTful JSON & XML API for Syriac word, lexeme, and root lookups", "OpenAPI 3.1 / Swagger documentation with CORS support", "Over 3,400 roots, 35,000 lexemes, and 65,000 morphologically tagged words", "Multilingual glosses in English, French, and Arabic with Eastern and Western vocalization", "TEI XML and Linked Open Data integration via the Srophé digital portal"]
+tech_stack  = ["REST API", "OpenAPI", "TEI XML", "Linked Data", "eXist-db", "PHP", "Syriac"]
+
+[app.links]
+web    = "https://sedra.bethmardutho.org/"
+github = "https://github.com/srophe"
+docs   = "https://sedra.bethmardutho.org/pages/api-docs.html"

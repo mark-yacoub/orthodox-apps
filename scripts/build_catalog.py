@@ -1,0 +1,452 @@
+#!/usr/bin/env python3
+"""
+OrthodoxApps catalog builder.
+
+Reads every apps/<tradition>.toml file, validates it, enriches each app with
+live App Store / Google Play data (rating, downloads, icon, screenshots), and
+writes the files the website loads:
+
+    data/resources.json   all apps
+    data/traditions.json  tradition list (filter chips), built from each file's [tradition] table
+
+Store data is cached in data/store_cache.json. If a store can't be reached,
+the build falls back to the last good values instead of dropping them.
+
+Usage:
+    python3 scripts/build_catalog.py              # validate + fetch store data + write
+    python3 scripts/build_catalog.py --offline    # validate + write using cached store data only
+    python3 scripts/build_catalog.py --check      # validate only (used by the PR check); no network, no writes
+    python3 scripts/build_catalog.py --check --check-links   # also verify every link responds
+
+Needs Python 3.11+ (tomllib) and nothing else.
+"""
+
+import argparse
+import concurrent.futures
+import datetime
+import glob
+import html
+import json
+import math
+import os
+import re
+import sys
+import tomllib
+import urllib.error
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+APPS_DIR = os.path.join(ROOT, "apps")
+DATA_DIR = os.path.join(ROOT, "data")
+CACHE_PATH = os.path.join(DATA_DIR, "store_cache.json")
+
+FAMILIES = {"oriental": "Oriental Orthodox", "eastern": "Eastern Orthodox"}
+AUDIENCES = ("tradition", "oriental", "eastern", "orthodox", "christian")
+CATEGORIES = ("liturgy", "scripture", "patristics", "sermons", "apologetics",
+              "hymns", "calendar", "language", "games", "developer")
+LINK_KEYS = ("ios", "android", "web", "github", "docs")
+REQUIRED = ("id", "title", "subtitle", "developer", "audience", "categories", "description", "links")
+OPTIONAL = ("features", "since", "api", "screenshots", "icon", "tech_stack")
+TRADITION_KEYS = ("name", "family", "color")
+
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+COLOR_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
+ITUNES_RE = re.compile(r"^https://apps\.apple\.com/(?:([a-z]{2})/)?.*/id(\d+)")
+PLAY_RE = re.compile(r"^https://play\.google\.com/store/apps/details\?(?:.*&)?id=([\w.]+)")
+
+
+# --------------------------------------------------------------------------
+# Loading & validation
+# --------------------------------------------------------------------------
+
+class Problems:
+    def __init__(self):
+        self.errors = []
+
+    def add(self, where, msg):
+        self.errors.append(f"{where}: {msg}")
+
+
+def load_tradition_files(problems):
+    traditions, apps = [], []
+    paths = sorted(p for p in glob.glob(os.path.join(APPS_DIR, "*.toml"))
+                   if not os.path.basename(p).startswith("_"))
+    if not paths:
+        problems.add("apps/", "no tradition files found")
+    for path in paths:
+        rel = os.path.relpath(path, ROOT)
+        tid = os.path.splitext(os.path.basename(path))[0]
+        try:
+            with open(path, "rb") as f:
+                doc = tomllib.load(f)
+        except tomllib.TOMLDecodeError as e:
+            problems.add(rel, f"invalid TOML: {e}")
+            continue
+
+        t = doc.get("tradition")
+        if not isinstance(t, dict):
+            problems.add(rel, "missing [tradition] table (name, family, color)")
+            continue
+        for k in TRADITION_KEYS:
+            if k not in t:
+                problems.add(rel, f"[tradition] is missing '{k}'")
+        if t.get("family") not in FAMILIES:
+            problems.add(rel, f"[tradition].family must be one of {list(FAMILIES)}")
+        if "color" in t and not COLOR_RE.match(str(t["color"])):
+            problems.add(rel, "[tradition].color must look like #RRGGBB")
+        if not ID_RE.match(tid):
+            problems.add(rel, "file name must be lowercase kebab-case, e.g. 'indian.toml'")
+        traditions.append({"id": tid, "name": t.get("name", tid), "family": t.get("family"),
+                           "color": t.get("color", "#94A3B8")})
+
+        unknown_top = set(doc) - {"tradition", "app"}
+        if unknown_top:
+            problems.add(rel, f"unexpected top-level keys {sorted(unknown_top)}; every entry must start with [[app]]")
+        for i, app in enumerate(doc.get("app", []), 1):
+            app["_file"] = rel
+            app["_where"] = f"{rel} (app #{i}{', ' + app['id'] if isinstance(app.get('id'), str) else ''})"
+            app["_tradition"] = tid
+            apps.append(app)
+    fam_order = list(FAMILIES)
+    traditions.sort(key=lambda t: (fam_order.index(t["family"]) if t["family"] in fam_order else 99, t["id"]))
+    return traditions, apps
+
+
+def is_url(v):
+    return isinstance(v, str) and re.match(r"^https?://[^\s]+$", v) is not None
+
+
+def validate_app(app, problems):
+    w = app["_where"]
+    for k in REQUIRED:
+        if k not in app:
+            problems.add(w, f"missing required field '{k}'")
+    for k in app:
+        if not k.startswith("_") and k not in REQUIRED + OPTIONAL:
+            problems.add(w, f"unknown field '{k}' (allowed: {', '.join(REQUIRED + OPTIONAL)})")
+
+    for k in ("id", "title", "subtitle", "developer", "description"):
+        if k in app and (not isinstance(app[k], str) or not app[k].strip()):
+            problems.add(w, f"'{k}' must be a non-empty string")
+    if isinstance(app.get("id"), str) and not ID_RE.match(app["id"]):
+        problems.add(w, "'id' must be lowercase kebab-case, e.g. 'my-app'")
+    if isinstance(app.get("subtitle"), str) and len(app["subtitle"]) > 90:
+        problems.add(w, "'subtitle' should be one short line (90 characters max)")
+
+    if "audience" in app and app["audience"] not in AUDIENCES:
+        problems.add(w, f"'audience' must be one of {list(AUDIENCES)}")
+
+    cats = app.get("categories")
+    if "categories" in app:
+        if not isinstance(cats, list) or not 1 <= len(cats) <= 2:
+            problems.add(w, "'categories' must list 1 primary category, plus at most 1 secondary")
+        else:
+            for c in cats:
+                if c not in CATEGORIES:
+                    problems.add(w, f"unknown category '{c}' (allowed: {', '.join(CATEGORIES)})")
+            if len(set(cats)) != len(cats):
+                problems.add(w, "'categories' has duplicates")
+
+    feats = app.get("features", [])
+    if not isinstance(feats, list) or not all(isinstance(x, str) and x.strip() for x in feats):
+        problems.add(w, "'features' must be a list of strings")
+    elif len(feats) > 6:
+        problems.add(w, "'features' should have at most 6 items")
+
+    if "since" in app:
+        year = datetime.date.today().year
+        if not isinstance(app["since"], int) or not 1900 <= app["since"] <= year:
+            problems.add(w, f"'since' must be a year between 1900 and {year}")
+    if "api" in app and not isinstance(app["api"], bool):
+        problems.add(w, "'api' must be true or false")
+    if "tech_stack" in app and not (isinstance(app["tech_stack"], list) and all(isinstance(x, str) for x in app["tech_stack"])):
+        problems.add(w, "'tech_stack' must be a list of strings")
+
+    links = app.get("links")
+    if "links" in app:
+        if not isinstance(links, dict) or not links:
+            problems.add(w, "[app.links] needs at least one link")
+        else:
+            for k, v in links.items():
+                if k not in LINK_KEYS:
+                    problems.add(w, f"unknown link '{k}' (allowed: {', '.join(LINK_KEYS)})")
+                elif not is_url(v):
+                    problems.add(w, f"link '{k}' is not a valid http(s) URL")
+            if "ios" in links and is_url(links["ios"]) and not ITUNES_RE.match(links["ios"]):
+                problems.add(w, "'ios' must be an App Store link ending in /id<number>, e.g. https://apps.apple.com/app/my-app/id123456789")
+            if "android" in links and is_url(links["android"]) and not PLAY_RE.match(links["android"]):
+                problems.add(w, "'android' must be a Google Play link like https://play.google.com/store/apps/details?id=com.example.app")
+
+    shots = app.get("screenshots", [])
+    if not isinstance(shots, list):
+        problems.add(w, "'screenshots' must be a list of image URLs")
+    else:
+        for s in shots:
+            if not (is_url(s) or (isinstance(s, str) and os.path.isfile(os.path.join(ROOT, s)))):
+                problems.add(w, f"screenshot '{s}' is not a URL or an existing file in the repo")
+    if "icon" in app and not (is_url(app["icon"]) or os.path.isfile(os.path.join(ROOT, str(app["icon"])))):
+        problems.add(w, "'icon' must be an image URL or an existing file in the repo")
+
+
+def validate_all(traditions, apps, problems):
+    seen = {}
+    for app in apps:
+        validate_app(app, problems)
+        aid = app.get("id")
+        if isinstance(aid, str):
+            if aid in seen:
+                problems.add(app["_where"], f"duplicate id '{aid}' (already used in {seen[aid]})")
+            seen[aid] = app["_file"]
+    tids = [t["id"] for t in traditions]
+    if set(tids) & set(FAMILIES) or set(tids) & {"all", "orthodox", "christian", "tradition"}:
+        problems.add("apps/", "tradition file names must not be 'oriental', 'eastern', 'all', 'orthodox', 'christian' or 'tradition'")
+
+
+# --------------------------------------------------------------------------
+# Store data
+# --------------------------------------------------------------------------
+
+def http_get(url, timeout=12):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", errors="ignore")
+
+
+# Storefronts tried, in order, when an app has no ratings (or isn't listed) in the first one.
+ITUNES_COUNTRIES = ("us", "gb", "ca", "au", "eg", "et", "am", "ru", "gr", "lb", "in", "de", "se", "nl", "fr")
+
+
+def fetch_itunes(key):
+    """key is '<id>' or '<id>@<country>' (country taken from an apps.apple.com/<cc>/ link)."""
+    track_id, _, first = key.partition("@")
+    countries = ([first] if first else []) + [c for c in ITUNES_COUNTRIES if c != first]
+    found = None
+    for cc in countries:
+        data = json.loads(http_get(f"https://itunes.apple.com/lookup?id={track_id}&country={cc}"))
+        if not data.get("resultCount"):
+            continue
+        r = data["results"][0]
+        entry = {
+            "rating": r.get("averageUserRating"),
+            "ratingCount": r.get("userRatingCount") or 0,
+            "icon": r.get("artworkUrl512") or r.get("artworkUrl100"),
+            "screenshots": r.get("screenshotUrls") or r.get("ipadScreenshotUrls") or [],
+            "released": (r.get("releaseDate") or "")[:4] or None,
+            "country": cc,
+        }
+        found = found or entry
+        if entry["ratingCount"]:
+            if not found["ratingCount"]:
+                entry["screenshots"] = entry["screenshots"] or found["screenshots"]
+            return entry
+    if not found:
+        raise ValueError(f"not listed in any of these App Store countries: {', '.join(countries)}")
+    return found
+
+
+def itunes_key(m):
+    return m.group(2) + (f"@{m.group(1)}" if m.group(1) else "")
+
+
+def fetch_play(package):
+    page = http_get(f"https://play.google.com/store/apps/details?id={package}&hl=en_US&gl=US")
+    out = {"rating": None, "ratingCount": 0, "downloads": None, "icon": None, "screenshots": []}
+    m = re.search(r'"aggregateRating":\{[^}]*"ratingValue":"([\d.]+)"[^}]*"ratingCount":"(\d+)"', page)
+    if m:
+        out["rating"], out["ratingCount"] = float(m.group(1)), int(m.group(2))
+    m = re.search(r'>([\d.,]+[KMB]?\+)</div><div[^>]*>Downloads<', page)
+    if m:
+        out["downloads"] = m.group(1)
+    m = re.search(r'<meta property="og:image" content="([^"]+)"', page)
+    if m:
+        out["icon"] = html.unescape(m.group(1)).split("=")[0] + "=s512"
+    for src in re.findall(r'<img src="(https://play-lh\.googleusercontent\.com/[^"=]+)=[^"]*"[^>]*alt="Screenshot image"', page):
+        if src not in out["screenshots"]:
+            out["screenshots"].append(src)
+    out["screenshots"] = [s + "=w720-h1280" for s in out["screenshots"][:8]]
+    if not out["rating"] and not out["downloads"]:
+        raise ValueError("could not read rating or downloads from the Play page")
+    return out
+
+
+def refresh_store_cache(apps, cache, offline):
+    jobs = {}
+    for app in apps:
+        links = app.get("links", {})
+        if m := ITUNES_RE.match(links.get("ios", "")):
+            jobs[("itunes", itunes_key(m))] = fetch_itunes
+        if m := PLAY_RE.match(links.get("android", "")):
+            jobs[("play", m.group(1))] = fetch_play
+    # forget store data for apps that are no longer in the catalog
+    for store in ("itunes", "play"):
+        keep = {sid for (st, sid) in jobs if st == store}
+        cache[store] = {k: v for k, v in cache.get(store, {}).items() if k in keep}
+    if offline:
+        return
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        futures = {pool.submit(fn, key[1]): key for key, fn in jobs.items()}
+        for fut in concurrent.futures.as_completed(futures):
+            store, sid = futures[fut]
+            try:
+                entry = fut.result()
+                entry["fetched"] = now
+                cache.setdefault(store, {})[sid] = entry
+            except Exception as e:  # keep the last good cached value
+                had = "using cached data" if sid in cache.get(store, {}) else "no cached data"
+                print(f"  ! {store} {sid}: {e} ({had})", file=sys.stderr)
+
+
+# --------------------------------------------------------------------------
+# Output
+# --------------------------------------------------------------------------
+
+def parse_count(s):
+    """'500K+' -> 500000"""
+    if not s:
+        return 0
+    m = re.match(r"([\d.,]+)\s*([KMB]?)", s.replace(",", ""))
+    if not m:
+        return 0
+    return int(float(m.group(1)) * {"": 1, "K": 1e3, "M": 1e6, "B": 1e9}[m.group(2)])
+
+
+def short_count(n):
+    for div, suf in ((1e6, "M"), (1e3, "K")):
+        if n >= div:
+            v = n / div
+            return f"{v:.1f}".rstrip("0").rstrip(".") + suf
+    return str(int(n))
+
+
+def build_resource(app, cache):
+    links = app["links"]
+    ios_id = (itunes_key(m) if (m := ITUNES_RE.match(links.get("ios", ""))) else None)
+    play_id = (m.group(1) if (m := PLAY_RE.match(links.get("android", ""))) else None)
+    it = cache.get("itunes", {}).get(ios_id) if ios_id else None
+    pl = cache.get("play", {}).get(play_id) if play_id else None
+
+    platforms = [p for p in ("ios", "android", "web") if p in links]
+    if app.get("api"):
+        platforms.append("api")
+
+    res = {
+        "id": app["id"],
+        "title": app["title"],
+        "subtitle": app["subtitle"],
+        "tradition": app["_tradition"],
+        "audience": app["audience"],
+        "categories": app["categories"],
+        "platforms": platforms,
+        "links": {k: links[k] for k in LINK_KEYS if k in links},
+        "developer": app["developer"],
+        "description": app["description"],
+        "features": app.get("features", []),
+    }
+    if app.get("tech_stack"):
+        res["techStack"] = app["tech_stack"]
+
+    # Rating: combined across both stores, weighted by number of ratings.
+    ratings = [(s["rating"], s.get("ratingCount") or 0) for s in (it, pl) if s and s.get("rating")]
+    total = sum(c for _, c in ratings)
+    if ratings and total > 0:
+        rating = sum(r * c for r, c in ratings) / total
+        downloads = (pl or {}).get("downloads")
+        res["metrics"] = f"★ {rating:.1f} ({downloads})" if downloads else f"★ {rating:.1f} ({short_count(total)} ratings)"
+        # Popularity: Play downloads if known, else estimate from rating count.
+        reach = parse_count(downloads) or total * 50
+        res["popularityScore"] = round(math.log10(max(reach, 1)) + rating / 5, 3)
+
+    year = app.get("since") or (it or {}).get("released")
+    if year:
+        res["yearEstablished"] = int(year)
+
+    # Images: explicit in TOML > assets/ folder > App Store > Google Play
+    icon_asset = f"assets/icons/{app['id']}.png"
+    shots_dir = os.path.join(ROOT, "assets", "screenshots", app["id"])
+    asset_shots = sorted(f for f in os.listdir(shots_dir)
+                         if f.lower().endswith((".png", ".jpg", ".jpeg", ".webp"))) if os.path.isdir(shots_dir) else []
+    res["iconUrl"] = (app.get("icon")
+                      or (icon_asset if os.path.isfile(os.path.join(ROOT, icon_asset)) else None)
+                      or (it or {}).get("icon") or (pl or {}).get("icon"))
+    res["screenshots"] = (app.get("screenshots")
+                          or [f"assets/screenshots/{app['id']}/{f}" for f in asset_shots]
+                          or (it or {}).get("screenshots") or (pl or {}).get("screenshots") or [])
+    if not res["iconUrl"]:
+        del res["iconUrl"]
+    return res
+
+
+def check_links(apps):
+    bad = []
+    urls = {(a["_where"], k, v) for a in apps for k, v in a.get("links", {}).items() if is_url(v)}
+
+    def probe(item):
+        where, k, url = item
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA}, method="GET")
+            urllib.request.urlopen(req, timeout=15).close()
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return f"{where}: link '{k}' returns HTTP {e.code}: {url}"
+            # 403/429/5xx: many sites block bots, so these are not treated as failures
+        except Exception as e:
+            return f"{where}: link '{k}' is unreachable ({e.__class__.__name__}): {url}"
+        return None
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+        bad = [r for r in pool.map(probe, sorted(urls)) if r]
+    return bad
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--check", action="store_true", help="validate only; no network, no writes")
+    ap.add_argument("--check-links", action="store_true", help="with --check: also verify every link responds")
+    ap.add_argument("--offline", action="store_true", help="don't contact the stores; use data/store_cache.json")
+    args = ap.parse_args()
+
+    problems = Problems()
+    traditions, apps = load_tradition_files(problems)
+    validate_all(traditions, apps, problems)
+    if args.check and args.check_links and not problems.errors:
+        problems.errors += check_links(apps)
+
+    if problems.errors:
+        print(f"✗ Found {len(problems.errors)} problem(s):\n", file=sys.stderr)
+        for e in problems.errors:
+            print(f"  - {e}", file=sys.stderr)
+        sys.exit(1)
+
+    by_trad = {}
+    for a in apps:
+        by_trad[a["_tradition"]] = by_trad.get(a["_tradition"], 0) + 1
+    print(f"✓ {len(apps)} apps across {len(traditions)} traditions are valid: "
+          + ", ".join(f"{t['id']} {by_trad.get(t['id'], 0)}" for t in traditions))
+    if args.check:
+        return
+
+    cache = {}
+    if os.path.exists(CACHE_PATH):
+        with open(CACHE_PATH, encoding="utf-8") as f:
+            cache = json.load(f)
+    refresh_store_cache(apps, cache, args.offline)
+
+    resources = [build_resource(a, cache) for a in apps]
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(CACHE_PATH, "w", encoding="utf-8") as f:
+        json.dump(cache, f, indent=2, ensure_ascii=False, sort_keys=True)
+    with open(os.path.join(DATA_DIR, "resources.json"), "w", encoding="utf-8") as f:
+        json.dump(resources, f, indent=2, ensure_ascii=False)
+    with open(os.path.join(DATA_DIR, "traditions.json"), "w", encoding="utf-8") as f:
+        json.dump({"families": [{"id": k, "name": v} for k, v in FAMILIES.items()],
+                   "traditions": traditions}, f, indent=2, ensure_ascii=False)
+    no_img = [r["id"] for r in resources if not r["screenshots"]]
+    print(f"✓ Wrote data/resources.json ({len(resources)} apps) and data/traditions.json")
+    if no_img:
+        print(f"  note: no screenshots for: {', '.join(no_img)}")
+
+
+if __name__ == "__main__":
+    main()

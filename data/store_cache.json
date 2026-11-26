@@ -1,0 +1,960 @@
+{
+  "itunes": {
+    "1015279062": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/39/94/b63994f1-1d43-853f-0e19-b1debc1cc9ac/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "rating": 4.61904,
+      "ratingCount": 21,
+      "released": "2015",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/73/21/db7321c0-bcf5-1f1e-c97f-e3a1ade580c4/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2026-02-18_at_21.01.07.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/c4/77/bfc477f4-3980-cb41-4c55-0b4491088fb8/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2026-02-18_at_21.01.48.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/68/84/176884f5-ee65-d6b8-e74d-4fbd9e1f9875/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2026-02-18_at_21.01.14.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/91/1d/e5911d63-b1b2-f2b6-55e9-141726000ade/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2026-02-18_at_21.01.33.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/d9/f7/5bd9f7aa-76e8-fe37-197e-f1b8c08b83af/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2026-02-18_at_21.01.40.png/320x480bb.jpg"
+      ]
+    },
+    "1078949915": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/9e/81/459e81df-d0f1-a7b9-cf8a-08f6dac0fc1d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "rating": 4.72485,
+      "ratingCount": 527,
+      "released": "2017",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/1e/2c/67/1e2c671f-daba-8d6f-7edf-eca8f89c2ac3/fea832f8-2c56-455b-8ec8-17b9e5bd64be_5.5_U0027_U0027_-_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/25/f7/41/25f74198-02ef-6b0f-afee-90d5abc29304/cc35676e-2a18-48a5-9c66-49ffaed53c30_5.5_U0027_U0027_-_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/af/4d/dd/af4ddd1e-e019-f1ef-b224-749e7d93589c/24188ec0-4b21-4806-be97-fadd3a725c52_5.5_U0027_U0027_-_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/82/ee/bf/82eebf92-40b2-cb0e-4234-67a06b8fbeef/da3fc1bf-5caf-4962-84cc-f2845235a926_5.5_U0027_U0027_-_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/ba/e1/04/bae104e9-a14d-8c6d-382c-27e3019ac46c/2a728b11-fc94-4583-a952-13cdbe54811f_5.5_U0027_U0027_-_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/f0/b9/a1/f0b9a166-0206-d49a-d0a0-d78946174443/596784fc-2aa0-4a64-bb3b-0678624f13a1_5.5_U0027_U0027_-_6.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/83/e8/6c/83e86c1c-6942-7c66-9cbf-4fb7b31dc395/ad1344e2-c696-4c37-987b-8a4479a69e6f_5.5_U0027_U0027_-_7.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/63/46/89/634689d7-2383-ce14-ac65-a08a7305abbf/dcdde8e4-8a01-44f4-aaf1-e8340b2316d7_5.5_U0027_U0027_-_10.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/40/3b/8a/403b8a7e-372c-2007-d8de-09f43f99e3e7/c5b73b9a-26e9-4598-bbd3-481483eafd39_5.5_U0027_U0027_-_9.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/7b/f4/6a/7bf46aee-3eeb-59c9-7701-d101424016ae/40925c3c-e642-47b3-8b3b-c2c8862f6fb0_5.5_U0027_U0027_-_6-1.png/392x696bb.png"
+      ]
+    },
+    "1172592102": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/36/f8/5c36f8cb-eeab-5c80-e7f3-dca7ce8dd210/AppIcon-1x_U007emarketing-0-8-0-0-85-220-0.png/512x512bb.jpg",
+      "rating": 4.9875,
+      "ratingCount": 80,
+      "released": "2016",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/21/06/5c2106b4-5199-1344-352e-0fa4b36cf071/1_430.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/dd/68/b5dd68fb-bffd-6a16-3c01-08fdb3454a06/2_430.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/d6/80/19d6802c-5bc5-eecc-1c77-cba4bfac979e/3_430.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/bd/a4/66bda42b-9a3e-c58d-c10e-6e1487d8b396/4_430.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/a4/59/90a459c7-3c86-4337-ee1b-2d55945ff186/5_430.png/320x480bb.jpg"
+      ]
+    },
+    "1208042418": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/39/6d/51396de4-be97-d11b-f1ef-adc43f1b2134/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "rating": 5,
+      "ratingCount": 3,
+      "released": "2017",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/fb/4e/92fb4e5b-470e-b049-c3ee-f1336c34278c/iphone-en-screen-1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/46/44/f1464404-c4e3-359a-f638-997bbde29884/iphone-en-screen-2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/bb/53/fcbb53a7-6bc6-90ed-6c4d-208a4f6836fd/iphone-en-screen-3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/00/8b/19008bb2-e4ca-7e84-64ee-acb782eb57ce/iphone-en-screen-4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/03/c2/bc03c2de-8e95-430d-6f75-6b301319d88d/iphone-en-screen-5.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/b2/56/87b2560a-a061-f39f-3b0d-2bb53647cf84/iphone-en-screen-6.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/2e/45/af2e45d1-5fad-53c3-4dd2-673f4ead0b32/iphone-en-screen-8.png/320x480bb.jpg"
+      ]
+    },
+    "1218663640": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/f4/92/1cf4927e-02e1-0827-02b2-a652f513370a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "rating": 4.92573,
+      "ratingCount": 5103,
+      "released": "2017",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/e1/c5/abe1c5ef-dfe7-9a35-52cc-bd6d31a8837c/en-US-APP_IPHONE_61-01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/bf/64/71bf641e-f604-6afc-f1b8-dee68f573b15/en-US-APP_IPHONE_61-02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/42/59/8042591f-f9bc-ca91-8fd5-99491c95512c/en-US-APP_IPHONE_61-03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/e1/b4/b0e1b49c-655d-0313-d94f-bae946bfd056/en-US-APP_IPHONE_61-04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/68/80/f86880ca-9948-7135-8517-8567980df680/en-US-APP_IPHONE_61-05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/2e/12/8e2e12e0-fd05-5c21-0b99-c5c2e19d257f/en-US-APP_IPHONE_61-06.png/320x480bb.jpg"
+      ]
+    },
+    "1349667529": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/99/6b/e4996b5a-3bcb-fe43-ff3b-1f28c039ac1e/AppIcon-1x_U007emarketing-0-7-0-85-220-0.jpeg/512x512bb.jpg",
+      "rating": 4.85714,
+      "ratingCount": 7,
+      "released": "2018",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/de/7e/67/de7e6787-5a8e-c5cd-f02d-534bee78038a/72299975-e87d-416e-b10f-9507ba92c24c_01_1242_x_2208.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/e6/e4/b8/e6e4b83e-a07d-ab7a-1458-8468439903f4/444f31ce-0fe7-471c-8486-247c08b9b0d7_06.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/30/15/be/3015bef4-385c-9f69-c77d-634e311a1f88/6d3da539-d5af-4f1b-9f87-8470b3d6989e_07.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/6e/10/8c/6e108c1c-8ee4-54f3-fc42-d9243b64228a/95992feb-83ad-431c-aa8a-3d312dd6a45f_01.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/6b/57/ee/6b57eeda-128d-294b-9b0f-ebc8328d8a98/4a2f4075-7adb-4d03-8c4a-44185588af29_04.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b9/90/3e/b9903ebb-c34c-5ba7-e7fd-d48c867d49d7/d4855997-33a0-4f61-bb29-ff4d04972bff_08.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/0e/44/7f/0e447ff7-a5b0-283e-ae88-c84c17e5f618/8df8c169-0c73-4835-b469-eb2cb65dcdc6_03.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/ef/43/9a/ef439aa6-fcee-2c78-37ed-5508fc578bc5/fcfa9870-2b77-4a7d-bbbc-d5b6ed239576_02.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/9c/7b/67/9c7b6720-b15f-1cca-8960-4cdeea8b2998/f3508451-7191-4a61-a0c4-7f2b06616c6d_05.jpg/392x696bb.jpg"
+      ]
+    },
+    "1437006900": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/70/ee/a9/70eea9a7-f91a-ded7-16bb-a618d877263e/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.jpeg/512x512bb.jpg",
+      "rating": 5,
+      "ratingCount": 11,
+      "released": "2018",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/09/26/fd/0926fdc6-3e68-eb0e-5309-59b1ec0ecd2f/c5a09185-1e07-4c61-b6cb-48251238b8bc_1242_2208__5.5_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/03/67/11/036711f2-3178-972a-9ee4-4c9cc169b54e/05fe6a60-2a65-4d84-8603-c20007cca5d6_1242_2208__5.5_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/3c/34/1c/3c341c60-dae3-c3e3-1143-c52722d2d21e/62689bdb-a517-49b5-a4a4-fccfc5a82f15_1242_2208__5.5_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/6e/9e/65/6e9e65ec-750d-046c-b710-a86217e8ab42/785a8659-94f7-46bc-b36e-2392355300d7_1242_2208__5.5_3.png/392x696bb.png"
+      ]
+    },
+    "1469981420": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/9f/10/5b9f109d-4632-7bed-3027-e78a2353a3b2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "rating": 4.89401,
+      "ratingCount": 217,
+      "released": "2019",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/7b/af/90/7baf90e1-2e85-c9f9-4c4f-d08e1cd409a1/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/be/df/f3/bedff337-c3e5-6989-cd61-eb2741d60a1d/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/97/a6/0d/97a60d9f-18c0-0751-918a-565263cfee5d/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/3d/d9/79/3dd979ac-4c98-b20f-cd6f-03a7a0aa2308/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/6f/a5/2e/6fa52e55-2a5d-699a-3b69-4f6c6a616fac/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a2/54/5d/a2545d9a-c095-9221-f9bc-3cd3b800a9c8/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/95/6b/c6/956bc666-f8dd-c137-17ba-98a7ae580c21/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/7f/ff/a3/7fffa339-e181-a994-78f0-d9cf819d1e8c/pr_source.jpg/392x696bb.jpg"
+      ]
+    },
+    "1477533226": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/c1/a9/4cc1a9d0-1005-eb6a-edf8-70204bc09471/AppIcon-1x_U007emarketing-0-8-0-0-85-220-0.png/512x512bb.jpg",
+      "rating": 5,
+      "ratingCount": 67,
+      "released": "2019",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e2/72/27/e272275f-e13e-f70c-20ca-e21e9a96fd6b/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/37/e8/9a/37e89a7e-a807-9abf-8621-511d5b17e893/pr_source.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/de/0d/ed/de0ded31-70af-3c2e-469c-e795526032ff/pr_source.jpg/392x696bb.jpg"
+      ]
+    },
+    "1490688435": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/f0/63/0bf06357-e653-db98-45c4-0a9f00c00367/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "rating": 4.39534,
+      "ratingCount": 43,
+      "released": "2020",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/f4/29/6af4298d-9ee2-c1d8-0707-dc264e55bca2/fa68a68d-ce39-4818-bbcd-ea69c0e02a89_screenshot_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/f2/32/41f232cc-e7e3-e0d8-4799-fd984616a9c7/992cda5c-4e43-4664-bb49-2d856b8f8dd5_screenshot_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/25/56/fa255681-ca43-8345-25a2-25342682126c/0639e8a5-ea9f-411d-acd3-4aa22ed5e701_screenshot_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/ba/77/25ba77b5-36e3-1c5f-f3fb-b174b9e1cd9d/bbff2330-27b4-443e-bd20-ed6c4a47a3c0_screenshot_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/91/75/849175e6-2bc2-cb8d-1d23-1364078857b7/b0d43d50-9783-4374-991d-7864c8e4d955_screenshot_6.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/ad/0a/88ad0a4a-120d-b7b0-dc2f-41dde1022526/87c3856a-1776-46ab-b436-37a1780305e7_screenshot_4.png/392x696bb.png"
+      ]
+    },
+    "1498587179": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/94/67/0e9467e7-9720-b2a4-5d89-a44cf4cae965/AppIcon-prod-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "rating": 4.65137,
+      "ratingCount": 109,
+      "released": "2022",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/44/f2/30/44f23043-f365-999f-73fd-ed1accc11642/0d07aa76-245a-4023-a8b5-bb86a7026085_5.5-inch_Screenshot_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/29/57/10/29571032-08e2-0d02-64c5-a74515892e9f/8d4aadfe-0db4-4a32-bf0d-90346af3f8b0_5.5-inch_Screenshot_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/26/23/b9/2623b943-03de-3a4b-5b71-fa45b1ee49ee/b9f3b5c7-c7c1-45ac-a42c-9b1e17844087_5.5-inch_Screenshot_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/a8/24/a3/a824a3e2-7240-93c4-86bf-57a4591cf5f0/1b7a8eb1-fa65-4a1b-8a92-a037d545526e_5.5-inch_Screenshot_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/62/be/00/62be0055-8f43-2042-6907-97f94d60f046/64cf3b3e-b863-4d49-8918-31857a23295b_5.5-inch_Screenshot_5.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ae/92/94/ae929402-2f09-a140-c997-e88ac236d980/b61bbf2a-affc-44d8-aae1-accf88f664ed_5.5-inch_Screenshot_6.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/57/70/53/57705395-701f-ccfd-9dcd-904617b08a44/8e1a0412-5653-4dd2-9f50-b4625ecb6607_5.5-inch_Screenshot_7.png/392x696bb.png"
+      ]
+    },
+    "1632053084": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/76/d3/42/76d342ff-5877-c8af-7dec-34828bbe361d/AppIcon-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "rating": 4.53846,
+      "ratingCount": 13,
+      "released": "2022",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/eb/b6/f9/ebb6f900-59e8-2728-bc07-75113c929b22/0b812716-a64c-424b-8299-7e44d368c4eb_screenshot_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/ce/cc/29/cecc293d-e51a-50e8-edf1-f1d11ed04c95/0cb6b6ba-51f5-438b-9229-9a280e00c308_screenshot_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/74/f4/ba/74f4ba72-c76c-04e1-65e1-a7d1a56798f8/f5769344-d151-4b44-97b6-24cb645a72be_screenshot_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ce/f9/60/cef96041-3b48-40ee-9c78-3cbdf1db26b1/6baa1553-866a-4ea6-aff4-e57024d8bf16_screenshot_4.png/392x696bb.png"
+      ]
+    },
+    "303474817": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/b9/e7/02b9e716-713b-f345-6b60-6905995df138/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.jpeg/512x512bb.jpg",
+      "rating": 4.69519,
+      "ratingCount": 187,
+      "released": "2009",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/ef/7c/5aef7c5b-2895-a4d8-3c72-a9ef4e687827/Apple_iPhone_8_Plus_Screenshot_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/39/42/ae3942f9-b29f-7b94-5cc4-dc9e890f8a50/Apple_iPhone_8_Plus_Screenshot_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/1c/a0/7d1ca0c9-8cd8-5595-ce9c-05632a5c001d/Apple_iPhone_8_Plus_Screenshot_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/51/60/645160c8-8f64-3399-cba3-563aff459e3a/Apple_iPhone_8_Plus_Screenshot_4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/70/e8/d070e883-a23e-ab15-1f76-1c83f74b510b/Apple_iPhone_8_Plus_Screenshot_5.png/392x696bb.png"
+      ]
+    },
+    "381641703": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/11/ce/b0/11ceb039-87a4-ec40-fbb7-6d393116b655/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+      "rating": 4.79839,
+      "ratingCount": 124,
+      "released": "2010",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/a7/4b/5f/a74b5fa4-3df0-8fc9-7f49-870d32a82e16/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/0f/72/8f/0f728f73-b784-24bf-2f1a-c700e453d68c/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/6b/48/a3/6b48a3c2-d1e9-6312-9ee1-821b055237ab/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/a4/5a/62/a45a6223-4fb4-5821-0194-dacfa32f00ea/pr_source.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/de/cd/9b/decd9b80-672c-0622-b068-d69daa1b2992/pr_source.png/392x696bb.png"
+      ]
+    },
+    "421691043": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/a7/c1/4c/a7c14c4c-b924-52e3-fbaf-385c46e71b1d/AppIcon-1x_U007emarketing-85-220-0-6.png/512x512bb.jpg",
+      "rating": 4.375,
+      "ratingCount": 8,
+      "released": "2011",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/a2/55/2a/a2552a77-6220-6eb4-992b-a3208cd841c4/mzl.ksklmclp.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/e5/0c/d4/e50cd449-a7ce-2c64-c30c-8bf9eb254151/mzl.xienxsnh.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/b6/14/8f/b6148f70-211d-42a7-ef2e-22e782434702/mzl.bpaknygw.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/ce/0c/ae/ce0cae8c-d1e8-61fc-6ad9-b55f271299e5/mzl.uanfysfx.png/392x696bb.png"
+      ]
+    },
+    "451350221": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/ec/1e/c5ec1e64-e773-bd86-b6eb-cbb45ba04d3d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "rating": 4.79413,
+      "ratingCount": 1467,
+      "released": "2011",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/c6/40/1fc64033-2d82-d052-4af4-7f882c9279ae/0dd20043-79b3-479f-9012-065cbc75e728_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/35/43/d2354373-8b3f-aa84-8744-e605f0910028/332fdb84-0996-4783-aaa7-f4ca16b301c6_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/fb/1c/defb1c9d-598a-ce9b-8efb-1f14d42a3dfe/97a1e846-f000-49b8-aa44-edd5c08568a7_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/19/5e/5d195e9d-7c45-0e8d-5cac-ed95e9cf2b54/5372fe3a-3c5c-42b3-9b3d-d0f277a02844_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/76/56ac7663-e7ec-994e-c962-11c8ec14eb3e/66f52deb-17e7-4240-8cf3-c0626bc917f5_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/cf/68/e6cf68d8-fdb2-c4ee-6c14-1dda8a14d9b1/2facd20d-9b5a-471d-9d5a-81cea8c55c46_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f5/fa/09f5fa83-a708-282c-81e7-e7387c10bd2e/58aa102b-1d3b-42ae-909c-5288c7d987f9_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/2c/36/2e2c36e2-4277-8ceb-5d91-e514b84fd025/82c3ec2e-b5c7-4814-bb03-78bdb1fd0b36_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/46/c8/7246c8b3-0414-9f5a-4e1f-01e222d25379/3b3c8474-360e-48b5-9832-6703bef11881_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/ed/96/b0ed96f9-6bbf-1d35-735f-53ef81e4a2d8/0a3d2f19-9a41-4604-aca9-69abd9f5b511_1.png/392x696bb.png"
+      ]
+    },
+    "467806204": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/0f/02/3d0f0281-8b35-4832-c14e-94cd676953bb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "rating": 4.74074,
+      "ratingCount": 81,
+      "released": "2011",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/ce/e1/50cee156-e4c7-98fd-4579-40cee7307e46/01-morning-prayers.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/77/2d/59772d1d-d369-18d5-831d-86a2ad1a9bb6/02-main-menu.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/0c/ef/f30cef28-4b8b-806d-0848-1a6cf6db2c17/03-prayer-rope.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/cd/04/99cd04c2-03cc-2165-cf60-2bd2f42621f5/04-search.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/20/2a/ce202ad0-2372-ab85-2815-2ca7a7e2b19e/05-sections.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/32/c4/bd32c41a-fc71-2e42-b759-ac8987678b51/06-personal-prayers.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/56/a4/f856a4f4-2deb-4a06-08fa-0a5b3abf82ae/07-night-mode.png/320x480bb.jpg"
+      ]
+    },
+    "492407486": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/df/fb/37/dffb37de-6180-8214-a935-63b81ee2fc82/pr_source.png/512x512bb.jpg",
+      "rating": 4.95833,
+      "ratingCount": 24,
+      "released": "2012",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/ef/3f/d9/ef3fd9f5-2fd0-b622-b3d4-9a6f9f8d8020/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/8a/db/af/8adbaf6a-be42-3d22-8ea4-b8edc7935776/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/49/4d/c7/494dc750-d4dc-6023-ccdf-b3539f9e18d4/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/45/56/36/4556369a-990c-4c47-3496-85215c4fa239/pr_source.png/392x696bb.png"
+      ]
+    },
+    "516000464": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/16/c0/f916c05d-759d-0244-5c15-ce62ba7b48f3/AppIcon-plus-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "rating": 4.15385,
+      "ratingCount": 143,
+      "released": "2012",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/62/aa/ec62aaa9-86ac-34da-36aa-e59d0bf8cb65/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-09-29_at_10.00.16.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/6b/cb/b26bcbb4-5ebd-f78e-7bfc-c3e863545010/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-09-29_at_10.01.12.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/53/33/6d533339-178e-af1f-57d3-e3c649315a7e/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-09-29_at_10.02.36.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/25/20/902520f2-8e0f-454c-6ea2-53de47b20f98/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-09-29_at_10.02.59.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/16/6f/ac166f88-2703-8c74-d612-e93bb685a1fb/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-09-29_at_10.03.28.png/320x480bb.jpg"
+      ]
+    },
+    "542980935": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/cb/b3/d1cbb3bd-0474-1118-26d1-461cb0ace89e/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+      "rating": 3.92929,
+      "ratingCount": 198,
+      "released": "2012",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/95/6c/5f956c02-90f1-83a5-92b9-93250be15033/Homescreen_-_iPhone_16_Pro_Max_.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/18/d1/f918d12d-ae1a-c836-47bf-002dce1f6683/Podcast_Page_-_iPhone_16_Pro_Max_-_.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/19/aa/6719aacd-477c-3b7e-21fc-641177c1bf6d/Player_-_iPhone_16_Pro_Max.png/320x480bb.jpg"
+      ]
+    },
+    "6443700675": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/70/8d/84708d9c-718c-8907-fd79-fa5a68c57221/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "rating": 5,
+      "ratingCount": 12,
+      "released": "2022",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/a0/68/13a06882-9ef0-bdd6-2846-54b3cccda0cf/63983929-4ca6-432d-aafb-8bc46fd112eb_ceremonies.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/5a/6f/055a6fcc-26ce-65a4-d49e-ce86d987872d/e1c78fc6-122e-461d-9bb8-af8b952ea8db_churches.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/8a/4b/558a4b8c-cc64-09b9-d5c4-6584786e446e/da94fd3d-b429-453d-a2bd-6d33a0562c52_holydays.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/b8/74/c7b874c0-8380-262b-efe4-00c24e33091a/61bfd1d6-09e3-4169-ae01-127d7b13e1b5_priests.png/392x696bb.png"
+      ]
+    },
+    "6446212792": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/ee/de/22eeded2-1db8-c50a-2747-473b1ee01c57/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "rating": 4.83643,
+      "ratingCount": 13450,
+      "released": "2023",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/9f/d4/a49fd4cc-c1b9-dbde-26bf-c5ff0c7a8ac2/Apple_iPhone_11_Pro_Max_Screenshot_0.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/da/48/c5da4817-47be-7a8d-11d5-acfbe44dfe09/Apple_iPhone_11_Pro_Max_Screenshot_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/04/cb/f904cbea-cb88-c8e9-6fa1-81df9c048090/Apple_iPhone_11_Pro_Max_Screenshot_3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/f6/48/b0f648b9-bd4b-edc5-f7d1-8d05ef4bdadd/Apple_iPhone_11_Pro_Max_Screenshot_8.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/91/17/2c9117df-b4d7-3227-3d7c-f5db19ef1090/Apple_iPhone_11_Pro_Max_Screenshot_7.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/77/09/7e77099a-dd5b-3156-d491-04e41677e2f2/Apple_iPhone_11_Pro_Max_Screenshot_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/0a/dc/b90adc7a-251c-7e22-8a8a-d3ae05dba607/Apple_iPhone_11_Pro_Max_Screenshot_9.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/57/9a/39579ad3-4443-9baf-cf59-393cbd89408e/Apple_iPhone_11_Pro_Max_Screenshot_4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/ca/f0/27caf053-f790-e7d1-bd7c-eaafaefe04c7/Apple_iPhone_11_Pro_Max_Screenshot_6.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/3d/63/5b3d6361-444f-7386-7eaf-860190afa920/Apple_iPhone_11_Pro_Max_Screenshot_5.png/320x480bb.jpg"
+      ]
+    },
+    "649434138": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/24/33/ec24336c-a53c-d6f1-fba3-b53a9f06abdf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "rating": 4.86853,
+      "ratingCount": 10725,
+      "released": "2013",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/c0/fe/e8/c0fee850-c073-b39f-3de7-d6030d94404f/mzl.xwcsjbsx.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/a3/36/b1/a336b11f-6118-1585-cd44-0dceb795a261/mzl.usncpzaa.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/9b/26/3f/9b263f3d-905d-a820-6f8c-eeef16707aa3/mzl.jybpmbje.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/98/5b/01/985b01c7-05f5-c000-1a22-f9130a578e05/mzl.dzepghrq.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/71/a7/cf/71a7cfa6-6253-2f84-497c-4faf1fe1452d/mzl.ncvjbjid.png/392x696bb.png"
+      ]
+    },
+    "6502949324": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/f8/b6/44f8b6d5-cd8f-8d75-41bf-7d460aa56112/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "rating": 4.95406,
+      "ratingCount": 2068,
+      "released": "2024",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/07/8e/54078e40-1f29-1d1d-83bb-b6f52a0f69b8/937d1088-614b-4f9f-9b81-0c7df89efae3_ios-small-1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/59/0a/fd590a8d-9393-d45a-a9aa-a5fe2a7fbc26/cef0f575-2efc-4853-9d4b-31e08f222044_ios-small-2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/53/da/4e53da89-71c7-4b8b-765b-bf7bd69633b3/0bad52cb-4f97-425d-906e-c60fe7eaeff3_ios-small-3.png/392x696bb.png"
+      ]
+    },
+    "6642696415": {
+      "country": "au",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/f8/c3/fcf8c346-9e4b-65fb-95e9-576cd8a19a1e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "rating": 5,
+      "ratingCount": 1,
+      "released": "2025",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/5d/3a/625d3a5a-cc01-ed8f-d7ac-6b76f29855df/0_APP_IPHONE_65_0.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/f4/3c/0ff43ca1-dd9d-e5ae-7898-d9b0ca0dfb74/1_APP_IPHONE_65_1.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/56/7e/b4567e25-1030-6a5f-aa46-a460798edafd/2_APP_IPHONE_65_2.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/ac/62/71ac62a1-5a8f-484c-9f30-313d82569f55/3_APP_IPHONE_65_3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/19/01/8c1901fc-45a5-5f6f-bbb6-7f79c6a724d1/4_APP_IPHONE_65_4.jpg/320x480bb.jpg"
+      ]
+    },
+    "6739975074": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/55/9e/fe559e74-f2cc-accc-6eea-ab271709e57f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "rating": 5,
+      "ratingCount": 16,
+      "released": "2025",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/91/30/db913091-c4bc-0877-77cd-d70188846ea0/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/40/a3/1140a32a-6b27-6377-ecf7-a299b07bae7f/4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/29/01/e6290127-01a8-cc76-5780-ef38a32d7535/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/f7/0c/5cf70c79-73b8-0fc3-6e6a-ef16303233ca/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/a0/b1/7aa0b151-e03e-c309-8b8b-985ccdfac587/3.png/320x480bb.jpg"
+      ]
+    },
+    "6754571086": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/79/8d/d2798d95-4975-cc61-2984-f2de03bfcb4f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "rating": 4.50816,
+      "ratingCount": 490,
+      "released": "2025",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/7d/86/ae7d8645-68e0-b4df-c682-8d80bdc42a37/Screenshot_01.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/c7/6d/9cc76d93-ceaa-1699-5b71-85653cce0782/Screenshot_02.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/00/d9/c700d958-d353-dedd-6398-6c673f161837/Screenshot_04.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/03/64/c5036478-052c-4af7-2895-88ce7190adb6/Screenshot_03.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/aa/cf/25aacf11-8f6f-8917-703c-76fb260ca9ba/Screenshot_05.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/b1/33/85b13376-49d3-bd6d-9b68-eb22d6c7242c/Screenshot_06.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/29/ff/9329ff40-86b2-48f3-eb5c-b0b4b2eab32a/Screenshot_07.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/bc/3e/19bc3ec6-ff45-d78f-1c09-f4dc70b54e2b/Screenshot_08.jpg/320x480bb.jpg"
+      ]
+    },
+    "6760598530": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/4c/48/094c48b1-d42a-2c4b-5ad1-71d3ee0cad34/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "rating": 4.93333,
+      "ratingCount": 15,
+      "released": "2026",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/39/6e/10396e2c-f605-9e6f-9a5b-d2459ffea766/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/d4/db/dbd4db30-5af5-e560-be90-d3531fb2b044/02_screenshot.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/c5/69/07c569a2-0bd4-f3e6-b0e9-7532802a4751/03_screenshot.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/8e/e9/cd8ee9cd-3da7-76da-4bbf-58f71c90ea1e/09_screenshot.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/9b/93/859b939f-c1f0-2ea4-34b3-2b205663b87f/07_screenshot.png/320x480bb.jpg"
+      ]
+    },
+    "6762590237": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/16/a0/c816a0d7-30fd-b962-8450-1da4f716f14e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "rating": 5,
+      "ratingCount": 14,
+      "released": "2026",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/30/c0/4730c084-b48b-1315-9c50-156832a9764d/01_home.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/d2/d9/5ed2d94d-3d30-a78d-4ad2-e14e5e849496/02_find_church.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/e7/00/01e7004d-8b5f-79e7-4dc8-abd0acdc4684/03_church_detail.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/17/e1/1c17e1db-b1ed-243b-d11c-88ed2e924d0c/04_today_service.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/f8/41/32f8415b-6771-05fe-d746-920994f55a01/05_community.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/9c/a2/909ca230-4d2d-f981-6b01-77f5fee336bb/06_blog_article.png/392x696bb.png"
+      ]
+    },
+    "6787754645": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/14/17/bc14174f-206e-8ee7-8455-64d9dd75b9d0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "rating": 0,
+      "ratingCount": 0,
+      "released": "2026",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/6b/90/c06b9015-063c-ae9e-0504-397925686887/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/bb/42/7abb4276-608d-8b00-8651-47712ea5358f/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/74/63/3d74630b-a493-6bca-332b-cb490e6337e1/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/27/cc/5827cc4a-98ad-c639-d994-a88b94d67abe/04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/f8/43/c8f843f8-1018-0752-978c-cb333c2056d2/05.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/f2/68/39f2681b-27eb-2d6e-bed8-d71bba633ca6/06.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/18/b8/6e18b8f5-b462-c908-2412-a6265b876fc1/07.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/b4/dd/a4b4dd6b-9cd3-afc9-c119-ea91ede88530/08.png/320x480bb.jpg"
+      ]
+    },
+    "6793219581": {
+      "country": "de",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/96/e5/dc96e53c-559f-e9d3-1ecc-2140d860cc79/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "rating": 5,
+      "ratingCount": 2,
+      "released": "2026",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/ea/04/2bea04eb-7d37-937a-5de1-d3bea19adc82/01-today.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/48/5c/3f485cfe-d9b1-559a-9420-3099c8ea56ae/02-bible.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/6b/c1/796bc1e8-8746-224d-cb56-37ed6a168d0e/03-prayers.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/ca/5f/90ca5ffc-61ab-2c78-0c0b-2a4c7a2d7801/04-badarak.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/bb/3b/d4bb3b29-21e5-ded3-a49b-7e09b8e71ee0/05-fasting.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/84/4b/f7844b03-fb72-735e-e725-0e49582974cb/06-calendar.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/99/ef/9a99ef34-6c32-1d48-1930-ec3edfd4d870/07-saints.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/51/9a/0b519a7f-e182-fee1-a931-6f6d0c3c8921/08-teachings.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/69/aa/ff69aad9-555f-52bc-0e15-a5cf78e0e443/09-places.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/12/5f/cd125ffb-82f4-bab1-d56e-10a2aefe1faf/10-parishes.png/320x480bb.jpg"
+      ]
+    },
+    "720274202": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/39/a7/4539a784-3a93-d0c3-548d-5b96f9450497/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "rating": 4.75,
+      "ratingCount": 172,
+      "released": "2013",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/59/4c/45594c07-1ce5-7335-6090-0a0dbe457839/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/8a/c9/ad8ac990-004f-6e8f-a554-c51289b76799/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/57/01/ee570147-1a79-ddd2-e187-280e59aeff5e/mzl.copncbtw.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/80/cd/3080cd13-d81c-5dbc-c33d-bb21299f6d5e/mzl.mtaapeex.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/7d/31/db7d31f8-e9d5-33c4-9442-af04b332180b/mzl.eaefdwsu.png/392x696bb.png"
+      ]
+    },
+    "891132857": {
+      "country": "us",
+      "fetched": "2026-11-26",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/ef/5a/2def5a15-dca9-5b05-2661-770a1c18e972/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg",
+      "rating": 4.79104,
+      "ratingCount": 67,
+      "released": "2014",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/06/a2/1d/06a21d80-37f2-a5fe-e88c-6a512ee0766c/8e23ede5-e175-4ba5-b601-11b1cd141688_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-08-29_at_08.52.18_copy.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/62/61/49/626149e9-c58f-3b04-42fb-dc588a2e1446/tns.atqjxiid.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/80/b8/03/80b803df-7240-1477-1daa-b0e3e27f5e5b/tns.uaqlgnmq.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/d8/f9/06/d8f90689-77b8-400f-cf74-392aad494c8d/tns.aliwaaqg.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/57/f9/d4/57f9d475-ec37-ced2-e595-8650fb167b34/tns.ipgedjgw.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/47/c6/11/47c61148-14f9-0013-4c94-ae80fe23afd5/tns.ueirhtsf.png/406x228bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/6e/46/6b/6e466ba2-f68d-ae20-3437-4f403a9d9d6b/tns.nkukiiee.png/392x696bb.png"
+      ]
+    }
+  },
+  "play": {
+    "armchurch.esterox.am": {
+      "downloads": "10K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/i_Isoj4HrCg-wnAJoXhtBtgDR8EWDkqIKhU7WQHixdtWODeBuDlOXjRnSU4CpFJ5VGafva8MtHAAbdQM8zhx2Eo=s512",
+      "rating": null,
+      "ratingCount": 0,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/FOBXcnl4gwGwLgvh5XLvKlq0zIzRlhxhVvhe6soHVd7Eaarb1B27LpikBrKyKtaYjQ_RK6EXLn7uLLLDiaDE6IU=w720-h1280",
+        "https://play-lh.googleusercontent.com/62FMK3SVtM0own4VsCbecoQJcWDKS7EsR4jw6H9FK4KVgKjKCz1_bZ_Ks-T9yx0mLzgPlLKZ0Ic33_Qg9BdW=w720-h1280",
+        "https://play-lh.googleusercontent.com/trluQagiLp4VRzUj2ReWuCZpR6V--Qfk-RfJppzswdweTXX7fL7uyNAf_NVx6lnFrZwXDvMXIGjPORoNaAb6j_4=w720-h1280",
+        "https://play-lh.googleusercontent.com/l9nBWiYskXEvQnWvFLD7EKsbPR5i3KlFgcy7H-PKjD0UIvxz7B1g1DOaTOXPla3i5086pJMG5Vpe2Gbmx0aC=w720-h1280",
+        "https://play-lh.googleusercontent.com/1SECGFRGyulfRsQ4F9OKYtAKBhI2-srI4BW2Mv8ttA4hC1Z8LnTe97hqvi8-qB52CvirqDpUyNtUCgcle4rK=w720-h1280",
+        "https://play-lh.googleusercontent.com/V_bUbqJpa_Q0qCdCThnHoUXKvMl29qNCS2b0hovq5lDAoJrh-WNSRn06wb8d59-2XeYYQK8Nnl29A-HcOlNmng=w720-h1280",
+        "https://play-lh.googleusercontent.com/7eqlHDAPil8udXKEPGznHnbvUhvB8MyMmGk2LYGGWyR1Ag0VgYIX7pXf_zQ14YokjbCTleNhKQegWE01P_BMyw8=w720-h1280",
+        "https://play-lh.googleusercontent.com/RKN1kV6Dy6O_gJQFVW7lzwBJsxZs27YY_mL_HXOFFjxh_8aiIpgMCJb96xy3yQsYHe-S9Nyd1-ARzSVhdokEgw=w720-h1280"
+      ]
+    },
+    "com.MkUs.tewahedo": {
+      "downloads": "100K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/62DQMu6iJHt5JNgWldkF078nNTpbkpFSnBRCVpMSuhNfc8qS5KRVb9XyIK_KXNPhB1ZBIGr3oSKPts1BDotcHzI=s512",
+      "rating": 4.579999923706055,
+      "ratingCount": 1636,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/-67Fs5GYoaJg9Wv8NDnIBhTpSrAriSxP3ih6xC-KFKCX__fTND02XPSGTK4KyIAUmk0REnelJ1RnwUzPrimn5w=w720-h1280",
+        "https://play-lh.googleusercontent.com/lUqU9hiCvJNSRscLgr4U88fI-j1dijvWCS-pxrVu88AAEE_TTWuaYYAiBKOtl9fftnNShFytKjT1CsrykJlMgg=w720-h1280",
+        "https://play-lh.googleusercontent.com/UbAVJx9IS5Vq1Id1K59zeMBS8HJdHrYEZAmPYN1eI8bIEqL6esDKbkbrohmWwaHA9BvPpj2LwonRlo9RvR8CXCA=w720-h1280",
+        "https://play-lh.googleusercontent.com/5Gbm1keJoNdG4IlRRAx67rrvkL2aTDb2JXQm8T-OWophhE4PQ7raJpAP0imDWkV7ehKFFLq-Ua31NuS5nZbAag=w720-h1280",
+        "https://play-lh.googleusercontent.com/LMan0fyxFgQoTTl89Pt5uUIibB1jnKtRuuiU5mWc2xeUEJLR3OxoQ5vKDoLvSu0wb6cB6_M5bZJ2eDsDC403=w720-h1280"
+      ]
+    },
+    "com.agesinitiatives.servicebook": {
+      "downloads": "10K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/XIzrCJcyVM8VnLoHQU5ZxYOlvG9FtqKYmB-PPD0s4Q_t43kba6V8gXMF-SsI9opXGfZ66dVMIjhzoFoOm_cyxF0=s512",
+      "rating": 4.449999809265137,
+      "ratingCount": 174,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/nvRXPSk36N3eKNaxTSZgB5pH15cRIn_cUyFkhkV7eVkXMC4z5CUyW5bMapbiV-qpKwBTKqDOrT8jgvwOAC2W6A=w720-h1280",
+        "https://play-lh.googleusercontent.com/qY-cRV1ekGVuoPzx7H1zf9wwRpA1BoYq7Dbqixo5UjEGBcmip-WXGv-94WpObpJ5KT2K1maTTGyCCliqR9T5=w720-h1280"
+      ]
+    },
+    "com.ancientfaithministries.ancientfaithradio.prod": {
+      "downloads": "10K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/h90cnL2cpqeIJ0WuUWz-mR7VdTXEHCOYaxoDYlviD0Mhu79s9QppP5_FTKzP6xE-GOBlSuPrjSTM-UxDhsRB934=s512",
+      "rating": 3.690000057220459,
+      "ratingCount": 203,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/ChCXqaLBFzBR0cTlwqoOjfkDp7MjkP8tN_Om-Yrr1M2dHrBhfHLNwvwQ6P2tM694yqmSCvXj04Is_2zeqhWAyow=w720-h1280",
+        "https://play-lh.googleusercontent.com/wr4qn6UI9D0iICvVtG05e4Qi7B_9oa36Vm9EnWku_G0t603gSls_lJvvWWa_DjjSfm9vkrQhLKTXmbfBLcK44bw=w720-h1280",
+        "https://play-lh.googleusercontent.com/zehc5kwV_Yylgcl_EWarkrwTeq3JW0Pi1UK90S4yIxGxGTBGjYWRp8P8zkSuYNxaMke8fz9gdczQySN9DINcYw=w720-h1280",
+        "https://play-lh.googleusercontent.com/1sRTrichXfbB6jnyWD-RnpOqNDZ7d4QEKHOBNGR6MZWG9Ml79yvUcxnkeQsAqCzcdjS2mVgvc8c2S9ITdmk7rME=w720-h1280"
+      ]
+    },
+    "com.app.copticreader": {
+      "downloads": "500K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/XUfTLk8lm1LCZwKFYSkQoEHkOIhlvx4t31HfUH0PFnt92SYGAMU2RgDoMRZNIws_i2IA1wVW08RUL-CGiIK0=s512",
+      "rating": 4.95327091217041,
+      "ratingCount": 17479,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/V1nNmba51jQnu7Ex9agdjK-GmQThwL72XFwa0kIXCfHW4LJpXZU1147fAQlnVzeyrZMggV_XDtWB8cGi7NmQsQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/6cJ6tDvOv7yg9xMgHmubCCTJImOcuS-e6p7pg_VvvyFedU5YxGkVzVdqGgKeQYZLCBp7ffa39GCnWkFuNdjCbZA=w720-h1280",
+        "https://play-lh.googleusercontent.com/OSgSnEGhVik3OBXAcm3pXXOYtxOPcbEVE7ozDGyCTvTqSyyYLxWnBeDlOTTiK3tqmXFT7pu-CzNLiZ8ry_Ug=w720-h1280",
+        "https://play-lh.googleusercontent.com/tMSEfQpQQfaQzzJPz3oOPFANszC0jfHjsbhF3O7foDSX6CiH3FbHcni1L-D6NNtxIiXPNLCFko-8ZdTFdLukmw=w720-h1280",
+        "https://play-lh.googleusercontent.com/ZKjYPzSol3J-ngEf-JzXRmlWhcAO0eRUMQZPFq5lqkOYkaBtR1JQVgwKUizLifVd1cOsPYi3qDjv2qSl-xh6bA=w720-h1280",
+        "https://play-lh.googleusercontent.com/1fKZ4GTA4KxPY9fCE61NgaVf23LemJPfn6i2-ykU01_ztmw66SrxeEx5CyTpuL6EUvEA42-oQonnBqi3aERk=w720-h1280",
+        "https://play-lh.googleusercontent.com/hmT1mMQHbBqCpE-_ZCQMbWORQ4DPVliljG3-1NfKT751FM03616x9fjIRSmpkApZ4M18idsw40xReerhTbOfyaA=w720-h1280",
+        "https://play-lh.googleusercontent.com/swaMzKtue1AX9Me18rFHtxiz3NNttQuN_3M7N7cOjt6j_CLXbQMbiOId_lHReIJuU68l4uvuTcO6op0R63CGdQ=w720-h1280"
+      ]
+    },
+    "com.application.daily_worship.activity": {
+      "downloads": "10K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/vPkPx0v-xYZnGJLos5Mv5W5yTJIZrnl0i9Gt7GPiYTteQOK3aosCLywcXbeyHrCHtFddcvSSRTvSitCZVZk4=s512",
+      "rating": 4.75,
+      "ratingCount": 399,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/k2FIeyKYIsxgedi1q48zcKBjw_ddkw7uhADEiGedyJlz3QyZdzSsHiAq1rBU-2kM0E7SecFoYASOhqG8J7yn=w720-h1280",
+        "https://play-lh.googleusercontent.com/Pn4MJWST5oD8s6tvM2G2LonA0K6a_B13HPBUMxK6QyVyUC_FF5INUMoDQyFDtf8gV5jhHfyq36I-xcj6j1uopw=w720-h1280",
+        "https://play-lh.googleusercontent.com/1Lc3wktGPP__FiCTbb-dHWDbFpshPDLIAg3xeWpbA4RHIBBIbtSlJ64unhuTqF7YUG8bpF8Ta5PN0OOu3anneA=w720-h1280",
+        "https://play-lh.googleusercontent.com/UfQjvBZxbQEmdos5WO-x9jpgWJ3da8VY-OnAtxheZnMdmm7LNqIKZDqzKcdlsw5La4fzSSwFwZI6I388fXE9V6E=w720-h1280",
+        "https://play-lh.googleusercontent.com/gtkFu3ZOTX2PCwMUILsB9wAG3tWzKPGZO2fqxdvVsUIDuzE1X3EvdWsrLW9TpsmOJk_FZK7JcTqshouecQIMGw=w720-h1280",
+        "https://play-lh.googleusercontent.com/8WgcpTqHaJk9ytlWQxRBzZ3YtAnZggTYrg7MSxfgbh6HBen85m4qi0IAksRihVSe_s9HFtBYcsuV71186jpj8w=w720-h1280",
+        "https://play-lh.googleusercontent.com/TAbrRsQuuDkQf8MykZ9cZvkKFrQpto0v67V3rxEDRcXx_H3DGkevVlmY7IL_xG1N380esPRZkC6tcRuyb5LUTA=w720-h1280",
+        "https://play-lh.googleusercontent.com/acJNSiMzejmxuSQ5LpdtHOjOjHqdD7wt3onheDr4bRABYy6_HSxV_fAbQpzfvCSX3OaGKU7_T2RVYsqpLN-OlA=w720-h1280"
+      ]
+    },
+    "com.bds.orthodox_bible": {
+      "downloads": "100K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/4iR5FX4IFRHX0uNLVay2xvPMZl_srCkftAPPM8iYX5GqGEPrI68e1NEra88gmdTbD13Mi5rSs8KXvDrJawn_-g=s512",
+      "rating": 4.643564224243164,
+      "ratingCount": 2136,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/6GdAlu1kFek8n4_AOhCy7PM3VA5-79TkzvplBgwWFOD6Syo3YXSwWsdoZtkSTQ5e9DZxxz1Fimv__vivcvxMGjs=w720-h1280",
+        "https://play-lh.googleusercontent.com/BP1FjUGFBQl6Iu0Fk9ADFmxmzQ8IGP2_3M6AgZ-7GS0iYZ2zwSkhkmBckFz2vOPf1y_y7DwZuvcWCUi01FmSIA=w720-h1280",
+        "https://play-lh.googleusercontent.com/i3lG0rAMx_sL0vcHEW6iQRdPtwlsK9nKh-hg7bYhZyChUTivZEOX3ow3kTJnNZyATHDnxsQNG7gOhEdpfww8HS4=w720-h1280",
+        "https://play-lh.googleusercontent.com/qh1WHpfyPlYUHbTDnf2MoYkLkcD-LxskSOY-bJ45Bu_6E-7X5HADAJ9B-i6nKBby5QJfqr8pV0PXvjjiWHUUgA=w720-h1280",
+        "https://play-lh.googleusercontent.com/srBYRk18w_l9E9twFd30hQrB1jWJoGJb8pqWieQ9JiRRkIMA0psTLny3qOtzmDQuMJ_A7hjFrQTTaIiZMIVB=w720-h1280",
+        "https://play-lh.googleusercontent.com/fzik4AxwAorXYyLG1NtYHSk6dYIHSwE8mNzclO-5tusRJt-ZhMZLr34bnlKcPif9gyXqR4NHStCsKOIUx8DF1DI=w720-h1280",
+        "https://play-lh.googleusercontent.com/XAGQHvGZysRqVx8f8hMyXnE50xuLRFqsk0K5hcz20BEJ-DlIt8EOqnbhvb26mwrxEIBXW8C03UW_JF97818HfhE=w720-h1280",
+        "https://play-lh.googleusercontent.com/vpg7OiDhbusBftDnt1eC1Yv-vskPmqovbf2M7CRgHdeD3CvY4yrx4ir0qU1E5LunpTFkWv7PnoabKivmMuEhNdc=w720-h1280"
+      ]
+    },
+    "com.bethmardutho.bathgazo": {
+      "downloads": "10K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/BclcYupem7ewnQq2mtGVMNrkINBRRISfQ2aWIp0ZI9Ov2w86_y_ZLeh3SYzBgMhHOCcv0nLXjZQVz-d9mmxa=s512",
+      "rating": null,
+      "ratingCount": 0,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/wZTPnzbPJEsXNPahPEhXVu7RL1WGlkgLSDGbc813gHpopwijm-hUBilfm7sjSbUtaYysPQwsgQKJ2UxK0IZPvQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/IjtmGmvmAL5cIzEa162MLT-p39Pho28l05wAvUGEV6gi_fA8tpi2OdFP8ngHutU22JB3eWyrGJUGSHWA0kib=w720-h1280",
+        "https://play-lh.googleusercontent.com/NtkaX1AqH3I5C0YAuZfVJDrqt2f7HXw0fHkvfWA_OOAwiMQBd7xrX-FjeaQULnGccUcdDsfa98dY4nNSSB9U-w=w720-h1280",
+        "https://play-lh.googleusercontent.com/LfvfIWr8BZ2Aru5rDd2GhXZUPkhujMNdVrtJ547lEzDymD1tesF9hZqTN16pNwXjfq6pHYNpvrR-5c_YVSic=w720-h1280",
+        "https://play-lh.googleusercontent.com/URkQFfHRBKS2Hn7HGnXv2mnY9ych4Z0xFTCadsj84e6ykASPH7i7af8K7_nkOo0PwenVEMbRVTfRw5rhuRwvXQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/2iVGCgGnHi9vNdYHCxqSDwOBdHrjSGzoKM6xwQRtQ4r_FEwzq4fMdcI-D2CtK3gFtGbyZkq7AwOd8Ovctys2=w720-h1280",
+        "https://play-lh.googleusercontent.com/qBCCwByh_F2aiI5Kq-kJ2UHU3Wleezg-fMoKt3XsBkxKR3RrOnAr_sE5Z_GcMFhw30yk6Enah26-aK3PN-JCpQ=w720-h1280"
+      ]
+    },
+    "com.catena": {
+      "downloads": "100K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/N9tUEOBfo902cFi4DbFO5gmcV2Ye3Dz2mMWmQGAHQfjMf4n9825-US7CTx8wTHRwbZw_DW5ZTCV6MxclRnZO=s512",
+      "rating": 4.610000133514404,
+      "ratingCount": 1738,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/1-a7YwazASbmeUG9oEI-zRsbQNRn-QhCag5PpBRorM0NysryT_6CvSCZqEUL7ZIjk4DvGj4q9mGnyYw7H4ax4xE=w720-h1280",
+        "https://play-lh.googleusercontent.com/j-dNSRL6DKRRoC0iWDODGFYQxHSSyCB5FBKiOLcE6f7ud5ZRP8SEN_GUevD05JEDprwUBurkYd_L954jNbOs8A=w720-h1280",
+        "https://play-lh.googleusercontent.com/TXyG0GvWY9EOa0QtLpMY9s0VIBMf7h_q98x32a5eiFIxdjxtNChQOEJYcSTs2iox6UMZhpOkgmpZunVGpybafQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/WY0vkQKXtM0ik-9Kv-VioX8hHfcJF7u8NRVBy0OhLIwSSqhlJOEmlV2rYp_TgFWd_Cu42aNPYkGdl4N4e-zfgQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/-CS6BtjwPPR8a15k4_a8GKBhDsTmpyqzyaSUiMvXTh00LdSWoTQafPCjjpENuHe8yQp-NN2rwkRc3QgEG7J9cw=w720-h1280",
+        "https://play-lh.googleusercontent.com/xlRml2bfndW_LiqK4Q20RAf8Hon1pwxhPYiQz_TG-3JtB_amymbR76ngJxB4LeiTfZ575JQZ_3whThhPulhYrYM=w720-h1280",
+        "https://play-lh.googleusercontent.com/bD3GdLZCr7htnTl65LK2td4s5oadv4bS3S7_LTrdByTMhIRHGL_hBJ5pqVCfGT0LSO-bk7TYx8queKAwK_XjvA=w720-h1280",
+        "https://play-lh.googleusercontent.com/paVJ4tTD6YX2cfQD1GVmLviJMqCzx956lvwkaUsavlp8xm-NTKzngiSZix1qDaN2OQBABQv-8pDvztzU83c_egI=w720-h1280"
+      ]
+    },
+    "com.geezapps.ethiopianbible": {
+      "downloads": "100K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/hzbZ4JrTm_DexikgpBWLmuzP7bb4GXMzcrsd2IxYDVBdQoNUr_GRzNjxXr1V0SWd3CWbTaDbGKTLlKeX9_Ls9g=s512",
+      "rating": 4.572815418243408,
+      "ratingCount": 1784,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/aG4-1iGSZedqDWP_OVBsFMVRzPmUW4oYhpXkOpo3oLWSSd4is4FWUp6iwUv7koX11V3P6j83gj8P3dZa21nNGQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/7MI21PYmmUGNALdv9nLb8TdSO8xX5Mazc50OUpBHJUbyL18jnwf52B9g7yuQEfBBmdJx5FenTVuOodMFeX4QRA=w720-h1280",
+        "https://play-lh.googleusercontent.com/5XpCDf9aCB3iX-wOeDWtba8pcQ_a62tZjCwM49My3QRxuddq6t4xhPMdONrjSle3jS2HHl0GbyT9O6Ios25E=w720-h1280",
+        "https://play-lh.googleusercontent.com/cifhuxjT1b4Mk21ihQA0tBqglWO_TCNcfw9Fn0h-5mlff_LDepPusuguNXQx2SJv7WpUgn_QP3A6fKDz8ZMJiA=w720-h1280",
+        "https://play-lh.googleusercontent.com/b02v51x9p7vmBwWIjbg9rHdNEgRkBC53wnm4Neh3Wl5yENnzKsyWuYny2aXHfwbgo5Q3cA58kbf0dygv-oTYcw=w720-h1280",
+        "https://play-lh.googleusercontent.com/EO-dbQn8b421Adhf0_Mswq83DYmB6kDSTrH0kD3a-3WwKfBQqcfKtQDs4Cho6XxFo2-bgCSLfvNFmxkfwaGMEQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/56aenxfm9TWQM21TRyfcUQBYwjXqbaFh1Q6tHDEBAVr3FqsY-fGz29OiBiXr0OlCKpkpjc5X0e_7D6lOGQUQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/T5P1Oes6RbqswXgiek00e_ejqdYazLdI9KfPx9LNNZQBJ_IsysWivcFSlG1EroNVLwl0RtyPegyA_ypv8ZMv1g=w720-h1280"
+      ]
+    },
+    "com.holytrinityorthodox.orthodoxcalendar": {
+      "downloads": "100K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/msomhpDeVhAOiDdXqs76DjmXQZDA31DTJHWu-bTjS5XiskTQ2ogPRnk88GIrHtWTH-qfHdWR5QRYgYLi305B=s512",
+      "rating": 4.800000190734863,
+      "ratingCount": 1549,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/5VdBgjpmgoL0lBt08ialgvtVAipQbu1KGPWZ5EREH-W7VWdeGvBpwiFIguWyldB9Dqdryfde8GFb-fS0Ia9ZLQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/YgKSbnzNkrW2T3R8xEp7cGsMnReM7CDxq4dgbWLZuArqs4_K2qhgXQkjM2vEgaMdVfabc3_WyChJalmOqlvGjg=w720-h1280",
+        "https://play-lh.googleusercontent.com/nHSdu9z93lzLfYdiAaL-GnbSMalNIYOzGC7dyLmjcLfoJbyjWrSwGRwpv5jQQ6HqnF7d-OSCWcUpbvoX4rwkJg=w720-h1280",
+        "https://play-lh.googleusercontent.com/kOmjVhqdiSD3NYtE7yydkKfawzLahDuCxvcBVj3tWc3iFQ0PWRHfXQ-gW1P3LxQWcdk4gkOb55ogpFbQfzroqg=w720-h1280",
+        "https://play-lh.googleusercontent.com/D-8UeYWdXr2V2pge7DnLQnb3ZzkNT_LQzevR0FrRkLtEX35v580NHA3Ze65gDY4ov7HA702mV5p7HojusK5jWA=w720-h1280",
+        "https://play-lh.googleusercontent.com/Isl263Lrh97NAuzhCLLYB7peTrVD9myT8CPBhbOsmyctVvugQOwmXhDyfeqpkcEJvxf78Hzm4YrhbYMU-vsCyB8=w720-h1280",
+        "https://play-lh.googleusercontent.com/2F7TO4VrAxMmu45Bqt3qtvWhglHogG6z8y6pn8w_p-fSIIHBOHW4-LWL-bCMkObqAnkvP4IKHWNpGwgWXH3y6Q=w720-h1280",
+        "https://play-lh.googleusercontent.com/sCqH9pHOxb6uLhpxW4GkA0j1XtX8cFu0mledMtJ8gMbokp_melbSOJ0Xo-RO_xR7eevwM-kYPZA-BbudN7YVjAg=w720-h1280"
+      ]
+    },
+    "com.icxclife.orthoprax": {
+      "downloads": "5K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/XzSbJKDq168wzUovCz-Mc6YN0vEay5mCtQibIaNwLhy44sZvmEMUICRC5lWyfh6eiIQXAZdnkLmq3-xfiee3sA=s512",
+      "rating": 4.860000133514404,
+      "ratingCount": 251,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/wYxGN3yAjdiaqC9fHMwCAXXyNcWNJLhnudORfGy3DUJhPx9WDQp1DY85UTYM2uMvT539NBDUIjUBz9UH1ePCyps=w720-h1280",
+        "https://play-lh.googleusercontent.com/by7GZuWDjbKjvYxCqLmBsrj893wi_6re3y-bJ1Hl5XGUmneg0z5t99u6B7fV-knupo471ezdk8QFAMgLLVLnHA=w720-h1280",
+        "https://play-lh.googleusercontent.com/Aej2cwI6uDlOTTBkWBHKwiRievA8Z7mi6FO_K4kNayFyoHE9JJbD3aQmNwZWgbG0-G68ITa-cqKbcmyOOH2W=w720-h1280",
+        "https://play-lh.googleusercontent.com/h20YGyct4MwfFrd4KKTOoZai6vM6AalvTj2D853s7arscUfvqDxuHbCY9d8AfnFXvT_LtjJDQOM3DT3sK5Zmag=w720-h1280",
+        "https://play-lh.googleusercontent.com/Bw1Gmq5eQqLJenkov6yT0YMPN9OXaD4UPc6tjrT1LLE6rMGwqQaNb2JE_HnNdIhnpBgP8FExgeVPtZ7Tc4NH=w720-h1280",
+        "https://play-lh.googleusercontent.com/BkHaHW2Dyya7GzE0bBUKBQ94OWzUNiPoMlYhOwMUYWJO3SeopJTU83mGYRVpWhr0moaf-cIrfKgAwnb1slXRyA=w720-h1280",
+        "https://play-lh.googleusercontent.com/xzJWLaaYi5gx_nuL-RePcJbRTMVYiwDpLCeaMC5pZBVCvHhpFHVidU3ktfEAxPNTezql7F0jPa32Qg9zEQgyMg=w720-h1280",
+        "https://play-lh.googleusercontent.com/t3YUBd--1sO4GnxjUmNo48pBz660DNRanG00hFR0ZpR9xhssBfIhj51mdWr4LycyWhdX7iAPaRmJuxJEqOJqQg=w720-h1280"
+      ]
+    },
+    "com.kemekol.gitsawe": {
+      "downloads": "50K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/txdGlyefKVk5YBgP7SelAdyo5KPYLgst9HhZrK79r3Lco2dMNFoO3krJCM3GWUPhGWWp9kOMlt-OCqT5BhN-jw=s512",
+      "rating": 4.823529243469238,
+      "ratingCount": 629,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/ZP8OVX0cZPt_Qu5_gbYjQa-o_RxKl0JlUtNXOksFk2bvRpoR0URcNIVymztPWP3a0H1OEaDXNEm32TvyW0TjQg=w720-h1280",
+        "https://play-lh.googleusercontent.com/NTfNno_SQbb6qxyIqW00DrN1r6abTnCUUdTwezArIY81MG5_ONGKrOxHMyeuSMuhD1GyJN3lxwr1RjRcVwndAQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/-WoYkSBVVmgngNS8miniLrOzyoqFXqy_wA1RAN_UQJpvO36FS33j79T1Wri6xEjEwnXGUf6z9LI4cT6GR1N_Dw=w720-h1280",
+        "https://play-lh.googleusercontent.com/tqWt3KB2MCjoF6fmXDORJiJJE9j5rPOuiASKZyvol9d3x_B6LO4OkUZbL2MvyiySU_MORkO6k3djfHqCErrHYZw=w720-h1280",
+        "https://play-lh.googleusercontent.com/8V-dB6bkrhXGgD3-R7tl8bgBp7vRt1u7jDcNK_RFkjCbQiJOztoXQ6jinxZ1SM8dhrBk1QJv58AJbF0qEpDI=w720-h1280",
+        "https://play-lh.googleusercontent.com/DTM9OcQaoxkTgrMkyDhERDVAmDQn9-iLOljCTkAt81l7zjMMDPgzxVvtDSfQMUZdwUvZzzBFbv8We9kaCqtOQQ=w720-h1280"
+      ]
+    },
+    "com.khachkar.khachkar": {
+      "downloads": "10+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/FCfuut2d-US6WgqZnjp5-lbxIYGMpfbxmsbi5PJNMK3GOgXKU0sLK5yM6wurhZoNlK0MAoiE0hxU8aUDrf1v2kU=s512",
+      "rating": null,
+      "ratingCount": 0,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/_AbgcJTElhtU3cLAZHcKG0Pm8DUE_nSAzwWKnFkt9WAv3M4MUaTluKB01dNECnSOf6xPWUEOHsBAcq9VGf2N9g=w720-h1280",
+        "https://play-lh.googleusercontent.com/WjToffyWzH_oUlgOJCIZCGFkQEIScBCa6nsDwQwjewlvVktTeV-gt_Ij09PzyvP6500uFtATuXhMR4I5qT2YojI=w720-h1280",
+        "https://play-lh.googleusercontent.com/qQJIjR2OlVEa7jcLQeMJ4bRSM__8QVDMzwISbO5Vy42ktTMBrbnX14ov6JzkJJE4QHGa29Mtfmmim7KZf4YggA=w720-h1280",
+        "https://play-lh.googleusercontent.com/WEFiD-Fy7EoulxVvdagzd717Gnk7m01JEeWF2W7To42k1A0gtxkz0tfKPr8Hc9vicfZpwUks2U99ZLvqkHVC9A=w720-h1280",
+        "https://play-lh.googleusercontent.com/xsyEdBvxQgRRkh6whM70SHT-8l1L-YzPXoS-thpDW8JIE4ti2KkTr4wXMp_4yUJrv9Mc7BL6fMIEpc8Pd-wdug=w720-h1280",
+        "https://play-lh.googleusercontent.com/rTGJFgK-rMCafGnwp7b4lC-YVrSutTT8NWb7WN31jGsfkfk3DlqkHpBlnkvnx3Nk3bCkCTSrlUq9Xl__RMiJ=w720-h1280",
+        "https://play-lh.googleusercontent.com/Qu8E8JudDY4XNoCBwJzBPTehv-UZklLZK795KOr51InJsBgSHk4EAjwewCPmx2R3yT0ipYqZi81XRTLbI3hR1A=w720-h1280",
+        "https://play-lh.googleusercontent.com/-MnwpaPlfM0CZUSabgWLcjeeufwWhRVez5TRs5LwABVIw19VYGu7zrb5d8Bxv5dxVjjXbIJLzINKK-6guJ6w3Q=w720-h1280"
+      ]
+    },
+    "com.kiduel.bete_tselot": {
+      "downloads": "500K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/ZX0VhyrIUu_bom431R-F3ZNUeCVl2ZyLeqj-hIhPakwTZtu_sPgoS328Fz9ChsVgpyJH9gKEofohCuIajQ79Uw=s512",
+      "rating": 4.880000114440918,
+      "ratingCount": 7937,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/1bqjcNbcQRNmgs6J2zA2w7DG5GWLZCzBSfB-mAfPGoH-17qmYNqF8mWx4sFkBmO4gK83SrG-VqR7ii7kRnWX2Q=w720-h1280",
+        "https://play-lh.googleusercontent.com/jYI5SVa7bz-9wAoep-OSfeESujeRlCTWGPvxTLcwrTenPjJw2Wx7eJHWxTDgOsjGjxYPC869nhZsX2kP_DheFg=w720-h1280",
+        "https://play-lh.googleusercontent.com/Aha6bUphk6OW1j0ObIQ2NVCWSppc6cTxOUW-lpgiHNhL9ETwHKQnsK_a119xV9-8BgvkWFKKHSqeXzBIIsIZgK8=w720-h1280",
+        "https://play-lh.googleusercontent.com/PXOHloapJTpIiuFJcbt8BAri2D2eIGGdWlrXmzTB4hQSkOuaq30enlqCpw4AvqFfftUGEYFiQA_Zx1vKjCPF=w720-h1280",
+        "https://play-lh.googleusercontent.com/5cLQu8M9-2wz7NsoSTwb1sAhQywN4oiOzgFEYIfmrltaRg2SsZVLFIkXnwhgSmASVD8W2bWeAomsTpVYlCpO=w720-h1280",
+        "https://play-lh.googleusercontent.com/fI5Rjpll12RQZDaitRTVIUV_sKp1VORqEIF5ieXsRhJDFJ0dkXFfDCFSBolZ1gJaFlQOD13PlHMYLt-jIHG1=w720-h1280",
+        "https://play-lh.googleusercontent.com/awjA7ECtE2-RUaXso30WxgVS-RZuOlXB64pwXp5PBlJOFf4oZBOtoTgWBFJ1E7J06d6E4TETfBS2XiMO14YQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/QSOhn4b572pzdu_VzSjOpxLU8qkfvq0Ud4wEY7eJw7AbdqeU1wTZCEM21wi-QKWpW-p9HhN37d0WWH7LBawmeA=w720-h1280"
+      ]
+    },
+    "com.mediaindia.qleedo": {
+      "downloads": "5K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/GEqDIqnz_0MZdj1xES13C1BlFcpT810OK8C2xXpK08jNP450bcvuUpdwmBTf8lvVIyHzra6ld26pcaL1nWM-=s512",
+      "rating": 4.636363506317139,
+      "ratingCount": 169,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/SLzk99b03nK5KlggsZ43-V5hCf8ANRyT8ZCU1Ydtaa4cCwrIvzazTc5YMuFlFE7y4fL1jyduymN7ewWXVYeSSw=w720-h1280",
+        "https://play-lh.googleusercontent.com/NEFaBe9yXRaimDc7_VsUnNPR3ppch7uwibq7J9HFxAlXsF6Wghm_ARvchrJ9MGg_NNFS6kCqQuI9HZP7hLKDLQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/Xn5Q4oum1zFMuukVxkLZkMe1-oiAUTHyV9NvxxPJaN0hKhb6a8aa5h-6IB5izQMAOXoteRCnWIfgfjOn4aTn8p4=w720-h1280",
+        "https://play-lh.googleusercontent.com/scIZBSeqKxrFpNRhvn6fuSustfM2kYrTHdJVte3j7bTtq0nknwzf1HTgUj5Pdn0vLmaXyTQRqtvsmBYv5BRx=w720-h1280",
+        "https://play-lh.googleusercontent.com/xKZngU0YPhypfmQ6t6dJGanMgbGOLeoaqPDEwzp3bIjZgULkv0OwPH-pGTMEv4h4MUETjg3mf0aXgtggnUZ-BA=w720-h1280"
+      ]
+    },
+    "com.mightys.kandilo": {
+      "downloads": "100+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/ZonoSwjNbnUnOk9yB9VWtfXrMyAyxoBRCYXk4WaUPpNq-_PjdpCqvpZPJPmG3ziEh834MB-8RxIbzh1boGv-=s512",
+      "rating": null,
+      "ratingCount": 0,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/rcp0EPTX7tD4flokV2ROUtCjvlUXgU6VOR9sfOYss2-QGJMnS4urqNymRGeDaLvje1AMgZrx2Ro1kLyUDFhv-Q=w720-h1280",
+        "https://play-lh.googleusercontent.com/jMJBtD2ZnuqX4BHJptECRT_NJTqHklmdF9w9p1-1GuH6OwQZ3m4LOWQNRqTBlgjGBjxe3Kt4o9vp6UdGXMYD0Q=w720-h1280",
+        "https://play-lh.googleusercontent.com/eWEzKcVIhP1N4Ll58i0qJhyvbCA1e22jQxwDm7gufF7zAdNNvj5FDEmNz9Sx4PeJgccBSkF-UP7MJvTMCQPz5g=w720-h1280",
+        "https://play-lh.googleusercontent.com/j8FgwG5Y5um-SvDlaMmqtGQ6LbvzX_Xll1Z3068EIBIAgKE1d6CPgYc8fzch5niWQAsjsnl3lszhl--VhlGt=w720-h1280",
+        "https://play-lh.googleusercontent.com/Y6SC8wfpM7YjvIGmN1G-H-roIM4AwEsI12MZVQHsIotN8-00S-pxxDQ8qRXJP-C7aaPwUzmLboNj05tyYJKIdA=w720-h1280",
+        "https://play-lh.googleusercontent.com/0fFuruDgAt1QwbopN5tT9JpZ6qCPcD0nXufGQk2F-RDh7zUUhnPgf-U098AdatMT7TwXk-QqWxEJIIm4sXXXWA=w720-h1280",
+        "https://play-lh.googleusercontent.com/mXlAx_s9g-UimdVHfmVD0tAXbBnLu7rpsAuuR4VYsxJm9Tynqgb2B8ysO8XR3X1V-5CCMZ44QivoJoZe4pdv=w720-h1280",
+        "https://play-lh.googleusercontent.com/t9kU6hVnLwRBGc2xlOcz4Z1dptgytn86-sf1tgAqAcE3Nk9d6T6xeBu4l7CJzl0HGECxmIq1PvRHtP_0dIPLsg=w720-h1280"
+      ]
+    },
+    "com.stjohn.bahk": {
+      "downloads": "100+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/bChpa4MQYnI6TMk9cW169ydGrHCMlM6csDW9P_VJnRTTOo1OznnvUQT9ePLFhjOGBXoLrjplIAZej0ZhlW4A=s512",
+      "rating": null,
+      "ratingCount": 0,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/0DPI6K2oY-0pD-nXRLCiD-Nw7BjkwxqOiHS0Fb0Of4L6VG4zy-SIWaeG4aQKQNmXPykcblF78tCckllRNTJuRA=w720-h1280",
+        "https://play-lh.googleusercontent.com/VD49ORWxDUbin3wF3A69NE98UtcHgUv-2-Qh7L0Jq6bATfaZHsgreIzEy7qN-8p9w3o68yN36ng6kSLkh46bsg=w720-h1280",
+        "https://play-lh.googleusercontent.com/ln3Es7A8MEO7yRxqjsfvsI-ATvn3kuxs25TkJXSR5xNrKw2h4dzO7E4xe-lwOKRQWHfSooS6M6tR6kJSvZeqGQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/Llees4BP9KLFvRD9DvIJXet28J8z1Kj0jsrJt8Z2O1Mc7zwNNkksh42yKItc4jKmuYKMLJMoOT29E15Hw3pMww=w720-h1280"
+      ]
+    },
+    "com.subsplashconsulting.s_728JTS": {
+      "downloads": "10K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/h9_lQIGaXmSFMzNSDwpm08DonX3-i9uykyz1Nlguia2GQAnIIcJ2JOi8poYH6mi4eM1yVYOAerooaL0vvoz06g=s512",
+      "rating": 4.972972869873047,
+      "ratingCount": 335,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/tLJnPs7v32HKhHMJ_C6a4qAfIREpnzhAWJvvGnIv9YExoCNLVa0nNQ_r8HiBRVW3XA6OPD92ncWO5lNLZQNf=w720-h1280",
+        "https://play-lh.googleusercontent.com/gIr74ESXD7ceuYm-U2uyYZ8bLOffG2u7tVt-nqmHYp45N93oG2Ewuv61BTUtzx8-vbqSm7RajvWivz4evGHFwQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/sB3NfoqG0t-GgVQiEcfFT_BwU_qeLewgAHHos3QBL05CvbqD4hcHoZi0vNBnbAfUK9oZobAbzAS-UhdAP5URzpo=w720-h1280",
+        "https://play-lh.googleusercontent.com/xpksBfCr7vWmRHpH-Xx0O3cl4G1M7xQJig6yOiwCTeL11fTVvye6zX1gXDQXslPRUj3wLhW4qQsNzAez9PWqtQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/p9E6gaVJg2Z9IRRJ9c63fMpWosZDfgWbMpoTokowcS0fQJ4YEtJuxWpNZh2FNRck0Sb2YUenOvO-VYhV32xw=w720-h1280",
+        "https://play-lh.googleusercontent.com/-u2rmF1JS5IYR9uPtvUX-1YkmO5ztqCVlkBhagJ-3JgnnNYl9OozEOV7U4ZLwmmpyLKBKE6FjGO7CUh1C79ZyA=w720-h1280",
+        "https://play-lh.googleusercontent.com/sLdmqxfpuNJ9atzWqIksGr7yKO9aKxEHuPlAWNs0cnmaEq4C1vFgT57TObxAZPUc3s74P4BgG4fo1wllnx1fOQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/sVmiES_TcG957Hk85MCxgP4dsuJkLRqq0I6zHqy-1aFsKGhyGeQs1fmcpOUYMR_x8lSeBt9BJs-hUSksToN68A=w720-h1280"
+      ]
+    },
+    "com.subsplashconsulting.s_9XTSHD": {
+      "downloads": "10K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/sDQ2qhghsTkeB4SuxZYf1_ZfSYA7XudAZaPI2GkuS-r4bhVwmjxkb_6VU85R86rcbL74MY7_PLVvLZOCMGU-=s512",
+      "rating": 4.945945739746094,
+      "ratingCount": 221,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/szdcmEhrov0a3fYBS5Tj7-bmOIL2K_rKKU-3zABdiLnskH2VHsNaTFXkpqG2lpxmHqvdN2gGwCIr5EUvXawG=w720-h1280",
+        "https://play-lh.googleusercontent.com/r0VWhkyZQMYsllR1XzJEPcu2djgTVCBOZ_nwOKX4ObEhAAn3tQ7BWYmhPP4APEItHb_SP6FGpK0cf8qBoaWg3g=w720-h1280",
+        "https://play-lh.googleusercontent.com/aS7OVTr8N47u-UKqDWLZS7jLA7dLeUoDNDyOLXQVwO9l_08AwtPuqRLvUuK9TwsU6Ut2zTXSIiLHvvtLuJHo=w720-h1280",
+        "https://play-lh.googleusercontent.com/oSW8c94X8GryLxqqUQGWt5Ayk_kXRfdWOUn5ik2b7h7Cm45py2CxxlK1uB5wiLxpEzRIPdZa5CoKQJIyGeuy=w720-h1280",
+        "https://play-lh.googleusercontent.com/1HdsBqb-dTDnUlxi5c6l9JKGNSmzxQoZ4FRUGMlw-3XekXMTwQ4IhzMS1PceVd6QN40xIm2K45dFGWdpdOju=w720-h1280",
+        "https://play-lh.googleusercontent.com/fuy22xecdaVTwXsa1fgm5C_Tvzdiwi-eNfK-14SJyWg6GwbyDHyFpVe9rK4iavRKwWfhLkc6z3TNedM3zAg=w720-h1280",
+        "https://play-lh.googleusercontent.com/g8eMhOMtSIRpKzle-hnXVkh3otvnlFYO6ch9gKWLJ4HUxvWj7u8M66oghx3OHWMJYV2r5Ki5BMpotvpnDK4UwA=w720-h1280",
+        "https://play-lh.googleusercontent.com/Y4_I6URGjPAkQ3u0fq119l09g4e1NfwiirT01oX-LAlshf-at7E207JlHE51TZTJyD6c_cjKmyOIZLtUGHbM8g=w720-h1280"
+      ]
+    },
+    "com.trabdin.qadishapp": {
+      "downloads": "5K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/D8vURr3IqXKolp55ukuImhnkX3m-4P2_lOoNql7trC6xMhzVHgQBrYzkp85P4LCovgPxJRjXUmOQWbtjELr1jw=s512",
+      "rating": null,
+      "ratingCount": 0,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/x14e_feU9qo84EJzDX36xYo1xhdqOMleN6J-CH1q3wKfIqXfpfCpl3wY0Eke2ZdjXorEU92PnU51gXVmcYQbpQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/bn4CDphCvIeGDOz6oQy6cfBTb7zKat9fMBqOldpmCah-BAPN7ZLZTm_HN45pSR3EuRvhs_8t-IEWL8CWLN4oIg=w720-h1280",
+        "https://play-lh.googleusercontent.com/37wUabH2Jgh_ghvVCkXKjPRaDtAF6ilJfBscMVEFnBp7WX5JDjigU1SBueUilOxDd_iprw13CFzk2AqegPHxsQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/12QDu-yZ4f5oRJXUbrbfpvmD71A1dhsktvUiq_Us-dvG4iivc5lsEwbU5KP03S7733thkaypWt6_7q399yBMrQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/CjZv0WILAz4zXRnEc7pFf3_Q7kxDWgjafrjtVyUjMv41FEE0qWZiGCLb0C8c1MtwJOCDGCKI5jRcr7HmBq8u=w720-h1280",
+        "https://play-lh.googleusercontent.com/pFxbQVv1wtA-XGEcJAnUQgJS-iaOBcMtChk6vs47P01KCAQ4HDyd3u-b-DBIwQ35FzCWj1w2qNTh2q7f147X2Q=w720-h1280",
+        "https://play-lh.googleusercontent.com/BJMynT5g6goQOnaTBMWZQDxDEZcFisD5Htu_70Fnv0IvWvTa4ysYg6srjibHw84EGDCO7rqmYWyCttexatCB=w720-h1280",
+        "https://play-lh.googleusercontent.com/SnjfcyUFCpLdz2A7Ie9cAADtTm_3CNieJR-r4hNCZf7VEInI33mUQlytHDzDVV8YW9wArNqd6erdPS1b-lVSeg=w720-h1280"
+      ]
+    },
+    "org.dswa.lrd": {
+      "downloads": "1K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/46pJUKyzfM-YQ9l0QKTrFF-7jmww6NuwbzSeuNCKlhxCUuqdVek49v5VKe4QnAGyCGwI8VqQisU9hFk6kBFSlA=s512",
+      "rating": 5.0,
+      "ratingCount": 16,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/O-_h-vf0RRQgcaXQsElYqNKVeN2tbvACc7HUGCFaMEG-6dU8Ovg1MH0afH5e3CX2jubhALz7onAWfg0UgjjigX4=w720-h1280",
+        "https://play-lh.googleusercontent.com/9gFboeR21oY8SQxHfaz-kI-TogYMox2JK7PrUavdlugRvT-Dhik7vyXEdqFM1ASKZqSy4xCipjYZdEUXlEu-Nw=w720-h1280",
+        "https://play-lh.googleusercontent.com/77sIEfjYlnBUeB-gPOdqf_J_thFaP6dOD398cY0uTTdNsi7gSAPpmkvqC32G16ZEzuNgHLmsi0erHAjza1qyLQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/FjLF0qxErfxUBToLu6lN4Gg_HyPj7uY9a8baQ2lPNiOJ5Al5RqQlDgIDK8rCjfYNP9nWOmJcZatiLJFEtDqH=w720-h1280",
+        "https://play-lh.googleusercontent.com/8I3sM-l9N1psqEBoDcBf0fp3n4mTv74Aw8hquJXfmQghdaiPaZAr48xN_HXJ5_qvHL0T8qYhOxs0nMeipw0-=w720-h1280",
+        "https://play-lh.googleusercontent.com/z58UADUD-BjCnSXwvjPasWQ-w41nOfgMX2sbkJI61hxq_DsnTjI8tRpv4vBBT5YmExfAozU4qqK2v4NwIbqzkg=w720-h1280",
+        "https://play-lh.googleusercontent.com/cLH2haKMcgTTQtl7gEm6veItQ2XgBxyDK0zc_GARokQ7eaWgnSQF5Aeg_Zzjhos2koO1th157KJiype6AUJD=w720-h1280",
+        "https://play-lh.googleusercontent.com/bxjXgkLxu-pnoE9W0659YDggqag00BOIoXiY4TrnlpL411MoLRE9Ep5Htv-eqVM_JdUwkIrERdaviFgbeNathxc=w720-h1280"
+      ]
+    },
+    "org.goarch.dailyreadings2": {
+      "downloads": "10K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/6aRpkGUVqZi_z1nb12iPbVozAFl3B_Jz3ZqzS7Jm3OkpRamMata9TOONBUNDX0WnRyR4ntg3T4N8GLohprN5FA=s512",
+      "rating": 4.851351261138916,
+      "ratingCount": 116,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/fSeIzG77e8ogaue9i0bScrGr93b6NdDefDmIvaWPVG-WDX3y1FaM6RJsJj3vZ4d_hKC4m3zm366PpogcutCWng=w720-h1280",
+        "https://play-lh.googleusercontent.com/hq9rC5ujQHsgTMzaBxIbReYr6up5WioaHHOaaBHQCidhMKd6x9vAfbnxNdR_la1awj8wd-MvPTd_OwVeXekSe1o=w720-h1280",
+        "https://play-lh.googleusercontent.com/Wzz4KA4rK1Zdo9TZsNzhy5PlnhKiiaLrrcvYSyXpm6seDFm4lOM7YJRJDABdGv4Mgd7ET0jZUHYU-tiGBeamdg=w720-h1280",
+        "https://play-lh.googleusercontent.com/CRgH8LM0EfZPcp3P_iRDLiKH3KnDvvXs_4Q1qV4pOGp3RduIyC-UfO19OupZLxofnpuIyHEcZcAK6lXaoeQU=w720-h1280",
+        "https://play-lh.googleusercontent.com/Or9ZTid9tpi2onyX71fW6DDjbaHw6HDr_Ll5YAZRtyXpxCq_5O2tkHS7KhoKVnsG_084TVrigpV4Ymj4bMXFdg=w720-h1280",
+        "https://play-lh.googleusercontent.com/-lQ9X_POYv2F7ZDBn1vULDZKLjo85vY8kZpRufm_pPRnepJv_WsGFAmXrMSGrXyr8K6mQNnabctouFIA6cvptg=w720-h1280"
+      ]
+    },
+    "org.goranda.mezgebehaymanotpro": {
+      "downloads": "1K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/GU4QMe97w7nm5EQ9s2f_ES0qAxsPMl_OK1ilNUPSsxGvVfGyyDOZsEEYdAfqLxvMVsYOw1CuylBXI-TxDyH85Q=s512",
+      "rating": 4.695652008056641,
+      "ratingCount": 56,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/Majb72jgEhlK8c7z6r5AhhNc6QxLuq9H1SuZeh5agZluk1NAirIfJxa63eyfRN0RJEhizk9KL-5WwcioMLvXfWM=w720-h1280",
+        "https://play-lh.googleusercontent.com/uIrOyg2KjNA6PteZUz3PDIdA-djc3Pk8BVDU8TQe3-NpxMNJQAPK5aU4iFoqGpgDZef5JuJ4biaNJR8VnUQA5w=w720-h1280",
+        "https://play-lh.googleusercontent.com/ldD8sXP04EYY50RS03pvjnJm53P11lVRrFRIt9erko2Lunt8uJwb2QiCG8B50DuRQEoBJw2nayeL2S8PzgqF=w720-h1280",
+        "https://play-lh.googleusercontent.com/ztvdiX8828F-10MNPbZorLuGm8k7pSXm2IKsX3mcjAc_NPoZ3y5yue9PvP_hlqqC3xyqxKn-XVh3NlfxrHsC=w720-h1280",
+        "https://play-lh.googleusercontent.com/3T_WN3DfJTmif51B3vYgX3nEMVyWTjWwpM2F558OoHB71G2tlMvnKFKuYwIZ5AmgSHBvKwXtXmvSdm08emGu=w720-h1280",
+        "https://play-lh.googleusercontent.com/uVPCdKio0_eTvvwfYC7qqgljcCLW_mht92zEGmMhgieR_WBFL5RJ-anv0cpaJEeQrPKwWurJEQi27-EF6UtI=w720-h1280",
+        "https://play-lh.googleusercontent.com/mUDbnqtwQn6c6t7RBAoEbOvS13p1AWFt_1egU9Nzwo91ffMSXr9DU9K2rGjp3RDqWNHrgPY9SQxQItcpc1hj=w720-h1280",
+        "https://play-lh.googleusercontent.com/uxpMEusTKxHuViey5DEYtJaWjXEetwIAg0ilRFOxbzDVpC8AoJQi4crCnJwQef7yHiSWk22Gb2pdAsBRdeEofTE=w720-h1280"
+      ]
+    },
+    "org.lacopts.spiritAndTruth": {
+      "downloads": "10K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/kGD2tWV7puHipBBLQ1XZ5XpwYFdp2Wuf86tdBT1pRjTCuS7JP7MEXyftZA1Ue7vva8ttNj5WrkkZm1UXqrUtels=s512",
+      "rating": 4.291666507720947,
+      "ratingCount": 110,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/MN6MADrSuyDU31fwLKmYyg5F7eFRok7yjRLZzxoOxNMJUrYVnbd9UW774Tsh_fih9u0p2u3YrCNYrkjPnyvWU-8=w720-h1280",
+        "https://play-lh.googleusercontent.com/SsQFaDKBUZi8n5O4V2v3PmuACVBeZlqW3lSdPFp1lqHQoeb9MTJGDfmMXn4OiNUt2iO3fbRA9YXNyNWkUWVr7Q=w720-h1280",
+        "https://play-lh.googleusercontent.com/iS3yAaVkP5RxdY1sKaZ7ZuUlSq5aZYY64n3lJAXU4_SPDCBM00ecICUKatL7KsonA5TcwrM2DnG0Rv-E3KuQEQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/OVocYJyojdLc6Hbbp3nmGRtATQHUixtdgZaP-ib8Xz1MCLauEzdz7a6BAdPDCKImN1qfoGsQ39xT-PqspDhB=w720-h1280",
+        "https://play-lh.googleusercontent.com/41qGFUw9zEjslGamC764dlr3mspUXcJBrX2SCwjO33t30S4uanVheGgI2jZB-LOQgxIpc4bEm0s1I-BJMFFu=w720-h1280",
+        "https://play-lh.googleusercontent.com/5f5xOC76cq8enKx3RCLV8UyA9Co6SQS_G6CzZRrJjPlcDnEkQcNkXDNBndUEbexrqagB5YCvzO2wsIgSrdY0LkE=w720-h1280",
+        "https://play-lh.googleusercontent.com/4dTXQlRqxn0EDehc2G6msjSFfpCyaua-2nB7mU660QJ8cgiMq2B_k-X-5wvTGj8fBvJELVtrOKzYbHmQaIWE9A=w720-h1280",
+        "https://play-lh.googleusercontent.com/q8vpUhWZDPUEv2NoGWsCJOLxqkgiTNzEbbUgeys3Y4kR7HfV87I0i5e1ffhUfXk6kNPeSjXp4bYfQMoKOB8V=w720-h1280"
+      ]
+    },
+    "org.patristicnectar.app": {
+      "downloads": "10K+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/FiAm1GtSDMKLQHNEVx4bHvNSu4nO_h_OEYcGymwit3IKMRlk_jBbI0gqV_XQaCfk_VNnuTKGcCR2yrYwU7cdvQ=s512",
+      "rating": 4.96999979019165,
+      "ratingCount": 1440,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/zu7CUDekX8M3hAuleEzwiA-cj8YMx5sXezRfR1OMt1Ed3HmW4w43l9qdb84LcYQUBNZ7_U4Ec7eX-N4RC0xM=w720-h1280",
+        "https://play-lh.googleusercontent.com/7om0MGtsfG7Zuc9PzpT2UvvXH3LaWZQ3cGMY_P-I7bKExUHyNzdF-hjVLJm1dk70R6natSn9gyxUBT_l2OR-Xw=w720-h1280",
+        "https://play-lh.googleusercontent.com/Sxg481FiOlTTKuumICw9UrieETRLSyyBLmSsaYiqCFo5VtM2rWwTzxXuFZiLV5YlhBzNAEyx8S9Pcr9wXWI62dg=w720-h1280"
+      ]
+    },
+    "uk.co.glassboxx.hty": {
+      "downloads": "100+",
+      "fetched": "2026-11-26",
+      "icon": "https://play-lh.googleusercontent.com/4Ci0pL2Do4r_iL-S58_uciIgB9I6j3dmnn9F8SFH-uhK65N-nrRhE4m0T3JbA1gdTTRmAHv57YOH58X6JhqCTg=s512",
+      "rating": null,
+      "ratingCount": 0,
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/R4NoS-3M-x8hodas04XZX5R2Mm--VODVFjujNUwME-VyaHvSoJO_-eOpFOEwecOA0iBh_NDcFnmpaz4HBGSq=w720-h1280",
+        "https://play-lh.googleusercontent.com/Gocii49QYETl8uo7AZ2IacvEBTow0PhBzNkO8x5OLoLc7exS63hbcpK-4zxYUdqpiQW6F1rvvxy5so_Z2og8lQ=w720-h1280",
+        "https://play-lh.googleusercontent.com/2EMnqo2nWDNFF1B8sZ148I1qgG7LOuoyOXYXbD1tHLnlXGvlBBvSoXoBMe5_jHYAO-luSxKWEE1Och2y7g8J=w720-h1280",
+        "https://play-lh.googleusercontent.com/O_gQ2TLNZm-7AKy2foLsJ-S-86sIXKsANUuOtIFvNSWVW8ijpoobg6_CU-Gsd__JFmosj6SR9Fah8YPJs73a=w720-h1280",
+        "https://play-lh.googleusercontent.com/ZpNHVENIZ_CyTpIFy_1RiNbIQNw9gsgA72v5q3piammxz8cl0ummSPjb1736I6A7zXcMvQ3kI3PeUb3cgNULtw=w720-h1280"
+      ]
+    }
+  }
+}

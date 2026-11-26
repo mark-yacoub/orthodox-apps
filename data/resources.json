@@ -1,0 +1,2024 @@
+[
+  {
+    "id": "daily-worship-armenian",
+    "title": "Daily Worship (Armenian)",
+    "subtitle": "Armenian Apostolic Church Liturgical Calendar & Book of Hours",
+    "tradition": "armenian",
+    "audience": "tradition",
+    "categories": [
+      "liturgy",
+      "calendar"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/daily-worship/id492407486",
+      "android": "https://play.google.com/store/apps/details?id=com.application.daily_worship.activity"
+    },
+    "developer": "Tigran Khachatryan",
+    "description": "Primary liturgical resource for the Armenian Apostolic Church, featuring the Armenian liturgical calendar, daily Scripture readings, and the Zhamagirk (Book of Hours) for the nine canonical daily services.",
+    "features": [
+      "Armenian Apostolic Zhamagirk (Book of Hours)",
+      "Daily scripture lectionary and feast commemorations",
+      "Classical Armenian (Grabar) hours, with modern Armenian, English, and Russian texts",
+      "Explanations of fast days, major feasts, and each Hour, plus prayers of St. Nerses"
+    ],
+    "metrics": "★ 4.8 (10K+)",
+    "popularityScore": 4.952,
+    "yearEstablished": 2012,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/df/fb/37/dffb37de-6180-8214-a935-63b81ee2fc82/pr_source.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/ef/3f/d9/ef3fd9f5-2fd0-b622-b3d4-9a6f9f8d8020/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/8a/db/af/8adbaf6a-be42-3d22-8ea4-b8edc7935776/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/49/4d/c7/494dc750-d4dc-6023-ccdf-b3539f9e18d4/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/45/56/36/4556369a-990c-4c47-3496-85215c4fa239/pr_source.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "fast-and-pray",
+    "title": "Fast & Pray",
+    "subtitle": "Armenian Apostolic Spiritual Calendar & Fasting Companion",
+    "tradition": "armenian",
+    "audience": "tradition",
+    "categories": [
+      "calendar"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/fast-pray/id6739975074",
+      "android": "https://play.google.com/store/apps/details?id=com.stjohn.bahk",
+      "web": "https://fastandpray.app"
+    },
+    "developer": "Fr. Mesrop Ash / Fast & Pray Team",
+    "description": "Personal spiritual practice companion tracking Armenian Apostolic fasting seasons, daily prayer rules, scripture readings, and charitable milestones.",
+    "features": [
+      "Armenian fasting season notifications and tracker",
+      "Daily scripture and meditation guides",
+      "Prayer rule companion and spiritual progress journal",
+      "Modern clean UI"
+    ],
+    "metrics": "★ 5.0 (100+)",
+    "popularityScore": 3.0,
+    "yearEstablished": 2025,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/55/9e/fe559e74-f2cc-accc-6eea-ab271709e57f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/91/30/db913091-c4bc-0877-77cd-d70188846ea0/1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/40/a3/1140a32a-6b27-6377-ecf7-a299b07bae7f/4.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/29/01/e6290127-01a8-cc76-5780-ef38a32d7535/3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/f7/0c/5cf70c79-73b8-0fc3-6e6a-ef16303233ca/2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/a0/b1/7aa0b151-e03e-c309-8b8b-985ccdfac587/3.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "vemkar",
+    "title": "Vemkar",
+    "subtitle": "Armenian Apostolic Sermons, Liturgical Podcasts & Daily Lectionary",
+    "tradition": "armenian",
+    "audience": "tradition",
+    "categories": [
+      "sermons",
+      "liturgy"
+    ],
+    "platforms": [
+      "ios",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/vemkar/id421691043",
+      "web": "https://vemkar.us/"
+    },
+    "developer": "Eastern Diocese of the Armenian Church of America",
+    "description": "Official digital ministry and educational platform of the Eastern Diocese of the Armenian Church of America. Vemkar (meaning consecrated altar stone) provides Armenian sermons, daily Scripture lectionary, liturgical podcast series, sacred music, and parish connectivity.",
+    "features": [
+      "Vemkar Topical Series, video lectures, and spiritual podcasts",
+      "Daily Scripture readings and feast commemorations of the Armenian Church",
+      "Armenian spiritual, liturgical, and sacred choral music streaming",
+      "Prayer requests and parish directory connection"
+    ],
+    "metrics": "★ 4.4 (8 ratings)",
+    "popularityScore": 3.477,
+    "yearEstablished": 2011,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/a7/c1/4c/a7c14c4c-b924-52e3-fbaf-385c46e71b1d/AppIcon-1x_U007emarketing-85-220-0-6.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/a2/55/2a/a2552a77-6220-6eb4-992b-a3208cd841c4/mzl.ksklmclp.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/e5/0c/d4/e50cd449-a7ce-2c64-c30c-8bf9eb254151/mzl.xienxsnh.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/b6/14/8f/b6148f70-211d-42a7-ef2e-22e782434702/mzl.bpaknygw.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/ce/0c/ae/ce0cae8c-d1e8-61fc-6ad9-b55f271299e5/mzl.uanfysfx.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "kiraki-armenian",
+    "title": "Kiraki (Կիրակի)",
+    "subtitle": "Armenian Church Liturgical Companion, Giragatsouyts & Music Scores",
+    "tradition": "armenian",
+    "audience": "tradition",
+    "categories": [
+      "liturgy",
+      "hymns"
+    ],
+    "platforms": [
+      "ios",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/kiraki/id1437006900",
+      "web": "https://armenianchurchmusic.org/resources/kiraki-mobile-app"
+    },
+    "developer": "Sacred Music Council of the Armenian Church",
+    "description": "Official liturgical and musical companion by the Sacred Music Council of the Eastern Diocese of the Armenian Church of America, providing weekly Giragatsouyts lectionary readings, liturgical music scores, and choir audio tutorials for every Sunday Badarak.",
+    "features": [
+      "Giragatsouyts liturgical calendar and Sunday lectionary readings",
+      "Full music scores and notation for Sunday Divine Liturgy variables",
+      "Audio recordings and tutorials for choir directors and singers",
+      "Pew book texts with Classical Armenian, transliteration, and English"
+    ],
+    "metrics": "★ 5.0 (11 ratings)",
+    "popularityScore": 3.74,
+    "yearEstablished": 2018,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/70/ee/a9/70eea9a7-f91a-ded7-16bb-a618d877263e/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.jpeg/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/09/26/fd/0926fdc6-3e68-eb0e-5309-59b1ec0ecd2f/c5a09185-1e07-4c61-b6cb-48251238b8bc_1242_2208__5.5_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/03/67/11/036711f2-3178-972a-9ee4-4c9cc169b54e/05fe6a60-2a65-4d84-8603-c20007cca5d6_1242_2208__5.5_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/3c/34/1c/3c341c60-dae3-c3e3-1143-c52722d2d21e/62689bdb-a517-49b5-a4a4-fccfc5a82f15_1242_2208__5.5_4.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/6e/9e/65/6e9e65ec-750d-046c-b710-a86217e8ab42/785a8659-94f7-46bc-b36e-2392355300d7_1242_2208__5.5_3.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "khachkar",
+    "title": "Khachkar",
+    "subtitle": "Armenian Apostolic Bible, Badarak Liturgy & Prayer Companion",
+    "tradition": "armenian",
+    "audience": "tradition",
+    "categories": [
+      "scripture",
+      "liturgy"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/khachkar/id6793219581",
+      "android": "https://play.google.com/store/apps/details?id=com.khachkar.khachkar",
+      "web": "https://khachkarapp.com"
+    },
+    "developer": "Eduard Ohanian",
+    "description": "Comprehensive Armenian Apostolic companion featuring the complete Old and New Testament across Armenian, English, Dutch, German, and Russian, the full Badarak (Divine Liturgy) with phonetic pronunciation, the 'Havadov Khostovanim' prayer cycle, liturgical fasting calendar, and church directory.",
+    "features": [
+      "5-language Bible (Armenian, English, Dutch, German, Russian) with 365-day reading plan",
+      "Complete Badarak (Divine Liturgy) with Armenian phonetic pronunciation",
+      "Havadov Khostovanim 24-hour prayer cycle across 5 languages",
+      "Armenian Apostolic liturgical calendar and 10 fasting periods countdown",
+      "Armenian saints, monasteries directory, and church parish locator",
+      "Fully offline with complete privacy protection and zero tracking"
+    ],
+    "metrics": "★ 5.0 (10+)",
+    "popularityScore": 2.0,
+    "yearEstablished": 2026,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/96/e5/dc96e53c-559f-e9d3-1ecc-2140d860cc79/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/ea/04/2bea04eb-7d37-937a-5de1-d3bea19adc82/01-today.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/48/5c/3f485cfe-d9b1-559a-9420-3099c8ea56ae/02-bible.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/6b/c1/796bc1e8-8746-224d-cb56-37ed6a168d0e/03-prayers.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/ca/5f/90ca5ffc-61ab-2c78-0c0b-2a4c7a2d7801/04-badarak.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/bb/3b/d4bb3b29-21e5-ded3-a49b-7e09b8e71ee0/05-fasting.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/84/4b/f7844b03-fb72-735e-e725-0e49582974cb/06-calendar.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/99/ef/9a99ef34-6c32-1d48-1930-ec3edfd4d870/07-saints.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/51/9a/0b519a7f-e182-fee1-a931-6f6d0c3c8921/08-teachings.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/69/aa/ff69aad9-555f-52bc-0e15-a5cf78e0e443/09-places.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/12/5f/cd125ffb-82f4-bab1-d56e-10a2aefe1faf/10-parishes.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "armchurch",
+    "title": "ArmChurch",
+    "subtitle": "Armenian Apostolic Church Guide, Feasts & Directory",
+    "tradition": "armenian",
+    "audience": "tradition",
+    "categories": [
+      "calendar"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/armchurch/id6443700675",
+      "android": "https://play.google.com/store/apps/details?id=armchurch.esterox.am"
+    },
+    "developer": "Esterox LLC",
+    "description": "Official Armenian Apostolic Church guide platform connecting clergy and believers with feast calendars, church directories, clergy profiles, ritual information, and daily prayer guidance.",
+    "features": [
+      "Comprehensive Armenian liturgical feast calendar with descriptions & notifications",
+      "Interactive church locator with navigation map and parish history",
+      "Priest directory with clergy biographies and parish contacts",
+      "Guidance on canonical church rituals and service appointments",
+      "Occasional and daily prayer collections"
+    ],
+    "metrics": "★ 5.0 (10K+)",
+    "popularityScore": 5.0,
+    "yearEstablished": 2022,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/70/8d/84708d9c-718c-8907-fd79-fa5a68c57221/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/a0/68/13a06882-9ef0-bdd6-2846-54b3cccda0cf/63983929-4ca6-432d-aafb-8bc46fd112eb_ceremonies.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/5a/6f/055a6fcc-26ce-65a4-d49e-ce86d987872d/e1c78fc6-122e-461d-9bb8-af8b952ea8db_churches.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/8a/4b/558a4b8c-cc64-09b9-d5c4-6584786e446e/da94fd3d-b429-453d-a2bd-6d33a0562c52_holydays.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/b8/74/c7b874c0-8380-262b-efe4-00c24e33091a/61bfd1d6-09e3-4169-ae01-127d7b13e1b5_priests.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "armenian-church-music-archive",
+    "title": "Armenian Church Music Archive",
+    "subtitle": "Sacred Music Library, Liturgical Scores & Audio Chant Archive",
+    "tradition": "armenian",
+    "audience": "tradition",
+    "categories": [
+      "hymns"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "links": {
+      "web": "https://armenianchurchmusic.org/"
+    },
+    "developer": "Sacred Music Council of the Armenian Church Eastern Diocese",
+    "description": "Comprehensive digital library preserving Armenian Church sacred music traditions, providing choral sheet music scores, audio chant recordings, Divine Liturgy (Soorp Badarak) arrangements, and choir educational resources.",
+    "features": [
+      "e-Sharagan digital library of Armenian liturgical scores and sheet music",
+      "Audio chant recordings covering Sunday Divine Liturgy (Soorp Badarak)",
+      "Hymns and kanons for Daily Hours (Night, Morning, Sunrise, Evening, and Peace)",
+      "Feast day hymnography including Great Lent, Holy Week, Nativity, and Assumption",
+      "Educational resources, choir director guides, and liturgical pronunciation tutorials"
+    ],
+    "yearEstablished": 2017,
+    "iconUrl": "assets/icons/armenian-church-music-archive.png",
+    "screenshots": [
+      "assets/screenshots/armenian-church-music-archive/1.png",
+      "assets/screenshots/armenian-church-music-archive/2.png",
+      "assets/screenshots/armenian-church-music-archive/3.png"
+    ]
+  },
+  {
+    "id": "coptic-reader",
+    "title": "Coptic Reader",
+    "subtitle": "Complete Liturgical, Katameros, Agpeya & Hymns Library",
+    "tradition": "coptic",
+    "audience": "tradition",
+    "categories": [
+      "liturgy"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/coptic-reader/id649434138",
+      "android": "https://play.google.com/store/apps/details?id=com.app.copticreader",
+      "web": "https://copticreader.org/"
+    },
+    "developer": "Diocese of the Southern United States",
+    "description": "Comprehensive official digital prayer book containing the entirety of the Coptic Orthodox Church's liturgical texts, daily Agpeya prayers, full Katameros readings, Psalmody, and Feast rites in Coptic, Arabic, and English.",
+    "features": [
+      "Dynamic service generation based on the church calendar",
+      "Trilingual side-by-side text (Coptic, English, Arabic)",
+      "Full Agpeya, Katameros, Synaxarium, and Divine Liturgies",
+      "Presentation mode for church projector display"
+    ],
+    "metrics": "★ 4.9 (500K+)",
+    "popularityScore": 6.683,
+    "yearEstablished": 2013,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/24/33/ec24336c-a53c-d6f1-fba3-b53a9f06abdf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/c0/fe/e8/c0fee850-c073-b39f-3de7-d6030d94404f/mzl.xwcsjbsx.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/a3/36/b1/a336b11f-6118-1585-cd44-0dceb795a261/mzl.usncpzaa.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/9b/26/3f/9b263f3d-905d-a820-6f8c-eeef16707aa3/mzl.jybpmbje.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/98/5b/01/985b01c7-05f5-c000-1a22-f9130a578e05/mzl.dzepghrq.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/71/a7/cf/71a7cfa6-6253-2f84-497c-4faf1fe1452d/mzl.ncvjbjid.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "catena-bible",
+    "title": "Catena: Bible & Commentaries",
+    "subtitle": "Verse-by-Verse Early Church Fathers Commentary",
+    "tradition": "coptic",
+    "audience": "orthodox",
+    "categories": [
+      "scripture",
+      "patristics"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/catena-bible-commentaries/id1218663640",
+      "android": "https://play.google.com/store/apps/details?id=com.catena",
+      "web": "https://catenabible.com/"
+    },
+    "developer": "Catena",
+    "description": "Read the Holy Scriptures accompanied by thousands of verse-by-verse patristic commentaries from the Early Church Fathers (St. Athanasius, St. John Chrysostom, St. Basil, St. Cyril of Alexandria, St. Augustine, and more).",
+    "features": [
+      "Early Church Fathers verse-by-verse commentary",
+      "Original Greek Septuagint (LXX) and Hebrew cross-references",
+      "Multiple Bible translations in English, Arabic, and other languages",
+      "Community reflections and patristic search"
+    ],
+    "metrics": "★ 4.8 (100K+)",
+    "popularityScore": 5.969,
+    "yearEstablished": 2017,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/f4/92/1cf4927e-02e1-0827-02b2-a652f513370a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/e1/c5/abe1c5ef-dfe7-9a35-52cc-bd6d31a8837c/en-US-APP_IPHONE_61-01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/bf/64/71bf641e-f604-6afc-f1b8-dee68f573b15/en-US-APP_IPHONE_61-02.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/42/59/8042591f-f9bc-ca91-8fd5-99491c95512c/en-US-APP_IPHONE_61-03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/e1/b4/b0e1b49c-655d-0313-d94f-bae946bfd056/en-US-APP_IPHONE_61-04.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/68/80/f86880ca-9948-7135-8517-8567980df680/en-US-APP_IPHONE_61-05.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/2e/12/8e2e12e0-fd05-5c21-0b99-c5c2e19d257f/en-US-APP_IPHONE_61-06.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "upper-room-media",
+    "title": "Upper Room Media",
+    "subtitle": "Orthodox Sermons, Podcasts, Lectures & Bible Studies",
+    "tradition": "coptic",
+    "audience": "tradition",
+    "categories": [
+      "sermons"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/upper-room-media/id1172592102",
+      "android": "https://play.google.com/store/apps/details?id=com.subsplashconsulting.s_9XTSHD",
+      "web": "https://upperroommedia.org/",
+      "github": "https://github.com/upperroommedia/web-app"
+    },
+    "developer": "Upper Room Media",
+    "description": "Rich spiritual media library featuring thousands of audio sermons, chapter-by-chapter Bible studies, and podcasts across global Orthodox speakers including Fr. Daoud Lamei and HE Archbishop Angaelos.",
+    "features": [
+      "Curated topic playlists and speaker channels",
+      "Offline audio downloads & background playback",
+      "Verse-by-verse audio Bible commentaries",
+      "Worship music, teaching videos, daily readings, and CarPlay support"
+    ],
+    "metrics": "★ 5.0 (10K+)",
+    "popularityScore": 4.991,
+    "yearEstablished": 2016,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/36/f8/5c36f8cb-eeab-5c80-e7f3-dca7ce8dd210/AppIcon-1x_U007emarketing-0-8-0-0-85-220-0.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/21/06/5c2106b4-5199-1344-352e-0fa4b36cf071/1_430.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/dd/68/b5dd68fb-bffd-6a16-3c01-08fdb3454a06/2_430.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/d6/80/19d6802c-5bc5-eecc-1c77-cba4bfac979e/3_430.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/bd/a4/66bda42b-9a3e-c58d-c10e-6e1487d8b396/4_430.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/a4/59/90a459c7-3c86-4337-ee1b-2d55945ff186/5_430.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "hcoc-hymns",
+    "title": "CopticHymns",
+    "subtitle": "Definitive Academic Coptic Hymnology & Master Audio",
+    "tradition": "coptic",
+    "audience": "tradition",
+    "categories": [
+      "hymns"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/coptichymns/id1477533226",
+      "android": "https://play.google.com/store/apps/details?id=com.subsplashconsulting.s_728JTS",
+      "web": "https://copticheritage.org/"
+    },
+    "developer": "Heritage of the Coptic Orthodox Church (HCOC)",
+    "description": "The definitive academic audio library of Coptic Orthodox hymns by Deacon Albair Mikhail and HCOC, preserving ancient chant traditions with pristine audio, hymn classes, and lectures.",
+    "features": [
+      "HCOC choir and Deacon Albair audio recordings based on the El-Batanouny heritage",
+      "Step-by-step seasonal hymn classes and lectures on Coptic music and rites",
+      "Full liturgical and seasonal hymn productions spanning the Coptic church year",
+      "Offline hymn download support"
+    ],
+    "metrics": "★ 5.0 (10K+)",
+    "popularityScore": 4.995,
+    "yearEstablished": 2019,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/c1/a9/4cc1a9d0-1005-eb6a-edf8-70204bc09471/AppIcon-1x_U007emarketing-0-8-0-0-85-220-0.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e2/72/27/e272275f-e13e-f70c-20ca-e21e9a96fd6b/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/37/e8/9a/37e89a7e-a807-9abf-8621-511d5b17e893/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/de/0d/ed/de0ded31-70af-3c2e-469c-e795526032ff/pr_source.jpg/392x696bb.jpg"
+    ]
+  },
+  {
+    "id": "remnqymi",
+    "title": "remnqymi (ⲣⲉⲙⲛ̀Ⲭⲏⲙⲓ)",
+    "subtitle": "Comprehensive Coptic-Arabic-English Lexicon & Flashcards Suite",
+    "tradition": "coptic",
+    "audience": "tradition",
+    "categories": [
+      "language"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "links": {
+      "web": "https://remnqymi.com/",
+      "github": "https://github.com/pishoyg/coptic"
+    },
+    "developer": "Pishoy G. (pishoyg)",
+    "description": "Rich Coptic language learning platform offering the Crum online dictionary, Anki spaced-repetition flashcard decks, Bohairic-English Bible ebooks, and Kindle dictionaries.",
+    "features": [
+      "Online Crum Coptic-English and English-Coptic dictionary search",
+      "Vocabulary flashcard decks for spaced repetition learning via Anki",
+      "Bohairic-English bilingual Bible available as downloadable ebook",
+      "Experimental Kindle dictionary for in-book lookup on e-readers"
+    ],
+    "yearEstablished": 2024,
+    "iconUrl": "assets/icons/remnqymi.png",
+    "screenshots": [
+      "assets/screenshots/remnqymi/1.png",
+      "assets/screenshots/remnqymi/2.png",
+      "assets/screenshots/remnqymi/3.png"
+    ]
+  },
+  {
+    "id": "tasbeha-org",
+    "title": "Tasbeha.org",
+    "subtitle": "The Premier Digital Coptic Hymnology & Alhan Library",
+    "tradition": "coptic",
+    "audience": "tradition",
+    "categories": [
+      "hymns"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "links": {
+      "web": "https://tasbeha.org/"
+    },
+    "developer": "Tasbeha.org Community",
+    "description": "Pioneering community hub preserving thousands of Coptic hymns, midnight praises, audio recordings by master cantors (Cantor Ibrahim Ayad, Cantor Gad Lewis, Higher Institute of Coptic Studies), musical text lyrics, and forums.",
+    "features": [
+      "Comprehensive Coptic hymn audio archive with master cantors",
+      "Text, transliteration, and English/Arabic translation for all chants",
+      "Interactive line-by-line hymn lessons, Coptic reading guides, and liturgical books",
+      "Community discussion forum"
+    ],
+    "yearEstablished": 2000,
+    "iconUrl": "assets/icons/tasbeha-org.png",
+    "screenshots": [
+      "assets/screenshots/tasbeha-org/1.png",
+      "assets/screenshots/tasbeha-org/2.png",
+      "assets/screenshots/tasbeha-org/3.png"
+    ]
+  },
+  {
+    "id": "ready-apologia",
+    "title": "Ready Apologia",
+    "subtitle": "Christian Apologetics, Biblical Manuscripts & Islamic Sources",
+    "tradition": "coptic",
+    "audience": "christian",
+    "categories": [
+      "apologetics"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "links": {
+      "web": "https://readyapologia.com/"
+    },
+    "developer": "Catena",
+    "description": "Primary-source Christian apologetics platform pairing Bible and Qur'an verses with ancient manuscript scans, Early Church Fathers testimonies, classical tafsir, Sahih hadiths, and answers to biblical objections.",
+    "features": [
+      "Verse-by-verse Bible and Qur'an reader with high-resolution ancient manuscript scans",
+      "Early Church Fathers citations, pre-Nicene history, and core Christian doctrine directories",
+      "Answers to alleged Bible contradictions paired with verse-tagged apologist video clips",
+      "Comparative Islamic primary sources: unabridged Tafsir al-Tabari and Ibn Kathir, Companion Codices, and Sahih hadiths"
+    ],
+    "yearEstablished": 2026,
+    "iconUrl": "assets/icons/ready-apologia.png",
+    "screenshots": [
+      "assets/screenshots/ready-apologia/1.png",
+      "assets/screenshots/ready-apologia/2.png",
+      "assets/screenshots/ready-apologia/3.png"
+    ]
+  },
+  {
+    "id": "coptic-dictionary-online",
+    "title": "Coptic Dictionary Online",
+    "subtitle": "Academic Coptic Lexicon & Morphological Database",
+    "tradition": "coptic",
+    "audience": "tradition",
+    "categories": [
+      "language"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "links": {
+      "web": "https://coptic-dictionary.org/",
+      "github": "https://github.com/KELLIA/dictionary"
+    },
+    "developer": "Coptic Scriptorium / KELLIA",
+    "description": "Comprehensive digital lexicon containing over 11,500 Coptic headwords across Sahidic, Bohairic, Akhmimic, Fayyumic, and other dialects, with machine-readable TEI XML and JSON endpoints.",
+    "features": [
+      "Machine-actionable TEI XML and JSON entry endpoints",
+      "Over 11,500 linked headwords and morphological entries",
+      "Integration with Coptic Scriptorium corpus frequency data",
+      "Scholarly citation linking"
+    ],
+    "techStack": [
+      "TEI XML",
+      "REST API",
+      "Digital Humanities"
+    ],
+    "yearEstablished": 2016,
+    "iconUrl": "assets/icons/coptic-dictionary-online.png",
+    "screenshots": [
+      "assets/screenshots/coptic-dictionary-online/1.png",
+      "assets/screenshots/coptic-dictionary-online/2.png",
+      "assets/screenshots/coptic-dictionary-online/3.png"
+    ]
+  },
+  {
+    "id": "coptic-io",
+    "title": "coptic.io API",
+    "subtitle": "TypeScript REST & GraphQL API for Coptic Calendar",
+    "tradition": "coptic",
+    "audience": "tradition",
+    "categories": [
+      "developer"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "links": {
+      "web": "https://coptic.io/",
+      "github": "https://github.com/abanobmikaeel/coptic.io",
+      "docs": "https://coptic.io/docs"
+    },
+    "developer": "Abanob Mikaeel",
+    "description": "Modern open-source TypeScript monorepo providing @coptic/core algorithms for Coptic date conversion, Easter computus calculations, and GraphQL/REST endpoints for daily readings.",
+    "features": [
+      "Zero-dependency @coptic/core TypeScript calendar calculations",
+      "GraphQL playground and JSON endpoints",
+      "Synaxarium and daily Katameros query engine",
+      "MIT-licensed community infrastructure"
+    ],
+    "techStack": [
+      "TypeScript",
+      "Node.js",
+      "GraphQL",
+      "Hono",
+      "Cloudflare Workers"
+    ],
+    "yearEstablished": 2023,
+    "iconUrl": "assets/icons/coptic-io.png",
+    "screenshots": [
+      "assets/screenshots/coptic-io/1.png",
+      "assets/screenshots/coptic-io/2.png",
+      "assets/screenshots/coptic-io/3.png"
+    ]
+  },
+  {
+    "id": "katameros-api",
+    "title": "Katameros.app API",
+    "subtitle": ".NET Core Engine for Coptic Lectionary Readings",
+    "tradition": "coptic",
+    "audience": "tradition",
+    "categories": [
+      "developer"
+    ],
+    "platforms": [
+      "api"
+    ],
+    "links": {
+      "github": "https://github.com/pierresaid/katameros-api"
+    },
+    "developer": "Pierre Said",
+    "description": ".NET Core and SQL engine delivering automated daily Katameros readings according to the Coptic synodal calendar, supporting multiple Bible translations.",
+    "features": [
+      "Clean RESTful JSON endpoints",
+      "Multi-translation Bible mapping",
+      "Dynamic feast day shift calculations",
+      "Open-source repository"
+    ],
+    "techStack": [
+      ".NET Core",
+      "C#",
+      "ASP.NET Core",
+      "Entity Framework",
+      "SQLite"
+    ],
+    "yearEstablished": 2020,
+    "iconUrl": "assets/icons/katameros-api.png",
+    "screenshots": [
+      "assets/screenshots/katameros-api/1.png",
+      "assets/screenshots/katameros-api/2.png",
+      "assets/screenshots/katameros-api/3.png"
+    ]
+  },
+  {
+    "id": "toutbabahator",
+    "title": "ToutBabaHator API",
+    "subtitle": "Daily Coptic Readings & Synaxarium JSON Feeds",
+    "tradition": "coptic",
+    "audience": "tradition",
+    "categories": [
+      "developer"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "links": {
+      "web": "https://toutbabahator.com/"
+    },
+    "developer": "Mark Mina",
+    "description": "Public RESTful JSON API and embeddable web widgets providing full daily Coptic lectionary readings, Pauline Epistles, Catholic Epistles, Acts, and Synaxarium.",
+    "features": [
+      "Structured JSON responses for all four lections",
+      "English texts for Vespers, Matins, Liturgy, and Synaxarium",
+      "Embeddable HTML/iframe widgets for church websites",
+      "Publicly accessible endpoints"
+    ],
+    "techStack": [
+      "PHP",
+      "REST API",
+      "JSON",
+      "Web"
+    ],
+    "yearEstablished": 2018,
+    "iconUrl": "assets/icons/toutbabahator.png",
+    "screenshots": [
+      "assets/screenshots/toutbabahator/1.png",
+      "assets/screenshots/toutbabahator/2.png",
+      "assets/screenshots/toutbabahator/3.png"
+    ]
+  },
+  {
+    "id": "spirit-and-truth",
+    "title": "Spirit & Truth",
+    "subtitle": "Holy Pascha, Coptic Liturgical Texts & Patristic Commentary",
+    "tradition": "coptic",
+    "audience": "tradition",
+    "categories": [
+      "liturgy",
+      "scripture"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/in-spirit-and-truth/id1498587179",
+      "android": "https://play.google.com/store/apps/details?id=org.lacopts.spiritAndTruth",
+      "web": "https://spiritandtruth.app/"
+    },
+    "developer": "Diocese of Los Angeles (ACTS Theological School)",
+    "description": "Educational and spiritual companion developed by the Coptic Orthodox Diocese of Los Angeles and Saint Athanasius & Saint Cyril Theological School, immersing believers into Holy Pascha, liturgical prayers, and patristic commentary across English, Coptic, and Arabic.",
+    "features": [
+      "Comprehensive Pascha (Holy Week) liturgical flow and prayers",
+      "Trilingual texts in Coptic, English, and Arabic",
+      "Patristic commentaries integrated directly with biblical readings",
+      "Study mode for word origins and presentation mode for external displays"
+    ],
+    "metrics": "★ 4.5 (10K+)",
+    "popularityScore": 4.894,
+    "yearEstablished": 2022,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/94/67/0e9467e7-9720-b2a4-5d89-a44cf4cae965/AppIcon-prod-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/44/f2/30/44f23043-f365-999f-73fd-ed1accc11642/0d07aa76-245a-4023-a8b5-bb86a7026085_5.5-inch_Screenshot_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/29/57/10/29571032-08e2-0d02-64c5-a74515892e9f/8d4aadfe-0db4-4a32-bf0d-90346af3f8b0_5.5-inch_Screenshot_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/26/23/b9/2623b943-03de-3a4b-5b71-fa45b1ee49ee/b9f3b5c7-c7c1-45ac-a42c-9b1e17844087_5.5-inch_Screenshot_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/a8/24/a3/a824a3e2-7240-93c4-86bf-57a4591cf5f0/1b7a8eb1-fa65-4a1b-8a92-a037d545526e_5.5-inch_Screenshot_4.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/62/be/00/62be0055-8f43-2042-6907-97f94d60f046/64cf3b3e-b863-4d49-8918-31857a23295b_5.5-inch_Screenshot_5.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ae/92/94/ae929402-2f09-a140-c997-e88ac236d980/b61bbf2a-affc-44d8-aae1-accf88f664ed_5.5-inch_Screenshot_6.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/57/70/53/57705395-701f-ccfd-9dcd-904617b08a44/8e1a0412-5653-4dd2-9f50-b4625ecb6607_5.5-inch_Screenshot_7.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "coptic-vine",
+    "title": "Coptic Vine",
+    "subtitle": "Liturgical books, prayer canon, hymns & hymn lessons, one account",
+    "tradition": "coptic",
+    "audience": "tradition",
+    "categories": [
+      "liturgy",
+      "hymns"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "links": {
+      "web": "https://copticvine.ca/"
+    },
+    "developer": "Coptic Vine",
+    "description": "A family of Coptic Orthodox web apps that share one account. Books has the Psalmody, Liturgy, Agpeya, Lectionary, Bible and Holy Week, with today's readings and saints. Canon tracks your daily prayer rule, and Music and Learn carry hymns from Coptic cantors and choirs with synchronized lyrics and seasonal lessons.",
+    "features": [
+      "Books: Psalmody, Liturgy, Agpeya, Lectionary, Bible & Holy Week with today's readings and saints",
+      "Canon: daily hours, Bible reading, metanias and fasts, with reminders",
+      "Music: hymns and songs with synchronized Coptic, English & Arabic lyrics",
+      "Learn: seasonal hymn lesson sets taught by cantors, with progress tracking",
+      "Artists portal for cantors and choirs to publish releases and lessons",
+      "One account syncs language, bookmarks, canon and progress across apps"
+    ],
+    "iconUrl": "assets/icons/coptic-vine.png",
+    "screenshots": [
+      "assets/screenshots/coptic-vine/1.png",
+      "assets/screenshots/coptic-vine/2.png",
+      "assets/screenshots/coptic-vine/3.png",
+      "assets/screenshots/coptic-vine/4.png",
+      "assets/screenshots/coptic-vine/5.png"
+    ]
+  },
+  {
+    "id": "miaphy",
+    "title": "Miaphy",
+    "subtitle": "A daily Oriental Orthodox trivia pilgrimage",
+    "tradition": "coptic",
+    "audience": "oriental",
+    "categories": [
+      "games"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "links": {
+      "web": "https://miaphy.site/"
+    },
+    "developer": "Miaphy.site",
+    "description": "A daily trivia game across the Oriental Orthodox world. Seven questions a day, one for each hour of prayer, each with many right answers, and the rarer your answer the farther your pilgrim walks. The road runs from Alexandria through Scetis, Jerusalem, Antioch, Tur Abdin, Etchmiadzin, Aksum and Lalibela to the Malankara coast.",
+    "features": [
+      "Seven new questions every day, one for each hour of prayer",
+      "Many right answers per question; rarer answers score more",
+      "30-second candle timer per question",
+      "Daily leaderboard of pilgrims",
+      "Pilgrim route across Coptic, Syriac, Armenian, Ethiopian & Malankara holy sites"
+    ],
+    "yearEstablished": 2026,
+    "iconUrl": "assets/icons/miaphy.png",
+    "screenshots": [
+      "assets/screenshots/miaphy/1.png",
+      "assets/screenshots/miaphy/2.png",
+      "assets/screenshots/miaphy/3.png"
+    ]
+  },
+  {
+    "id": "tewahedo-app",
+    "title": "Tewahedo",
+    "subtitle": "Bahire Hasab Calendar, Gitsawe & Liturgical Prayers",
+    "tradition": "ethiopian",
+    "audience": "tradition",
+    "categories": [
+      "liturgy",
+      "calendar"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/tewahedo/id720274202",
+      "android": "https://play.google.com/store/apps/details?id=com.MkUs.tewahedo",
+      "web": "https://eotcmk.org/e/"
+    },
+    "developer": "Mahibere Kidusan (EOTC)",
+    "description": "Official Mahibere Kidusan app integrating the traditional Bahire Hasab calendar calculator, daily Gitsawe readings, Wudase Mariam prayers, and church directory.",
+    "features": [
+      "Bahire Hasab automated feast and fast calculations",
+      "Gitsawe daily lectionary guide",
+      "Wudase Mariam and canonical prayer books",
+      "Church locator and directory"
+    ],
+    "metrics": "★ 4.6 (100K+)",
+    "popularityScore": 5.919,
+    "yearEstablished": 2013,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/39/a7/4539a784-3a93-d0c3-548d-5b96f9450497/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/59/4c/45594c07-1ce5-7335-6090-0a0dbe457839/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/8a/c9/ad8ac990-004f-6e8f-a554-c51289b76799/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/57/01/ee570147-1a79-ddd2-e187-280e59aeff5e/mzl.copncbtw.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/80/cd/3080cd13-d81c-5dbc-c33d-bb21299f6d5e/mzl.mtaapeex.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/7d/31/db7d31f8-e9d5-33c4-9442-af04b332180b/mzl.eaefdwsu.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "mezgebe-haymanot",
+    "title": "Mezgebe Haymanot",
+    "subtitle": "Ethiopian & Eritrean Orthodox Tewahedo Prayer Book & Hymnals",
+    "tradition": "ethiopian",
+    "audience": "tradition",
+    "categories": [
+      "liturgy",
+      "hymns"
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/mezgebe-haymanot/id1490688435",
+      "android": "https://play.google.com/store/apps/details?id=org.goranda.mezgebehaymanotpro"
+    },
+    "developer": "Biranna Tech (Getahun Ayalew)",
+    "description": "The largest mobile collection of Ethiopian Orthodox Tewahedo Church spiritual texts, Ge'ez prayers, Wudase Mariam, Melka Michael, and liturgical hymnals in Ge'ez, Amharic, Tigrinya, and English.",
+    "features": [
+      "Complete Ge'ez script typography and translations",
+      "Wudase Mariam, Yaredic Zema hymnals, and Melka saints",
+      "Full offline access with customizable reading themes",
+      "Multi-lingual side-by-side text display"
+    ],
+    "metrics": "★ 4.6 (1K+)",
+    "popularityScore": 3.913,
+    "yearEstablished": 2020,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/f0/63/0bf06357-e653-db98-45c4-0a9f00c00367/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/f4/29/6af4298d-9ee2-c1d8-0707-dc264e55bca2/fa68a68d-ce39-4818-bbcd-ea69c0e02a89_screenshot_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/f2/32/41f232cc-e7e3-e0d8-4799-fd984616a9c7/992cda5c-4e43-4664-bb49-2d856b8f8dd5_screenshot_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/25/56/fa255681-ca43-8345-25a2-25342682126c/0639e8a5-ea9f-411d-acd3-4aa22ed5e701_screenshot_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/ba/77/25ba77b5-36e3-1c5f-f3fb-b174b9e1cd9d/bbff2330-27b4-443e-bd20-ed6c4a47a3c0_screenshot_5.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/91/75/849175e6-2bc2-cb8d-1d23-1364078857b7/b0d43d50-9783-4374-991d-7864c8e4d955_screenshot_6.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/ad/0a/88ad0a4a-120d-b7b0-dc2f-41dde1022526/87c3856a-1776-46ab-b436-37a1780305e7_screenshot_4.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "beta-masaheft",
+    "title": "Beta maṣāḥəft DTS API",
+    "subtitle": "Ethiopic Manuscripts & Ge'ez Text Retrieval API",
+    "tradition": "ethiopian",
+    "audience": "orthodox",
+    "categories": [
+      "developer"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "links": {
+      "web": "https://betamasaheft.eu/",
+      "github": "https://github.com/BetaMasaheft",
+      "docs": "https://betamasaheft.eu/api/dts"
+    },
+    "developer": "University of Hamburg",
+    "description": "Distributed Text Services (DTS) compliant RESTful API enabling programmatic catalog navigation and TEI XML document retrieval for the vast corpus of Classical Ethiopic (Ge'ez) manuscripts.",
+    "features": [
+      "DTS Collections, Navigation, and Document endpoints",
+      "Direct retrieval of Ethiopic homilies, prayers, and manuscripts",
+      "TEI XML and JSON-LD standards",
+      "Academic digital humanities research infrastructure"
+    ],
+    "techStack": [
+      "DTS",
+      "JSON-LD",
+      "TEI XML",
+      "eXist-db",
+      "Ge'ez"
+    ],
+    "yearEstablished": 2016,
+    "iconUrl": "assets/icons/beta-masaheft.png",
+    "screenshots": [
+      "assets/screenshots/beta-masaheft/1.png",
+      "assets/screenshots/beta-masaheft/2.png",
+      "assets/screenshots/beta-masaheft/3.png"
+    ]
+  },
+  {
+    "id": "ethiopian-bible-geezapps",
+    "title": "Ethiopian Bible",
+    "subtitle": "Complete Ethiopian Orthodox Tewahedo Bible with 81 Books",
+    "tradition": "ethiopian",
+    "audience": "tradition",
+    "categories": [
+      "scripture"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/bible-ethiopian/id6754571086",
+      "android": "https://play.google.com/store/apps/details?id=com.geezapps.ethiopianbible",
+      "web": "https://ethiopianbible.geezapps.com/"
+    },
+    "developer": "GeezApps",
+    "description": "Complete Ethiopian Orthodox Tewahedo Bible containing all 81 canonical books in Amharic alongside English (KJV), Tigrinya, and Afaan Oromoo translations, featuring the Book of Enoch, Jubilees, Meqabyan, and liturgical fast tracker.",
+    "features": [
+      "Complete 81 books of the Ethiopian Orthodox Biblical Canon in Amharic",
+      "Deuterocanonical texts including 1 Enoch, Jubilees, and 1-3 Meqabyan",
+      "Side-by-side parallel reading across Amharic, English (KJV), Tigrinya, and Afaan Oromoo",
+      "Integrated Ethiopian (Ge'ez) calendar, feast days, and fasting tracker",
+      "Full-text offline search, custom bookmarks, highlights, and reading plans"
+    ],
+    "metrics": "★ 4.6 (100K+)",
+    "popularityScore": 5.912,
+    "yearEstablished": 2025,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/79/8d/d2798d95-4975-cc61-2984-f2de03bfcb4f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/7d/86/ae7d8645-68e0-b4df-c682-8d80bdc42a37/Screenshot_01.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/c7/6d/9cc76d93-ceaa-1699-5b71-85653cce0782/Screenshot_02.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/00/d9/c700d958-d353-dedd-6398-6c673f161837/Screenshot_04.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/03/64/c5036478-052c-4af7-2895-88ce7190adb6/Screenshot_03.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/aa/cf/25aacf11-8f6f-8917-703c-76fb260ca9ba/Screenshot_05.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/b1/33/85b13376-49d3-bd6d-9b68-eb22d6c7242c/Screenshot_06.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/29/ff/9329ff40-86b2-48f3-eb5c-b0b4b2eab32a/Screenshot_07.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/bc/3e/19bc3ec6-ff45-d78f-1c09-f4dc70b54e2b/Screenshot_08.jpg/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "tewahedo-orthodox",
+    "title": "Tewahedo Orthodox",
+    "subtitle": "Ethiopian Orthodox Qeddase Liturgy, Prayers & Church Directory",
+    "tradition": "ethiopian",
+    "audience": "tradition",
+    "categories": [
+      "liturgy"
+    ],
+    "platforms": [
+      "ios",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/tewahedo-orthodox/id6762590237",
+      "web": "https://tewahedoresources.com"
+    },
+    "developer": "BEREKET NIGUSSIE",
+    "description": "Comprehensive multilingual Qeddase companion and directory for the Ethiopian and Eritrean Orthodox Tewahedo Church, featuring the complete Divine Liturgy in Ge'ez, transliteration, and English, alongside canonical prayer texts and a global parish directory.",
+    "features": [
+      "Complete Ethiopian Orthodox Divine Liturgy (Qeddase) in Ge'ez script, phonetics, and English translation",
+      "Daily assigned services, today's liturgy selector, and seasonal Paschal/Easter texts",
+      "Global directory of canonical Tewahedo parishes and monasteries with local service hours",
+      "Traditional Ethiopian Bahire Hasab calendar integration with Ge'ez numerals",
+      "Offline access for liturgical services and bookmarking for favorite prayers"
+    ],
+    "metrics": "★ 5.0 (14 ratings)",
+    "popularityScore": 3.845,
+    "yearEstablished": 2026,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/16/a0/c816a0d7-30fd-b962-8450-1da4f716f14e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/30/c0/4730c084-b48b-1315-9c50-156832a9764d/01_home.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/d2/d9/5ed2d94d-3d30-a78d-4ad2-e14e5e849496/02_find_church.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/e7/00/01e7004d-8b5f-79e7-4dc8-abd0acdc4684/03_church_detail.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/17/e1/1c17e1db-b1ed-243b-d11c-88ed2e924d0c/04_today_service.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/f8/41/32f8415b-6771-05fe-d746-920994f55a01/05_community.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/9c/a2/909ca230-4d2d-f981-6b01-77f5fee336bb/06_blog_article.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "gitsawe",
+    "title": "Gitsawe",
+    "subtitle": "EOTC Lectionary, Sinksar & Liturgical Calendar",
+    "tradition": "ethiopian",
+    "audience": "tradition",
+    "categories": [
+      "calendar"
+    ],
+    "platforms": [
+      "android"
+    ],
+    "links": {
+      "android": "https://play.google.com/store/apps/details?id=com.kemekol.gitsawe"
+    },
+    "developer": "Kemekol",
+    "description": "Comprehensive spiritual companion for the Ethiopian Orthodox Tewahedo Church (EOTC) delivering daily Gitsawe lectionary readings, Synaxarium (Senkesar) commemorations, Divine Liturgy (Kidase) anaphora guides, and fasting calendar.",
+    "features": [
+      "Daily Gitsawe lectionary (Pauline Epistles, Acts, Psalms, and Gospels)",
+      "Synaxarium (Senkesar) daily commemorations of saints and martyrs",
+      "Divine Liturgy (Kidase) guide with daily appointed Anaphoras (Akote'te Qurban)",
+      "Ethiopian liturgical calendar with fasts, feasts, and holy days",
+      "Daily canonical prayers collection"
+    ],
+    "metrics": "★ 4.8 (50K+)",
+    "popularityScore": 5.664,
+    "iconUrl": "https://play-lh.googleusercontent.com/txdGlyefKVk5YBgP7SelAdyo5KPYLgst9HhZrK79r3Lco2dMNFoO3krJCM3GWUPhGWWp9kOMlt-OCqT5BhN-jw=s512",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/ZP8OVX0cZPt_Qu5_gbYjQa-o_RxKl0JlUtNXOksFk2bvRpoR0URcNIVymztPWP3a0H1OEaDXNEm32TvyW0TjQg=w720-h1280",
+      "https://play-lh.googleusercontent.com/NTfNno_SQbb6qxyIqW00DrN1r6abTnCUUdTwezArIY81MG5_ONGKrOxHMyeuSMuhD1GyJN3lxwr1RjRcVwndAQ=w720-h1280",
+      "https://play-lh.googleusercontent.com/-WoYkSBVVmgngNS8miniLrOzyoqFXqy_wA1RAN_UQJpvO36FS33j79T1Wri6xEjEwnXGUf6z9LI4cT6GR1N_Dw=w720-h1280",
+      "https://play-lh.googleusercontent.com/tqWt3KB2MCjoF6fmXDORJiJJE9j5rPOuiASKZyvol9d3x_B6LO4OkUZbL2MvyiySU_MORkO6k3djfHqCErrHYZw=w720-h1280",
+      "https://play-lh.googleusercontent.com/8V-dB6bkrhXGgD3-R7tl8bgBp7vRt1u7jDcNK_RFkjCbQiJOztoXQ6jinxZ1SM8dhrBk1QJv58AJbF0qEpDI=w720-h1280",
+      "https://play-lh.googleusercontent.com/DTM9OcQaoxkTgrMkyDhERDVAmDQn9-iLOljCTkAt81l7zjMMDPgzxVvtDSfQMUZdwUvZzzBFbv8We9kaCqtOQQ=w720-h1280"
+    ]
+  },
+  {
+    "id": "bete-tselot",
+    "title": "Bete Tselot",
+    "subtitle": "Ethiopian Orthodox Prayer Book, Wudase Mariam & Liturgical Chants",
+    "tradition": "ethiopian",
+    "audience": "tradition",
+    "categories": [
+      "liturgy",
+      "hymns"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/bete-tselot/id451350221",
+      "android": "https://play.google.com/store/apps/details?id=com.kiduel.bete_tselot",
+      "web": "https://betetselot.org/"
+    },
+    "developer": "Kidus Abebe",
+    "description": "Comprehensive Ethiopian Orthodox Tewahedo daily prayer companion featuring complete text and audio liturgical chants for Wudase Mariam, Yezewetir Tselot, Melka Kidusan, and Anqetse Birhan in Ge'ez, Amharic, Tigrinya, English, and Afaan Oromo.",
+    "features": [
+      "Complete Wudase Mariam (Praises of Mary) weekly cycle",
+      "Yezewetir Tselot (Daily Prayers) and Liturgical Kidase guidance",
+      "Melka Kidusan and Saint intercessory prayers",
+      "Five-language text support: Ge'ez, Amharic, Tigrinya, English, and Afaan Oromo",
+      "100% ad-free offline prayer book"
+    ],
+    "metrics": "★ 4.9 (500K+)",
+    "popularityScore": 6.672,
+    "yearEstablished": 2011,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/ec/1e/c5ec1e64-e773-bd86-b6eb-cbb45ba04d3d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/c6/40/1fc64033-2d82-d052-4af4-7f882c9279ae/0dd20043-79b3-479f-9012-065cbc75e728_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/35/43/d2354373-8b3f-aa84-8744-e605f0910028/332fdb84-0996-4783-aaa7-f4ca16b301c6_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/fb/1c/defb1c9d-598a-ce9b-8efb-1f14d42a3dfe/97a1e846-f000-49b8-aa44-edd5c08568a7_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/19/5e/5d195e9d-7c45-0e8d-5cac-ed95e9cf2b54/5372fe3a-3c5c-42b3-9b3d-d0f277a02844_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/76/56ac7663-e7ec-994e-c962-11c8ec14eb3e/66f52deb-17e7-4240-8cf3-c0626bc917f5_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/cf/68/e6cf68d8-fdb2-c4ee-6c14-1dda8a14d9b1/2facd20d-9b5a-471d-9d5a-81cea8c55c46_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f5/fa/09f5fa83-a708-282c-81e7-e7387c10bd2e/58aa102b-1d3b-42ae-909c-5288c7d987f9_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/2c/36/2e2c36e2-4277-8ceb-5d91-e514b84fd025/82c3ec2e-b5c7-4814-bb03-78bdb1fd0b36_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/46/c8/7246c8b3-0414-9f5a-4e1f-01e222d25379/3b3c8474-360e-48b5-9832-6703bef11881_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/ed/96/b0ed96f9-6bbf-1d35-735f-53ef81e4a2d8/0a3d2f19-9a41-4604-aca9-69abd9f5b511_1.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "goarch-daily-readings",
+    "title": "Daily Readings (GOARCH)",
+    "subtitle": "Greek Orthodox Daily Epistles, Gospels & Fasting Calendar",
+    "tradition": "greek",
+    "audience": "tradition",
+    "categories": [
+      "calendar"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/daily-readings/id516000464",
+      "android": "https://play.google.com/store/apps/details?id=org.goarch.dailyreadings2",
+      "web": "https://www.goarch.org/chapel"
+    },
+    "developer": "Greek Orthodox Archdiocese of America",
+    "description": "Official Greek Orthodox lectionary and chapel app, providing daily Gospel and Epistle readings, saints of the day according to the Ecumenical Patriarchate, and fasting guidelines.",
+    "features": [
+      "Daily Scripture readings (Epistle and Gospel)",
+      "Lives of the Saints and feast day commemorations",
+      "Fasting guidelines and liturgical calendar indicator",
+      "Context-sensitive daily canonical prayers"
+    ],
+    "metrics": "★ 4.5 (10K+)",
+    "popularityScore": 4.893,
+    "yearEstablished": 2012,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/16/c0/f916c05d-759d-0244-5c15-ce62ba7b48f3/AppIcon-plus-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/62/aa/ec62aaa9-86ac-34da-36aa-e59d0bf8cb65/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-09-29_at_10.00.16.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/6b/cb/b26bcbb4-5ebd-f78e-7bfc-c3e863545010/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-09-29_at_10.01.12.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/53/33/6d533339-178e-af1f-57d3-e3c649315a7e/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-09-29_at_10.02.36.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/25/20/902520f2-8e0f-454c-6ea2-53de47b20f98/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-09-29_at_10.02.59.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/16/6f/ac166f88-2703-8c74-d612-e93bb685a1fb/Simulator_Screenshot_-_iPhone_14_Plus_-_2026-09-29_at_10.03.28.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "ancient-faith-radio",
+    "title": "Ancient Faith",
+    "subtitle": "24/7 Orthodox Radio, Live Shows & Premier Podcasts",
+    "tradition": "greek",
+    "audience": "orthodox",
+    "categories": [
+      "sermons"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/ancient-faith/id542980935",
+      "android": "https://play.google.com/store/apps/details?id=com.ancientfaithministries.ancientfaithradio.prod",
+      "web": "https://www.ancientfaith.com/"
+    },
+    "developer": "Ancient Faith Ministries",
+    "description": "Continuous 24/7 streaming Orthodox music and spoken-word programming, live call-in programs, and over 100 podcast series covering Orthodox theology, history, and spiritual life.",
+    "features": [
+      "24/7 Music and Talk streaming radio stations",
+      "100+ podcast series with offline downloading",
+      "Daily Orthodox audio reflections and saint lives",
+      "Live call-in programs and access to the Ancient Faith Store"
+    ],
+    "metrics": "★ 3.8 (10K+)",
+    "popularityScore": 4.762,
+    "yearEstablished": 2012,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/cb/b3/d1cbb3bd-0474-1118-26d1-461cb0ace89e/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/95/6c/5f956c02-90f1-83a5-92b9-93250be15033/Homescreen_-_iPhone_16_Pro_Max_.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/18/d1/f918d12d-ae1a-c836-47bf-002dce1f6683/Podcast_Page_-_iPhone_16_Pro_Max_-_.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/19/aa/6719aacd-477c-3b7e-21fc-641177c1bf6d/Player_-_iPhone_16_Pro_Max.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "ages-digital-chant-stand",
+    "title": "Digital Chant Stand",
+    "subtitle": "Byzantine Liturgical Texts, Scores & Chant Audio",
+    "tradition": "greek",
+    "audience": "tradition",
+    "categories": [
+      "liturgy",
+      "hymns"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/digital-chant-stand/id891132857",
+      "android": "https://play.google.com/store/apps/details?id=com.agesinitiatives.servicebook",
+      "web": "https://dcs.goarch.org/"
+    },
+    "developer": "Greek Orthodox Archdiocese of America",
+    "description": "Premier digital platform for Byzantine liturgical chanting, generating service texts, Byzantine neumatic notation, western staff scores, and practice audio for daily Divine Liturgies, Vespers, and Orthros.",
+    "features": [
+      "Automated daily Byzantine service text assembly",
+      "Byzantine notation (neumes) and Western musical notation scores",
+      "Side-by-side Greek and English chant texts",
+      "Practice audio recordings for choir masters and chanters"
+    ],
+    "metrics": "★ 4.5 (10K+)",
+    "popularityScore": 4.909,
+    "yearEstablished": 2014,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/ef/5a/2def5a15-dca9-5b05-2661-770a1c18e972/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/06/a2/1d/06a21d80-37f2-a5fe-e88c-6a512ee0766c/8e23ede5-e175-4ba5-b601-11b1cd141688_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-08-29_at_08.52.18_copy.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/62/61/49/626149e9-c58f-3b04-42fb-dc588a2e1446/tns.atqjxiid.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/80/b8/03/80b803df-7240-1477-1daa-b0e3e27f5e5b/tns.uaqlgnmq.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/d8/f9/06/d8f90689-77b8-400f-cf74-392aad494c8d/tns.aliwaaqg.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/57/f9/d4/57f9d475-ec37-ced2-e595-8650fb167b34/tns.ipgedjgw.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/47/c6/11/47c61148-14f9-0013-4c94-ae80fe23afd5/tns.ueirhtsf.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/6e/46/6b/6e466ba2-f68d-ae20-3437-4f403a9d9d6b/tns.nkukiiee.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "stanthonysmonastery-music",
+    "title": "The Divine Music Project",
+    "subtitle": "Byzantine & Western Chant Scores for Orthodox Liturgies",
+    "tradition": "greek",
+    "audience": "tradition",
+    "categories": [
+      "hymns"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "links": {
+      "web": "https://stanthonysmonastery.org/pages/the-divine-music-project"
+    },
+    "developer": "St. Anthony's Greek Orthodox Monastery",
+    "description": "Monumental ecclesiastical music library curated by St. Anthony's Greek Orthodox Monastery, providing over 6,000 pages of authentic Byzantine and Western staff sheet music in Greek, Elizabethan English, and Modern English for Divine Liturgies, Vespers, Orthros, and feast services according to Athonite tradition.",
+    "features": [
+      "More than 6,000 pages of printable Byzantine chant sheet music",
+      "Dual notation available in authentic Byzantine neumes and Western staff notation",
+      "Liturgical scope covering Chrysostom, Basil, James, and Presanctified Divine Liturgies",
+      "Hymnography provided in Greek, Elizabethan English, and Modern English",
+      "Extensive hymns for Vespers, Orthros, the Sacraments, and Menaion feast days"
+    ],
+    "yearEstablished": 2005,
+    "iconUrl": "assets/icons/stanthonysmonastery-music.png",
+    "screenshots": [
+      "assets/screenshots/stanthonysmonastery-music/1.png",
+      "assets/screenshots/stanthonysmonastery-music/2.png",
+      "assets/screenshots/stanthonysmonastery-music/3.png"
+    ]
+  },
+  {
+    "id": "patristic-nectar",
+    "title": "Patristic Nectar",
+    "subtitle": "Catechetical Lectures, Patristic Audiobooks & Homilies",
+    "tradition": "greek",
+    "audience": "orthodox",
+    "categories": [
+      "patristics",
+      "sermons"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/patristic-nectar/id6502949324",
+      "android": "https://play.google.com/store/apps/details?id=org.patristicnectar.app",
+      "web": "https://patristicnectar.org/"
+    },
+    "developer": "Orthodox Christian Ministries (Fr. Josiah Trenham)",
+    "description": "Premier Eastern Orthodox audio lecture and educational app offering thousands of hours of catechetical series, patristic homilies, church history courses, audiobooks of the Holy Fathers, and liturgical reflections.",
+    "features": [
+      "Extensive audio library of patristic homilies and theological lectures",
+      "Full-length courses on Orthodox church history and the Fathers",
+      "Original translations of patristic writings in audio format",
+      "Offline playback support and curated thematic learning tracks"
+    ],
+    "metrics": "★ 5.0 (10K+)",
+    "popularityScore": 4.992,
+    "yearEstablished": 2024,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/f8/b6/44f8b6d5-cd8f-8d75-41bf-7d460aa56112/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/07/8e/54078e40-1f29-1d1d-83bb-b6f52a0f69b8/937d1088-614b-4f9f-9b81-0c7df89efae3_ios-small-1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/59/0a/fd590a8d-9393-d45a-a9aa-a5fe2a7fbc26/cef0f575-2efc-4853-9d4b-31e08f222044_ios-small-2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/53/da/4e53da89-71c7-4b8b-765b-bf7bd69633b3/0bad52cb-4f97-425d-906e-c60fe7eaeff3_ios-small-3.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "orthodox-bible-byteblocks",
+    "title": "Orthodox Bible",
+    "subtitle": "Complete Orthodox Canon with Septuagint & Daily Lectionary",
+    "tradition": "greek",
+    "audience": "orthodox",
+    "categories": [
+      "scripture"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/orthodox-bible/id6446212792",
+      "android": "https://play.google.com/store/apps/details?id=com.bds.orthodox_bible",
+      "web": "https://www.orthodoxbible.app/"
+    },
+    "developer": "ByteBlocks, LLC",
+    "description": "Dedicated Orthodox study Bible app providing the complete canon of Holy Scripture including the Septuagint (LXX) Old Testament deuterocanonical books, liturgical lectionary readings, reading plans, and cross-references.",
+    "features": [
+      "Complete Eastern Orthodox biblical canon with Septuagint Old Testament",
+      "Daily church lectionary scripture readings integration",
+      "Custom reading plans and verse bookmarks with personal study notes",
+      "Offline access with search across all books of the canon"
+    ],
+    "metrics": "★ 4.8 (100K+)",
+    "popularityScore": 5.962,
+    "yearEstablished": 2023,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/ee/de/22eeded2-1db8-c50a-2747-473b1ee01c57/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/9f/d4/a49fd4cc-c1b9-dbde-26bf-c5ff0c7a8ac2/Apple_iPhone_11_Pro_Max_Screenshot_0.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/da/48/c5da4817-47be-7a8d-11d5-acfbe44dfe09/Apple_iPhone_11_Pro_Max_Screenshot_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/04/cb/f904cbea-cb88-c8e9-6fa1-81df9c048090/Apple_iPhone_11_Pro_Max_Screenshot_3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/f6/48/b0f648b9-bd4b-edc5-f7d1-8d05ef4bdadd/Apple_iPhone_11_Pro_Max_Screenshot_8.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/91/17/2c9117df-b4d7-3227-3d7c-f5db19ef1090/Apple_iPhone_11_Pro_Max_Screenshot_7.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/77/09/7e77099a-dd5b-3156-d491-04e41677e2f2/Apple_iPhone_11_Pro_Max_Screenshot_2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/0a/dc/b90adc7a-251c-7e22-8a8a-d3ae05dba607/Apple_iPhone_11_Pro_Max_Screenshot_9.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/57/9a/39579ad3-4443-9baf-cf59-393cbd89408e/Apple_iPhone_11_Pro_Max_Screenshot_4.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/ca/f0/27caf053-f790-e7d1-bd7c-eaafaefe04c7/Apple_iPhone_11_Pro_Max_Screenshot_6.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/3d/63/5b3d6361-444f-7386-7eaf-860190afa920/Apple_iPhone_11_Pro_Max_Screenshot_5.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "greek-orthodox-calendar",
+    "title": "Greek Orthodox Calendar",
+    "subtitle": "Daily Saints, Fasting Rules & Name Day Directory",
+    "tradition": "greek",
+    "audience": "tradition",
+    "categories": [
+      "calendar"
+    ],
+    "platforms": [
+      "ios"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/greek-orthodox-calendar/id303474817"
+    },
+    "developer": "Tsolias Software",
+    "description": "One of the earliest and most trusted Greek Orthodox liturgical calendars on iOS, providing comprehensive daily saint commemorations, strict fasting rules, liturgical Gospel/Epistle readings, and Greek name days.",
+    "features": [
+      "Accurate daily fasting rules according to the Greek Orthodox typikon",
+      "Comprehensive Greek name day lookup and feast celebrations",
+      "Daily Epistle and Gospel lectionary readings",
+      "Custom reminders for major feasts and saint commemorations"
+    ],
+    "metrics": "★ 4.7 (187 ratings)",
+    "popularityScore": 4.91,
+    "yearEstablished": 2009,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/b9/e7/02b9e716-713b-f345-6b60-6905995df138/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.jpeg/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/ef/7c/5aef7c5b-2895-a4d8-3c72-a9ef4e687827/Apple_iPhone_8_Plus_Screenshot_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/39/42/ae3942f9-b29f-7b94-5cc4-dc9e890f8a50/Apple_iPhone_8_Plus_Screenshot_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/1c/a0/7d1ca0c9-8cd8-5595-ce9c-05632a5c001d/Apple_iPhone_8_Plus_Screenshot_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/51/60/645160c8-8f64-3399-cba3-563aff459e3a/Apple_iPhone_8_Plus_Screenshot_4.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/70/e8/d070e883-a23e-ab15-1f76-1c83f74b510b/Apple_iPhone_8_Plus_Screenshot_5.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "byzantine-ison",
+    "title": "Byzantine Ison",
+    "subtitle": "Vocal Isokratema Drone Companion for Chanters",
+    "tradition": "greek",
+    "audience": "tradition",
+    "categories": [
+      "hymns"
+    ],
+    "platforms": [
+      "ios",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/byzantine-ison/id1632053084",
+      "web": "https://isonapp.com/"
+    },
+    "developer": "HONEST INDUSTRIES TECH S.R.L.",
+    "description": "Specialized digital isokratis (ison drone) audio utility designed specifically for Byzantine music cantors, choir directors, and students, utilizing recorded natural human vocal samples across the Byzantine scale (low Ga to high Ni).",
+    "features": [
+      "Natural recorded human vocal ison samples across the Byzantine scale (low Ga to high Ni, including Zo flat)",
+      "Predefined vocal collections (natural vocals and vocals with bass) plus custom collection creation",
+      "Real-time fine pitch adjustment for individual tones or for all notes while playing",
+      "Clean interface designed for one-handed operation at the chant stand"
+    ],
+    "metrics": "★ 4.5 (13 ratings)",
+    "popularityScore": 3.721,
+    "yearEstablished": 2022,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/76/d3/42/76d342ff-5877-c8af-7dec-34828bbe361d/AppIcon-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/eb/b6/f9/ebb6f900-59e8-2728-bc07-75113c929b22/0b812716-a64c-424b-8299-7e44d368c4eb_screenshot_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/ce/cc/29/cecc293d-e51a-50e8-edf1-f1d11ed04c95/0cb6b6ba-51f5-438b-9229-9a280e00c308_screenshot_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/74/f4/ba/74f4ba72-c76c-04e1-65e1-a7d1a56798f8/f5769344-d151-4b44-97b6-24cb645a72be_screenshot_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/ce/f9/60/cef96041-3b48-40ee-9c78-3cbdf1db26b1/6baa1553-866a-4ea6-aff4-e57024d8bf16_screenshot_4.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "othos-orthodox",
+    "title": "Othos: Orthodox Christian Life",
+    "subtitle": "Daily Prayer Book, Synaxarion & Liturgical Companion",
+    "tradition": "greek",
+    "audience": "tradition",
+    "categories": [
+      "liturgy"
+    ],
+    "platforms": [
+      "ios",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/othos-orthodox-christian-life/id6760598530",
+      "web": "https://othos.life/"
+    },
+    "developer": "Constantine Skenderis",
+    "description": "Modern, beautifully designed personal prayer book and daily liturgical guide, featuring the Morning and Evening prayers, a digital Jesus Prayer rope, the Divine Liturgy of St. John Chrysostom, and daily Synaxarion readings.",
+    "features": [
+      "Morning and evening prayer rules with a digital Jesus Prayer rope",
+      "Daily Synaxarion with lives of the saints, troparia, and name days",
+      "Order of the Divine Liturgy of St. John Chrysostom",
+      "Fasting guidelines and liturgical calendar integration"
+    ],
+    "metrics": "★ 4.9 (15 ratings)",
+    "popularityScore": 3.862,
+    "yearEstablished": 2026,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/4c/48/094c48b1-d42a-2c4b-5ad1-71d3ee0cad34/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/39/6e/10396e2c-f605-9e6f-9a5b-d2459ffea766/01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/d4/db/dbd4db30-5af5-e560-be90-d3531fb2b044/02_screenshot.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/c5/69/07c569a2-0bd4-f3e6-b0e9-7532802a4751/03_screenshot.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/8e/e9/cd8ee9cd-3da7-76da-4bbf-58f71c90ea1e/09_screenshot.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/9b/93/859b939f-c1f0-2ea4-34b3-2b205663b87f/07_screenshot.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "orthoprax",
+    "title": "OrthoPrax",
+    "subtitle": "Comprehensive Orthodox Liturgical Calendar, Saints & Prayers",
+    "tradition": "slavic",
+    "audience": "eastern",
+    "categories": [
+      "liturgy",
+      "calendar"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/orthoprax/id1078949915",
+      "android": "https://play.google.com/store/apps/details?id=com.icxclife.orthoprax",
+      "web": "https://orthoprax.info/"
+    },
+    "developer": "St. Sebastian Orthodox Press, Inc.",
+    "description": "All-in-one liturgical companion featuring Old and New Julian calendars, detailed hagiography with high-resolution iconography, fasting rules, daily scripture, and St. Nikolai of Ohrid's Prologue.",
+    "features": [
+      "Dual calendar support (Old Julian and Revised Julian Calendar)",
+      "The Prologue of Ohrid daily readings and reflections",
+      "Curated iconography gallery and professional audio narration",
+      "Comprehensive prayer rule book"
+    ],
+    "metrics": "★ 4.8 (5K+)",
+    "popularityScore": 4.653,
+    "yearEstablished": 2017,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/9e/81/459e81df-d0f1-a7b9-cf8a-08f6dac0fc1d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/1e/2c/67/1e2c671f-daba-8d6f-7edf-eca8f89c2ac3/fea832f8-2c56-455b-8ec8-17b9e5bd64be_5.5_U0027_U0027_-_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/25/f7/41/25f74198-02ef-6b0f-afee-90d5abc29304/cc35676e-2a18-48a5-9c66-49ffaed53c30_5.5_U0027_U0027_-_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/af/4d/dd/af4ddd1e-e019-f1ef-b224-749e7d93589c/24188ec0-4b21-4806-be97-fadd3a725c52_5.5_U0027_U0027_-_4.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/82/ee/bf/82eebf92-40b2-cb0e-4234-67a06b8fbeef/da3fc1bf-5caf-4962-84cc-f2845235a926_5.5_U0027_U0027_-_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/ba/e1/04/bae104e9-a14d-8c6d-382c-27e3019ac46c/2a728b11-fc94-4583-a952-13cdbe54811f_5.5_U0027_U0027_-_5.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/f0/b9/a1/f0b9a166-0206-d49a-d0a0-d78946174443/596784fc-2aa0-4a64-bb3b-0678624f13a1_5.5_U0027_U0027_-_6.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/83/e8/6c/83e86c1c-6942-7c66-9cbf-4fb7b31dc395/ad1344e2-c696-4c37-987b-8a4479a69e6f_5.5_U0027_U0027_-_7.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/63/46/89/634689d7-2383-ce14-ac65-a08a7305abbf/dcdde8e4-8a01-44f4-aaf1-e8340b2316d7_5.5_U0027_U0027_-_10.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/40/3b/8a/403b8a7e-372c-2007-d8de-09f43f99e3e7/c5b73b9a-26e9-4598-bbd3-481483eafd39_5.5_U0027_U0027_-_9.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/7b/f4/6a/7bf46aee-3eeb-59c9-7701-d101424016ae/40925c3c-e642-47b3-8b3b-c2c8862f6fb0_5.5_U0027_U0027_-_6-1.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "orthocal-info",
+    "title": "Orthocal.info API",
+    "subtitle": "Slavic & Greek Orthodox Calendar & Lectionary API",
+    "tradition": "slavic",
+    "audience": "eastern",
+    "categories": [
+      "developer"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "links": {
+      "web": "https://orthocal.info/",
+      "github": "https://github.com/brianglass/orthocal-python",
+      "docs": "https://orthocal.info/api"
+    },
+    "developer": "Brian Glass",
+    "description": "Developer-friendly REST API and web service computing daily liturgical readings, saint commemorations, and fasting guidelines for Slavic (OCA, ROCOR) and Greek (GOA, Antiochian) traditions across Old and New calendars.",
+    "features": [
+      "RESTful JSON API with daily readings & fasting status",
+      "Old Julian & Revised Julian calendar engines",
+      "iCal feed exports and Model Context Protocol (MCP) server support",
+      "Open-source Python / Django implementation"
+    ],
+    "techStack": [
+      "Python",
+      "Django",
+      "Django REST framework",
+      "PostgreSQL",
+      "iCal"
+    ],
+    "yearEstablished": 2018,
+    "iconUrl": "assets/icons/orthocal-info.png",
+    "screenshots": [
+      "assets/screenshots/orthocal-info/1.png",
+      "assets/screenshots/orthocal-info/2.png",
+      "assets/screenshots/orthocal-info/3.png"
+    ]
+  },
+  {
+    "id": "orthodox-calendar",
+    "title": "Orthodox Calendar",
+    "subtitle": "Julian Calendar, Daily Scripture, Saints & Troparions",
+    "tradition": "slavic",
+    "audience": "tradition",
+    "categories": [
+      "calendar"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/orthodox-calendar/id381641703",
+      "android": "https://play.google.com/store/apps/details?id=com.holytrinityorthodox.orthodoxcalendar",
+      "web": "https://www.holytrinityorthodox.com/htc/orthodox-calendar/"
+    },
+    "developer": "David Leselidze",
+    "description": "Comprehensive Julian (Old Calendar) liturgical companion featuring lives of the saints, icons, daily Scripture readings, fasting rules, and troparions/kontakions in English and Russian, powered by Holy Trinity Russian Orthodox Church.",
+    "features": [
+      "Julian Calendar (Old Style) feast days and fasting regulations",
+      "Daily Epistle and Gospel Scripture readings",
+      "Lives of the Saints and commemorated icon galleries",
+      "Troparions and kontakions for daily services and feasts",
+      "Dual language support (English and Russian)"
+    ],
+    "metrics": "★ 4.8 (100K+)",
+    "popularityScore": 5.96,
+    "yearEstablished": 2010,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/11/ce/b0/11ceb039-87a4-ec40-fbb7-6d393116b655/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/a7/4b/5f/a74b5fa4-3df0-8fc9-7f49-870d32a82e16/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/0f/72/8f/0f728f73-b784-24bf-2f1a-c700e453d68c/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/6b/48/a3/6b48a3c2-d1e9-6312-9ee1-821b055237ab/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/a4/5a/62/a45a6223-4fb4-5821-0194-dacfa32f00ea/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/de/cd/9b/decd9b80-672c-0622-b068-d69daa1b2992/pr_source.png/392x696bb.png"
+    ]
+  },
+  {
+    "id": "kandilo",
+    "title": "Kandilo: Orthodox Calendar",
+    "subtitle": "Orthodox Fasting Calendar, Saints & Daily Prayer Rule",
+    "tradition": "slavic",
+    "audience": "eastern",
+    "categories": [
+      "calendar",
+      "liturgy"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/kandilo-orthodox-calendar/id6787754645",
+      "android": "https://play.google.com/store/apps/details?id=com.mightys.kandilo",
+      "web": "https://mightys.dev/kandilo/"
+    },
+    "developer": "Branko Borota / MightyS",
+    "description": "A quiet, respectful daily companion for Orthodox Christian life featuring fasting rules, feast days, saint commemorations, readable prayer books, and prayer rope counters across 15 Orthodox traditions.",
+    "features": [
+      "Fasting guidelines and liturgical calendar across 15 Eastern Orthodox traditions",
+      "Old Julian and Revised Julian calendar support computed fully offline",
+      "Comprehensive daily prayer rule companion with komboskini prayer rope counter",
+      "Multilingual support across 10 languages (English, Serbian, Russian, Greek, Romanian, and more)"
+    ],
+    "yearEstablished": 2026,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/14/17/bc14174f-206e-8ee7-8455-64d9dd75b9d0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/6b/90/c06b9015-063c-ae9e-0504-397925686887/01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/bb/42/7abb4276-608d-8b00-8651-47712ea5358f/02.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/74/63/3d74630b-a493-6bca-332b-cb490e6337e1/03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/27/cc/5827cc4a-98ad-c639-d994-a88b94d67abe/04.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/f8/43/c8f843f8-1018-0752-978c-cb333c2056d2/05.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/f2/68/39f2681b-27eb-2d6e-bed8-d71bba633ca6/06.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/18/b8/6e18b8f5-b462-c908-2412-a6265b876fc1/07.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/b4/dd/a4b4dd6b-9cd3-afc9-c119-ea91ede88530/08.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "oca-daily-readings",
+    "title": "OCA Daily Readings & Saints",
+    "subtitle": "Official Orthodox Church in America Lectionary & Lives of the Saints",
+    "tradition": "slavic",
+    "audience": "eastern",
+    "categories": [
+      "calendar"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "links": {
+      "web": "https://www.oca.org/readings"
+    },
+    "developer": "Orthodox Church in America",
+    "description": "The official daily lectionary, liturgical calendar, and synaxarion of the Orthodox Church in America, providing daily Epistle and Gospel readings, comprehensive Lives of the Saints, liturgical troparia and kontakia hymns, and sacred iconography.",
+    "features": [
+      "Daily Epistle and Gospel scripture readings with full biblical text",
+      "Comprehensive Lives of the Saints (Synaxarion) hagiographies",
+      "Troparia and Kontakia liturgical hymns with musical tone designations",
+      "High-resolution saint icons and feast day commemorations",
+      "Interactive lectionary search by calendar date or Scripture citation"
+    ],
+    "yearEstablished": 1996,
+    "iconUrl": "assets/icons/oca-daily-readings.png",
+    "screenshots": [
+      "assets/screenshots/oca-daily-readings/1.png",
+      "assets/screenshots/oca-daily-readings/2.png",
+      "assets/screenshots/oca-daily-readings/3.png"
+    ]
+  },
+  {
+    "id": "pray-always",
+    "title": "Pray Always †",
+    "subtitle": "Orthodox Christian Daily Prayer Book & Rule",
+    "tradition": "slavic",
+    "audience": "eastern",
+    "categories": [
+      "liturgy"
+    ],
+    "platforms": [
+      "ios"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/pray-always/id467806204"
+    },
+    "developer": "Negnet Solutions / Saint Alexis Press",
+    "description": "Comprehensive Eastern Orthodox prayer book from Negnet Solutions and Saint Alexis Press, featuring Morning and Evening canonical prayers, the Jesus Prayer rule, prayers before and after Holy Communion, and seasonal troparia.",
+    "features": [
+      "Full morning and evening canonical prayer rule",
+      "Prayers of preparation and thanksgiving for Holy Communion",
+      "Interactive Jesus Prayer rope counter in English, Greek, or Russian",
+      "Traditional (King James) and Contemporary English prayer texts"
+    ],
+    "metrics": "★ 4.7 (81 ratings)",
+    "popularityScore": 4.556,
+    "yearEstablished": 2011,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/0f/02/3d0f0281-8b35-4832-c14e-94cd676953bb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/ce/e1/50cee156-e4c7-98fd-4579-40cee7307e46/01-morning-prayers.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/77/2d/59772d1d-d369-18d5-831d-86a2ad1a9bb6/02-main-menu.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/0c/ef/f30cef28-4b8b-806d-0848-1a6cf6db2c17/03-prayer-rope.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/cd/04/99cd04c2-03cc-2165-cf60-2bd2f42621f5/04-search.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/20/2a/ce202ad0-2372-ab85-2815-2ca7a7e2b19e/05-sections.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/32/c4/bd32c41a-fc71-2e42-b759-ac8987678b51/06-personal-prayers.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/56/a4/f856a4f4-2deb-4a06-08fa-0a5b3abf82ae/07-night-mode.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "ponomar-project",
+    "title": "Ponomar Project",
+    "subtitle": "Church Slavonic Liturgical Texts, Perpetual Menologion & Typography Suite",
+    "tradition": "slavic",
+    "audience": "tradition",
+    "categories": [
+      "liturgy",
+      "language"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "links": {
+      "web": "https://ponomar.net/",
+      "github": "https://github.com/typiconman/ponomar",
+      "docs": "https://sci.ponomar.net/"
+    },
+    "developer": "Aleksandr Andreev / Slavonic Computing Initiative",
+    "description": "Open-source liturgical computing suite providing a perpetual Menologion, Paschalion, and daily lectionary according to the Slavonic Typicon, alongside a comprehensive digital library of Church Slavonic liturgical texts and standard-setting Unicode typography.",
+    "features": [
+      "Perpetual Menologion, Paschalion, and daily scripture lectionary",
+      "Digital library of modern and pre-Nikonian liturgical books",
+      "Church Slavonic Unicode fonts and OpenType typography suite",
+      "Keyboard drivers, text converters, and Znamenny/Kievan musical notation fonts"
+    ],
+    "yearEstablished": 2006,
+    "iconUrl": "assets/icons/ponomar-project.png",
+    "screenshots": [
+      "assets/screenshots/ponomar-project/1.png",
+      "assets/screenshots/ponomar-project/2.png",
+      "assets/screenshots/ponomar-project/3.png"
+    ]
+  },
+  {
+    "id": "orthochristian",
+    "title": "OrthoChristian.com",
+    "subtitle": "English Pravoslavie Portal, Patristic Homilies & Liturgical Calendar",
+    "tradition": "slavic",
+    "audience": "eastern",
+    "categories": [
+      "sermons",
+      "patristics"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "links": {
+      "web": "https://orthochristian.com/"
+    },
+    "developer": "Sretensky Monastery / Pravoslavie.ru",
+    "description": "The premier English-language portal of Pravoslavie.ru published by Moscow's Sretensky Monastery, offering daily liturgical calendar readings, fasting guidelines, patristic homilies, Orthodox world news, and dogmatic apologetics.",
+    "features": [
+      "Daily liturgical calendar with fasting guidelines, Old and New Style dates, and saint lives",
+      "Comprehensive library of patristic homilies, pastoral guidance, and sermons",
+      "In-depth theological essays, contemporary apologetics, and dogmatic defense",
+      "Global Orthodox news, missionary reports, and monastic life profiles"
+    ],
+    "yearEstablished": 1999,
+    "iconUrl": "assets/icons/orthochristian.png",
+    "screenshots": [
+      "assets/screenshots/orthochristian/1.png",
+      "assets/screenshots/orthochristian/2.png",
+      "assets/screenshots/orthochristian/3.png"
+    ]
+  },
+  {
+    "id": "holy-trinity-publications",
+    "title": "Holy Trinity Publications",
+    "subtitle": "Jordanville Liturgical, Patristic & Apologetics eReader",
+    "tradition": "slavic",
+    "audience": "tradition",
+    "categories": [
+      "liturgy",
+      "patristics"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/holy-trinity-publications/id6642696415",
+      "android": "https://play.google.com/store/apps/details?id=uk.co.glassboxx.hty",
+      "web": "https://holytrinitypublications.com/"
+    },
+    "developer": "Holy Trinity Publications (Jordanville)",
+    "description": "Official mobile eReader and digital library of Holy Trinity Publications, the venerable publishing arm of Holy Trinity Monastery in Jordanville, New York (ROCOR). Provides access to classic Jordanville liturgical service books, Jordanville prayer books, Lives of Saints, patristic writings, and Orthodox apologetics.",
+    "features": [
+      "Official Jordanville prayer book and liturgical service texts",
+      "Patristic writings and historical Orthodox apologetics",
+      "Digital sync across iOS, Android, and web browser reader",
+      "Customizable typography, night mode, bookmarks, and offline reading"
+    ],
+    "metrics": "★ 5.0 (100+)",
+    "popularityScore": 3.0,
+    "yearEstablished": 2025,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/f8/c3/fcf8c346-9e4b-65fb-95e9-576cd8a19a1e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/5d/3a/625d3a5a-cc01-ed8f-d7ac-6b76f29855df/0_APP_IPHONE_65_0.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/f4/3c/0ff43ca1-dd9d-e5ae-7898-d9b0ca0dfb74/1_APP_IPHONE_65_1.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/56/7e/b4567e25-1030-6a5f-aa46-a460798edafd/2_APP_IPHONE_65_2.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/ac/62/71ac62a1-5a8f-484c-9f30-313d82569f55/3_APP_IPHONE_65_3.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/19/01/8c1901fc-45a5-5f6f-bbb6-7f79c6a724d1/4_APP_IPHONE_65_4.jpg/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "st-tikhons-liturgical-library",
+    "title": "St. Tikhon's Monastery Music Resource",
+    "subtitle": "Orthodox Choral Scores, Hymns & Build a Service Tool",
+    "tradition": "slavic",
+    "audience": "tradition",
+    "categories": [
+      "hymns",
+      "liturgy"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "links": {
+      "web": "https://sainttikhonsmusic.com/"
+    },
+    "developer": "St. Tikhon's Orthodox Monastery",
+    "description": "Official online liturgical music library and service planning tool from America's oldest Orthodox monastery, offering English choral scores, 1-click downloads, and the dynamic Build a Service™ assembly engine.",
+    "features": [
+      "Build a Service™ dynamic step-by-step liturgical service assembly and score printing",
+      "Extensive choral catalog for Divine Liturgy, Great Vespers, Matins, and Great Lent",
+      "Arrangements for mixed SATB, two-part (SA/TB), and male choirs",
+      "Slavic chant traditions (Znamenny, Kievan, Optina, Moscow Common) adapted into English"
+    ],
+    "yearEstablished": 2021,
+    "iconUrl": "assets/icons/st-tikhons-liturgical-library.png",
+    "screenshots": [
+      "assets/screenshots/st-tikhons-liturgical-library/1.png",
+      "assets/screenshots/st-tikhons-liturgical-library/2.png",
+      "assets/screenshots/st-tikhons-liturgical-library/3.png"
+    ]
+  },
+  {
+    "id": "qadishapp",
+    "title": "Qadishapp",
+    "subtitle": "Syriac Orthodox Liturgical Calendar, Hymn Library & Books",
+    "tradition": "syriac",
+    "audience": "tradition",
+    "categories": [
+      "calendar",
+      "hymns"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/qadishapp/id1208042418",
+      "android": "https://play.google.com/store/apps/details?id=com.trabdin.qadishapp",
+      "web": "https://trabdin.com/"
+    },
+    "developer": "Andreas Sunal / trabdin",
+    "description": "Comprehensive digital platform for the Syriac Orthodox Church, including the full liturgical calendar, daily scripture readings, liturgical books, and rich hymn audio recordings.",
+    "features": [
+      "Syriac Orthodox liturgical calendar with fasts & feasts",
+      "Extensive audio library of traditional Beth Gazo chants",
+      "Classical Syriac editor & multilingual Bible (incl. Peshitta & Turoyo)",
+      "Daily biblical readings, liturgical books & 24/7 hymn radio"
+    ],
+    "metrics": "★ 5.0 (5K+)",
+    "popularityScore": 4.699,
+    "yearEstablished": 2017,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/39/6d/51396de4-be97-d11b-f1ef-adc43f1b2134/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/fb/4e/92fb4e5b-470e-b049-c3ee-f1336c34278c/iphone-en-screen-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/46/44/f1464404-c4e3-359a-f638-997bbde29884/iphone-en-screen-2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/bb/53/fcbb53a7-6bc6-90ed-6c4d-208a4f6836fd/iphone-en-screen-3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/00/8b/19008bb2-e4ca-7e84-64ee-acb782eb57ce/iphone-en-screen-4.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/03/c2/bc03c2de-8e95-430d-6f75-6b301319d88d/iphone-en-screen-5.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/b2/56/87b2560a-a061-f39f-3b0d-2bb53647cf84/iphone-en-screen-6.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/2e/45/af2e45d1-5fad-53c3-4dd2-673f4ead0b32/iphone-en-screen-8.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "qleedo",
+    "title": "Qleedo+ (Orthodox Prayers)",
+    "subtitle": "Syriac Prayer Guide & Daily Canonical Lectionary",
+    "tradition": "syriac",
+    "audience": "tradition",
+    "categories": [
+      "liturgy"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/qleedo/id1015279062",
+      "android": "https://play.google.com/store/apps/details?id=com.mediaindia.qleedo",
+      "web": "https://qleedo.org/"
+    },
+    "developer": "Qleedo Foundation",
+    "description": "All-in-one daily prayer guide automatically indexed to the Syriac Orthodox liturgical calendar, displaying prayers, saint commemorations, and scripture readings according to the canonical hour.",
+    "features": [
+      "Automated prayer indexing by church calendar hour",
+      "Scripture-based thoughts and saint profiles",
+      "Multi-language daily, Lenten, and Sheemo prayers (English & Malayalam)",
+      "Searchable Holy Bible, sacraments, church media, and parish finder"
+    ],
+    "metrics": "★ 4.6 (5K+)",
+    "popularityScore": 4.626,
+    "yearEstablished": 2015,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/39/94/b63994f1-1d43-853f-0e19-b1debc1cc9ac/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/73/21/db7321c0-bcf5-1f1e-c97f-e3a1ade580c4/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2026-02-18_at_21.01.07.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/c4/77/bfc477f4-3980-cb41-4c55-0b4491088fb8/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2026-02-18_at_21.01.48.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/68/84/176884f5-ee65-d6b8-e74d-4fbd9e1f9875/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2026-02-18_at_21.01.14.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/91/1d/e5911d63-b1b2-f2b6-55e9-141726000ade/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2026-02-18_at_21.01.33.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/d9/f7/5bd9f7aa-76e8-fe37-197e-f1b8c08b83af/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2026-02-18_at_21.01.40.png/320x480bb.jpg"
+    ]
+  },
+  {
+    "id": "beth-gazo-portal",
+    "title": "Beth Gazo Portal",
+    "subtitle": "West Syriac Liturgical Music & Chants Database",
+    "tradition": "syriac",
+    "audience": "tradition",
+    "categories": [
+      "hymns"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/beth-gazo-portal/id1349667529",
+      "android": "https://play.google.com/store/apps/details?id=com.bethmardutho.bathgazo",
+      "web": "https://bethmardutho.org/"
+    },
+    "developer": "Beth Mardutho: The Syriac Institute / Dr. George Kiraz",
+    "description": "The primary digital reference for West Syriac liturgical music, providing the full Syriac text of the Beth Gazo hymnal accompanied by master audio recordings from multiple renowned chanters.",
+    "features": [
+      "Complete Syriac text of the Beth Gazo hymnal with Garshuni preferences",
+      "Master chant recordings by multiple traditional chanters",
+      "Dynamic cloud database backend updating chants and texts continuously",
+      "Selectable default chanter audio playback with Qolo/Rish Qolo search and favorites"
+    ],
+    "metrics": "★ 4.9 (10K+)",
+    "popularityScore": 4.971,
+    "yearEstablished": 2018,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/99/6b/e4996b5a-3bcb-fe43-ff3b-1f28c039ac1e/AppIcon-1x_U007emarketing-0-7-0-85-220-0.jpeg/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/de/7e/67/de7e6787-5a8e-c5cd-f02d-534bee78038a/72299975-e87d-416e-b10f-9507ba92c24c_01_1242_x_2208.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/e6/e4/b8/e6e4b83e-a07d-ab7a-1458-8468439903f4/444f31ce-0fe7-471c-8486-247c08b9b0d7_06.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/30/15/be/3015bef4-385c-9f69-c77d-634e311a1f88/6d3da539-d5af-4f1b-9f87-8470b3d6989e_07.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/6e/10/8c/6e108c1c-8ee4-54f3-fc42-d9243b64228a/95992feb-83ad-431c-aa8a-3d312dd6a45f_01.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/6b/57/ee/6b57eeda-128d-294b-9b0f-ebc8328d8a98/4a2f4075-7adb-4d03-8c4a-44185588af29_04.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b9/90/3e/b9903ebb-c34c-5ba7-e7fd-d48c867d49d7/d4855997-33a0-4f61-bb29-ff4d04972bff_08.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/0e/44/7f/0e447ff7-a5b0-283e-ae88-c84c17e5f618/8df8c169-0c73-4835-b469-eb2cb65dcdc6_03.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/ef/43/9a/ef439aa6-fcee-2c78-37ed-5508fc578bc5/fcfa9870-2b77-4a7d-bbbc-d5b6ed239576_02.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/9c/7b/67/9c7b6720-b15f-1cca-8960-4cdeea8b2998/f3508451-7191-4a61-a0c4-7f2b06616c6d_05.jpg/392x696bb.jpg"
+    ]
+  },
+  {
+    "id": "lrd",
+    "title": "LRD",
+    "subtitle": "Malankara Orthodox Liturgical Rites, Shehimo & Prayers",
+    "tradition": "syriac",
+    "audience": "tradition",
+    "categories": [
+      "liturgy"
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "links": {
+      "ios": "https://apps.apple.com/app/lrd/id1469981420",
+      "android": "https://play.google.com/store/apps/details?id=org.dswa.lrd",
+      "web": "https://lrdministry.org/"
+    },
+    "developer": "Diocese of South-West America (MOSC)",
+    "description": "Official liturgical resource of the Malankara Orthodox Syrian Church (Diocese of South-West America), featuring dynamic 'Pray Now' hourly prayers, the complete Shehimo (Book of Common Prayer), Holy Qurbono texts, liturgical calendar with lectionary, and RSV Bible.",
+    "features": [
+      "Pray Now dynamic hourly prayer generation",
+      "Complete Shehimo (Book of Common Prayer) and Holy Qurbono",
+      "Integrated Liturgical Calendar and Bible lectionary",
+      "Background audio accompaniment and night mode prayer screen"
+    ],
+    "metrics": "★ 4.9 (1K+)",
+    "popularityScore": 3.98,
+    "yearEstablished": 2019,
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/9f/10/5b9f109d-4632-7bed-3027-e78a2353a3b2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/7b/af/90/7baf90e1-2e85-c9f9-4c4f-d08e1cd409a1/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/be/df/f3/bedff337-c3e5-6989-cd61-eb2741d60a1d/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/97/a6/0d/97a60d9f-18c0-0751-918a-565263cfee5d/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/3d/d9/79/3dd979ac-4c98-b20f-cd6f-03a7a0aa2308/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/6f/a5/2e/6fa52e55-2a5d-699a-3b69-4f6c6a616fac/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a2/54/5d/a2545d9a-c095-9221-f9bc-3cd3b800a9c8/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/95/6b/c6/956bc666-f8dd-c137-17ba-98a7ae580c21/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/7f/ff/a3/7fffa339-e181-a994-78f0-d9cf819d1e8c/pr_source.jpg/392x696bb.jpg"
+    ]
+  },
+  {
+    "id": "margonitho-sor",
+    "title": "Margoneetho: Syriac Orthodox Resources",
+    "subtitle": "Digital Repository of Syriac Liturgy, Patristics & Heritage",
+    "tradition": "syriac",
+    "audience": "tradition",
+    "categories": [
+      "patristics",
+      "liturgy"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "links": {
+      "web": "http://syriacorthodoxresources.org/"
+    },
+    "developer": "Syriac Orthodox Resources / Dr. Thomas Joseph",
+    "description": "Pioneering academic and ecclesiastical repository established to preserve and disseminate the heritage, liturgical anaphoras, patristic writings, and theology of the Syriac Orthodox Church of Antioch.",
+    "features": [
+      "Extensive Syriac liturgy translations and Holy Qurbono anaphoras",
+      "Comprehensive patristic biographies and writings of Early Church Fathers",
+      "Historical documentation of the Patriarchate of Antioch and global dioceses",
+      "Academic bibliographic guides and classical Syriac resources"
+    ],
+    "yearEstablished": 1996,
+    "iconUrl": "assets/icons/margonitho-sor.png",
+    "screenshots": [
+      "assets/screenshots/margonitho-sor/1.png",
+      "assets/screenshots/margonitho-sor/2.png",
+      "assets/screenshots/margonitho-sor/3.png"
+    ]
+  },
+  {
+    "id": "sedra-srophe",
+    "title": "Sedra / Srophé Syriac Digital Tools",
+    "subtitle": "Syriac Lexical Database & Digital Humanities REST API",
+    "tradition": "syriac",
+    "audience": "tradition",
+    "categories": [
+      "developer",
+      "language"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "links": {
+      "web": "https://sedra.bethmardutho.org/",
+      "github": "https://github.com/srophe",
+      "docs": "https://sedra.bethmardutho.org/pages/api-docs.html"
+    },
+    "developer": "Beth Mardutho / Srophé Project",
+    "description": "Comprehensive Syriac linguistic database and digital reference architecture providing open RESTful APIs, OpenAPI documentation, and Linked Open Data for over 65,000 Syriac word forms, lexemes, roots, and cultural heritage records.",
+    "features": [
+      "RESTful JSON & XML API for Syriac word, lexeme, and root lookups",
+      "OpenAPI 3.1 / Swagger documentation with CORS support",
+      "Over 3,400 roots, 35,000 lexemes, and 65,000 morphologically tagged words",
+      "Multilingual glosses in English, French, and Arabic with Eastern and Western vocalization",
+      "TEI XML and Linked Open Data integration via the Srophé digital portal"
+    ],
+    "techStack": [
+      "REST API",
+      "OpenAPI",
+      "TEI XML",
+      "Linked Data",
+      "eXist-db",
+      "PHP",
+      "Syriac"
+    ],
+    "yearEstablished": 2015,
+    "iconUrl": "assets/icons/sedra-srophe.png",
+    "screenshots": [
+      "assets/screenshots/sedra-srophe/1.png",
+      "assets/screenshots/sedra-srophe/2.png",
+      "assets/screenshots/sedra-srophe/3.png"
+    ]
+  }
+]
