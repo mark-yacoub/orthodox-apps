@@ -92,6 +92,14 @@ python3 -m http.server 8080                 # open http://localhost:8080
 
 ---
 
+## Preview on GitHub Pages
+
+Every push to `master` publishes a preview at **https://mark-yacoub.github.io/orthodox-apps/**, using [`.github/workflows/pages.yml`](.github/workflows/pages.yml). The preview also rebuilds daily to refresh ratings. It is marked `noindex`, so search engines skip it until launch.
+
+One-time setup: go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+
+---
+
 ## Hosting (Cloudflare Pages, free)
 
 1. Push this repository to GitHub.

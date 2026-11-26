@@ -1,0 +1,47 @@
+name: Deploy preview to GitHub Pages
+
+on:
+  push:
+    branches: [master, main]
+  schedule:
+    - cron: "17 6 * * *"   # daily: refresh store ratings, downloads & screenshots
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build catalog (live store data, falls back to cache)
+        run: python3 scripts/build_catalog.py || python3 scripts/build_catalog.py --offline
+
+      - name: Assemble site
+        run: |
+          mkdir _site
+          cp -r index.html css js data assets _site/
+          # Pre-launch preview: keep search engines from indexing it
+          sed -i 's#<head>#<head>\n  <meta name="robots" content="noindex, nofollow">#' _site/index.html
+          printf 'User-agent: *\nDisallow: /\n' > _site/robots.txt
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

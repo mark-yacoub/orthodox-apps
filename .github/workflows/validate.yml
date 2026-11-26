@@ -4,7 +4,7 @@ on:
   pull_request:
     paths: ["apps/**", "assets/**", "scripts/build_catalog.py"]
   push:
-    branches: [main]
+    branches: [master, main]
 
 jobs:
   validate:
