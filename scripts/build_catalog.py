@@ -353,7 +353,7 @@ def build_resource(app, cache):
     if ratings and total > 0:
         rating = sum(r * c for r, c in ratings) / total
         downloads = (pl or {}).get("downloads")
-        res["metrics"] = f"★ {rating:.1f} ({downloads})" if downloads else f"★ {rating:.1f} ({short_count(total)} ratings)"
+        res["metrics"] = f"★ {rating:.1f} ({downloads} downloads)" if downloads else f"★ {rating:.1f} ({short_count(total)} ratings)"
         # Popularity: Play downloads if known, else estimate from rating count.
         reach = parse_count(downloads) or total * 50
         res["popularityScore"] = round(math.log10(max(reach, 1)) + rating / 5, 3)

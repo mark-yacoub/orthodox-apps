@@ -18,18 +18,11 @@
   --border-subtle: rgba(255, 255, 255, 0.08);
 
   --text-primary: #F8FAFC;
-  --text-secondary: #94A3B8;
-  --text-muted: #64748B;
+  --text-secondary: #A3B3C6;
+  --text-muted: #8494AB;
   --text-gold: #F3CF65;
 
-  /* Tradition Accent Colors */
-  --coptic-color: #38BDF8;
-  --greek-color: #60A5FA;
-  --slavic-color: #C084FC;
-  --ethiopian-color: #34D399;
-  --syriac-color: #F472B6;
-  --armenian-color: #FB923C;
-  --universal-color: #F3CF65;
+  /* Tradition Family Accent Colors */
   --oriental-color: #E879F9;
   --eastern-color: #818CF8;
 
@@ -61,7 +54,7 @@ html {
   scroll-behavior: smooth;
   color-scheme: dark;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
@@ -74,7 +67,7 @@ body {
   display: flex;
   flex-direction: column;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 a {
@@ -90,13 +83,17 @@ button {
 }
 
 /* ==========================================================================
-   Header & Navigation
+   Unified Sticky Chrome, Header & Navigation
    ========================================================================== */
 
-.site-header {
+.sticky-chrome {
   position: sticky;
   top: 0;
   z-index: 100;
+  width: 100%;
+}
+
+.site-header {
   background-color: var(--bg-glass);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -106,7 +103,7 @@ button {
 .header-container {
   max-width: 1320px;
   margin: 0 auto;
-  padding: 0.85rem 1.25rem;
+  padding: 0.7rem 1.25rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -120,10 +117,11 @@ button {
 }
 
 .brand-icon {
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   color: var(--accent-gold);
   filter: drop-shadow(0 0 8px var(--accent-gold-glow));
+  flex-shrink: 0;
 }
 
 .brand-title {
@@ -141,31 +139,6 @@ button {
   color: var(--accent-gold);
 }
 
-.header-nav {
-  display: flex;
-  align-items: center;
-  gap: 1.25rem;
-}
-
-.nav-link {
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: var(--text-secondary);
-  transition: color var(--transition-fast), border-color var(--transition-fast);
-  padding: 0.2rem 0;
-  border-bottom: 2px solid transparent;
-}
-
-.nav-link:hover {
-  color: var(--accent-gold-light);
-}
-
-.nav-link.active {
-  color: var(--accent-gold-light);
-  font-weight: 600;
-  border-bottom-color: var(--accent-gold);
-}
-
 .btn-github-contribute {
   display: inline-flex;
   align-items: center;
@@ -178,6 +151,8 @@ button {
   border: 1px solid var(--border-gold);
   border-radius: var(--radius-full);
   transition: all var(--transition-fast);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .btn-github-contribute:hover {
@@ -193,9 +168,6 @@ button {
 .tradition-bar-wrapper {
   background-color: var(--bg-surface);
   border-bottom: 1px solid var(--border-subtle);
-  position: sticky;
-  top: 57px;
-  z-index: 95;
 }
 
 .tradition-container {
@@ -247,27 +219,16 @@ button {
   display: inline-block;
 }
 
-.dot-all { background: var(--accent-gold); }
-.dot-oriental { background: var(--oriental-color); }
-.dot-eastern { background: var(--eastern-color); }
-.dot-coptic { background: var(--coptic-color); }
-.dot-greek { background: var(--greek-color); }
-.dot-slavic { background: var(--slavic-color); }
-.dot-ethiopian { background: var(--ethiopian-color); }
-.dot-syriac { background: var(--syriac-color); }
-.dot-armenian { background: var(--armenian-color); }
-
 /* ==========================================================================
    Category Navigation Bar
    ========================================================================== */
 
 .category-bar-wrapper {
-  display: none; /* Hidden on desktop view; clean header nav used instead */
-  background-color: var(--bg-base);
+  display: block;
+  background-color: rgba(11, 17, 30, 0.95);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border-subtle);
-  position: sticky;
-  top: 90px;
-  z-index: 90;
 }
 
 .category-container {
@@ -318,6 +279,14 @@ button {
 .category-chip-icon {
   font-size: 0.85rem;
   line-height: 1;
+  display: inline-flex;
+  align-items: center;
+}
+
+.scripture-cross-icon {
+  color: var(--accent-gold);
+  display: inline-block;
+  vertical-align: middle;
 }
 
 /* ==========================================================================
@@ -326,16 +295,34 @@ button {
 
 .main-catalog {
   max-width: 1320px;
-  margin: 1.5rem auto 3rem;
+  margin: 1.25rem auto 3rem;
   padding: 0 1.25rem;
   flex: 1;
   width: 100%;
   box-sizing: border-box;
 }
 
+.site-intro {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  line-height: 1.55;
+}
+
+.site-intro a {
+  color: var(--accent-gold-light);
+  font-weight: 600;
+  margin-left: 0.35rem;
+  white-space: nowrap;
+}
+
+.site-intro a:hover {
+  text-decoration: underline;
+}
+
 .category-section {
   margin-bottom: 2.75rem;
-  scroll-margin-top: 115px;
+  scroll-margin-top: 170px;
   width: 100%;
   box-sizing: border-box;
 }
@@ -382,7 +369,7 @@ button {
 /* App Grid Layout */
 .app-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 370px), 1fr));
   gap: 1.25rem;
   width: 100%;
   box-sizing: border-box;
@@ -412,7 +399,6 @@ button {
 .app-card:hover {
   background-color: var(--bg-card-hover);
   border-color: var(--border-gold);
-  transform: translateY(-2px);
   box-shadow: var(--shadow-md);
 }
 
@@ -491,51 +477,11 @@ button {
   margin-top: 0.1rem;
 }
 
-/* Two-Tag System (Source & Audience) */
-.card-tags-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.4rem;
-  margin: 0.4rem 0 0.65rem;
-}
-
-.badge-tag {
-  font-size: 0.725rem;
-  font-weight: 600;
-  padding: 0.18rem 0.6rem;
-  border-radius: var(--radius-full);
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid var(--border-subtle);
-  color: var(--text-secondary);
-}
-
-.badge-source {
-  background: rgba(56, 189, 248, 0.12);
-  border-color: rgba(56, 189, 248, 0.35);
-  color: #7DD3FC;
-}
-
-.badge-audience {
-  background: rgba(212, 175, 55, 0.12);
-  border-color: var(--accent-gold);
-  color: var(--accent-gold-light);
-}
-
-.badge-version {
-  background: rgba(255, 255, 255, 0.05);
-  color: var(--text-muted);
-}
-
 .app-description {
   font-size: 0.85rem;
   color: var(--text-secondary);
   line-height: 1.45;
   margin-bottom: 0.75rem;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 
 /* Horizontal Screenshot Gallery Strip */
@@ -627,7 +573,7 @@ button {
   border-radius: var(--radius-lg);
   padding: 2rem;
   margin: 3rem 0;
-  scroll-margin-top: 115px;
+  scroll-margin-top: 170px;
 }
 
 .dev-header {
@@ -688,6 +634,21 @@ button {
   grid-template-columns: 1fr 1.2fr;
   gap: 1.5rem;
   align-items: start;
+}
+
+.dev-grid.no-snippets {
+  grid-template-columns: 1fr;
+}
+
+.dev-features {
+  margin: 0.5rem 0 1rem 1.15rem;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.dev-features li {
+  margin-bottom: 0.25rem;
 }
 
 .dev-info-card {
@@ -851,27 +812,17 @@ button {
 
 @media (max-width: 768px) {
   .header-container {
-    padding: 0.65rem 1rem;
+    padding: 0.6rem 1rem;
   }
   .brand-title {
     font-size: 1.15rem;
   }
-  .nav-link {
-    display: none;
-  }
-  .tradition-bar-wrapper {
-    top: 51px;
-    width: 100%;
-    max-width: 100vw;
+  .btn-github-contribute {
+    padding: 0.38rem 0.72rem;
+    font-size: 0.76rem;
   }
   .tradition-container {
     padding: 0.45rem 1rem;
-  }
-  .category-bar-wrapper {
-    display: block; /* Shown only on phone/tablet view */
-    top: 90px;
-    width: 100%;
-    max-width: 100vw;
   }
   .category-container {
     padding: 0.35rem 1rem;
@@ -889,7 +840,7 @@ button {
     box-sizing: border-box;
   }
   .category-section, .developer-corner {
-    scroll-margin-top: 135px;
+    scroll-margin-top: 155px;
     width: 100%;
     max-width: 100%;
   }
@@ -919,6 +870,13 @@ button {
 @media (max-width: 480px) {
   .header-container {
     padding: 0.5rem 0.75rem;
+  }
+  .hide-on-mobile {
+    display: none;
+  }
+  .app-rating-pill {
+    font-size: 0.7rem;
+    padding: 0.12rem 0.38rem;
   }
   .main-catalog {
     padding: 0 0.6rem;
@@ -957,7 +915,7 @@ body.lightbox-open {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transition: opacity var(--transition-normal), visibility var(--transition-normal);
+  transition: opacity var(--transition-normal), visibility 0s linear 0.25s;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -969,6 +927,7 @@ body.lightbox-open {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
+  transition: opacity var(--transition-normal), visibility 0s linear 0s;
 }
 
 .lightbox-header {

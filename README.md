@@ -23,9 +23,9 @@ It is **not** a store that hosts apps. Each listing links straight to the App St
   8. Language & Dictionaries
   9. Games & Quizzes
   10. Developer APIs (Developer Corner, with cURL / JS / Python snippets)
-- **Responsive navigation**: a clean category bar at the top on desktop, and scrollable category pills on phones.
+- **Responsive navigation**: a unified sticky tradition filter and scrollable category chip bar across desktop and mobile.
 - **Ordering**: mobile apps are sorted by popularity. Websites are sorted oldest first and get a `Since YYYY` badge.
-- **Consistent badges**: `★ rating (downloads)`. Version numbers are left out on purpose, so there is nothing to keep up to date.
+- **Consistent badges**: `★ rating (N+ downloads)` or `★ rating (N ratings)`. Version numbers are left out on purpose, so there is nothing to keep up to date.
 - **Screenshot lightbox**: click a screenshot to open a full-screen carousel. Use the ←/→ keys on desktop or swipe on a phone.
 
 ---
