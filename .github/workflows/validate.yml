@@ -2,21 +2,37 @@ name: Validate catalog
 
 on:
   pull_request:
-    paths: ["apps/**", "assets/**", "scripts/build_catalog.py"]
+    paths: ["apps/**", "assets/**", "scripts/**", "js/**", "data/store_cache.json", "README.md", ".github/workflows/validate.yml"]
   push:
     branches: [master, main]
+  schedule:
+    - cron: "41 7 * * 1"   # weekly: report dead links anywhere in the catalog
+  workflow_dispatch:
 
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # --base-ref needs the base branch history
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check every apps/*.toml entry
+
+      - name: Check every entry, category, and the contributor docs
         run: python3 scripts/build_catalog.py --check
-      - name: Check that every link responds
+
+      - name: Check the site JavaScript parses
+        run: node --check js/app.js
+
+      - name: Check links (PR: only changed entries can fail)
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/build_catalog.py --check --check-links --base-ref "origin/${{ github.base_ref }}"
+
+      - name: Check every link (weekly / manual)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python3 scripts/build_catalog.py --check --check-links
-      - name: Build with live store data
-        run: python3 scripts/build_catalog.py
+
+      - name: Build, fetching store data for new apps (fails on unreadable store links)
+        run: python3 scripts/build_catalog.py --refresh-missing --strict-store

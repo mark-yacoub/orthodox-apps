@@ -1,0 +1,89 @@
+# =============================================================================
+#  Categories (maintainers only)
+#
+#  The single list of categories. scripts/build_catalog.py validates every app
+#  against it and exports it to data/meta.json, which the website reads to
+#  draw the category chips and sections, in this order.
+#
+#  Adding a category:
+#    1. Add a [[category]] block below.
+#    2. List its id in apps/_TEMPLATE.toml and its name in README.md
+#       (the build fails until you do, so the docs stay in sync).
+#
+#  Fields:
+#    id          lowercase-with-dashes; what apps put in `categories`
+#    name        section heading
+#    short_name  chip label
+#    icon        a single emoji (plain text, no HTML)
+#    icon_svg    optional; a built-in SVG icon instead of the emoji: "cross"
+#    kind        optional; "devhub" renders the Developer APIs panel instead
+#                of a card grid (at most one category may use it)
+# =============================================================================
+
+[[category]]
+id         = "liturgy"
+name       = "Liturgy & Daily Prayers"
+short_name = "Liturgy"
+icon       = "📖"
+
+[[category]]
+id         = "scripture"
+name       = "Holy Scripture"
+short_name = "Scripture"
+icon       = "✝️"
+icon_svg   = "cross"
+
+[[category]]
+id         = "patristics"
+name       = "Patristics & Church History"
+short_name = "Patristics & History"
+icon       = "📜"
+
+[[category]]
+id         = "sermons"
+name       = "Sermons & Podcasts"
+short_name = "Sermons"
+icon       = "🎙️"
+
+[[category]]
+id         = "apologetics"
+name       = "Apologetics"
+short_name = "Apologetics"
+icon       = "🛡️"
+
+[[category]]
+id         = "hymns"
+name       = "Hymns, Chants & Psalmody"
+short_name = "Hymns"
+icon       = "🎵"
+
+[[category]]
+id         = "icons"
+name       = "Icons & Sacred Art"
+short_name = "Icons"
+icon       = "🖼️"
+
+[[category]]
+id         = "calendar"
+name       = "Parish, Calendar & Fasting"
+short_name = "Calendar"
+icon       = "📅"
+
+[[category]]
+id         = "language"
+name       = "Language & Dictionaries"
+short_name = "Language"
+icon       = "🔤"
+
+[[category]]
+id         = "games"
+name       = "Games & Quizzes"
+short_name = "Games"
+icon       = "🎲"
+
+[[category]]
+id         = "developer"
+name       = "Developer APIs"
+short_name = "Dev APIs"
+icon       = "⚡"
+kind       = "devhub"

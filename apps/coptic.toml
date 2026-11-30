@@ -238,3 +238,47 @@ features    = ["Seven new questions every day, one for each hour of prayer", "Ma
 
 [app.links]
 web = "https://miaphy.site/"
+
+
+[[app]]
+id          = "icons-church"
+title       = "Coptic Icon Library"
+subtitle    = "Searchable Library of Modern & Historical Coptic Icons"
+developer   = "icons.church"
+audience    = "tradition"
+categories  = ["icons"]
+# The site's own tab logo, loaded from icons.church by each visitor (not copied into this repo).
+icon        = "https://icons.church/apple-touch-icon.png?v=2"
+description = "Searchable directory of thousands of modern and historical Coptic icons, church designs, and sacred artwork spanning the 1st century to today, crediting each artist and linking back to the original source."
+features    = [
+  "Browse and filter by saint, feast or story, artist, year, color, museum, and location",
+  "Interactive Map view to explore Coptic icons by church and museum location",
+  "Wallpapers and Gallery views curated from the icon collection",
+  "Community icon bounties, favorites, and picture/source submissions",
+  "Available in 24 languages with light and dark appearance modes"
+]
+
+[app.links]
+web = "https://icons.church/"
+
+
+[[app]]
+id          = "agios-bible"
+title       = "Agios Bible"
+subtitle    = "AI-Powered Bible Study, Patristic Commentary & 3D Maps"
+developer   = "Agios System (George Samir Morcos Gindi)"
+audience    = "orthodox"
+categories  = ["scripture", "patristics"]
+description = "Interactive Bible study companion combining an AI-powered study assistant with Patristic commentaries, linguistic roots, apologetic responses, interactive 3D Holy Land maps, and full audio narration including the Deuterocanonical books."
+features    = [
+  "AI-powered study assistant for contextual Bible questions and personalized study plans",
+  "Verse-by-verse Patristic commentaries, linguistic roots, historical context, and apologetics",
+  "Interactive 3D biblical maps with satellite, geometric, and classic views",
+  "Complete canon including Deuterocanonical books with Adel Noshy audio narration",
+  "Arabic derivative search, verse highlighting, XP streaks, and Bible quizzes"
+]
+
+[app.links]
+ios     = "https://apps.apple.com/app/agios-bible-holy-bible/id6773141320"
+android = "https://play.google.com/store/apps/details?id=com.agios.bible"
+web     = "https://www.agiosbible.com/"

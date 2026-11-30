@@ -4,22 +4,20 @@
  * card rendering with aspect-ratio screenshots, and per-API developer sandbox.
  */
 
-// Category Definitions (single source of truth for chips, sections, and scroll-spy)
-const SCRIPTURE_CHIP_ICON = '<svg class="scripture-cross-icon" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M11 2v6H5v3h6v11h2V11h6V8h-6V2h-2z"/></svg>';
-const SCRIPTURE_ICON = '<svg class="scripture-cross-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M11 2v6H5v3h6v11h2V11h6V8h-6V2h-2z"/></svg>';
-const CATEGORIES = [
-  { id: 'liturgy', name: 'Liturgy & Daily Prayers', shortName: 'Liturgy', icon: '📖' },
-  { id: 'scripture', name: 'Holy Scripture', shortName: 'Scripture', icon: SCRIPTURE_ICON, chipIcon: SCRIPTURE_CHIP_ICON },
-  { id: 'patristics', name: 'Patristics & Church History', shortName: 'Patristics & History', icon: '📜' },
-  { id: 'sermons', name: 'Sermons & Podcasts', shortName: 'Sermons', icon: '🎙️' },
-  { id: 'apologetics', name: 'Apologetics', shortName: 'Apologetics', icon: '🛡️' },
-  { id: 'hymns', name: 'Hymns, Chants & Psalmody', shortName: 'Hymns', icon: '🎵' },
-  { id: 'calendar', name: 'Parish, Calendar & Fasting', shortName: 'Calendar', icon: '📅' },
-  { id: 'language', name: 'Language & Dictionaries', shortName: 'Language', icon: '🔤' },
-  { id: 'games', name: 'Games & Quizzes', shortName: 'Games', icon: '🎲' }
-];
+// Built-in SVG icons a category can use via `icon_svg` in apps/_categories.toml.
+// Keep the keys in sync with CATEGORY_SVGS in scripts/build_catalog.py.
+const crossSvg = size => `<svg class="scripture-cross-icon" viewBox="0 0 24 24" width="${size}" height="${size}" fill="currentColor" aria-hidden="true"><path d="M11 2v6H5v3h6v11h2V11h6V8h-6V2h-2z"/></svg>`;
+const SVG_ICONS = {
+  cross: { section: crossSvg(18), chip: crossSvg(14) }
+};
 
-// Filled from data/traditions.json (generated from the [tradition] table of each apps/<tradition>.toml).
+// Filled from data/meta.json (generated from apps/_categories.toml by scripts/build_catalog.py).
+const DEVHUB_SECTION_ID = 'developer-hub';
+let CATEGORIES = [];      // card-grid categories, in display order
+let DEVHUB = null;        // the category with kind = "devhub", if any
+let SECTION_IDS = [];     // every section, in display order (for scroll-spy)
+
+// Filled from data/meta.json (generated from the [tradition] table of each apps/<tradition>.toml).
 const TRADITION_LABELS = { all: 'All Traditions' };
 const FAMILY_IDS = [];            // e.g. ['oriental', 'eastern']
 const TRADITION_FAMILY = {};      // e.g. { coptic: 'oriental', greek: 'eastern' }
@@ -140,7 +138,7 @@ function matchesTradition(resource, selectedTradition) {
   return creator === selectedTradition || audience === TRADITION_FAMILY[selectedTradition];
 }
 
-// Render the family + tradition chips from data/traditions.json
+// Render the family + tradition chips from data/meta.json
 function renderTraditionChips(meta) {
   const container = document.querySelector('.tradition-container');
   if (!container) return;
@@ -163,19 +161,36 @@ function renderTraditionChips(meta) {
   container.innerHTML = html;
 }
 
-// Render category chips from CATEGORIES + Developer APIs
+const sectionIdFor = c => (c.kind === 'devhub' ? DEVHUB_SECTION_ID : `category-${c.id}`);
+
+// Icon markup for a category. Emoji are escaped; SVGs come only from the built-in SVG_ICONS.
+function categoryIconHtml(c, size) {
+  const svg = c.iconSvg && SVG_ICONS[c.iconSvg];
+  return svg ? svg[size] : escapeHtml(c.icon);
+}
+
+// Load categories from data/meta.json. Throws if they are missing, so a stale or
+// broken meta.json shows the load-error message instead of an empty page.
+function initCategories(rawCategories) {
+  if (!Array.isArray(rawCategories) || rawCategories.length === 0) {
+    throw new Error('data/meta.json has no categories (rebuild with scripts/build_catalog.py)');
+  }
+  CATEGORIES = rawCategories.filter(c => c.kind !== 'devhub');
+  DEVHUB = rawCategories.find(c => c.kind === 'devhub') || null;
+  SECTION_IDS = rawCategories.map(sectionIdFor);
+}
+
+// Render the category chips: card-grid categories in file order, then the Developer APIs panel
 function renderCategoryChips() {
   const container = document.getElementById('category-container');
   if (!container) return;
 
-  const chips = [
-    ...CATEGORIES.map(c => ({
-      sectionId: `category-${c.id}`,
-      label: c.shortName,
-      icon: c.chipIcon || c.icon
-    })),
-    { sectionId: 'developer-hub', label: 'Dev APIs', icon: '⚡' }
-  ];
+  const ordered = DEVHUB ? [...CATEGORIES, DEVHUB] : CATEGORIES;
+  const chips = ordered.map(c => ({
+    sectionId: sectionIdFor(c),
+    label: c.shortName,
+    icon: categoryIconHtml(c, 'chip')
+  }));
 
   container.innerHTML = chips.map((c, idx) => `
       <button class="category-chip${idx === 0 ? ' active' : ''}" data-category="${escapeHtml(c.sectionId)}">
@@ -308,11 +323,15 @@ function renderCard(resource) {
 // Render Catalog-Driven Developer APIs Section
 function renderDeveloperCorner(traditionFiltered) {
   const container = document.getElementById('developer-corner-container');
-  const devChip = document.querySelector('.category-chip[data-category="developer-hub"]');
+  const devChip = document.querySelector(`.category-chip[data-category="${DEVHUB_SECTION_ID}"]`);
   if (!container) return;
+  if (!DEVHUB) {
+    container.innerHTML = '';
+    return;
+  }
 
   const devApis = (traditionFiltered || [])
-    .filter(item => (item.categories && item.categories.includes('developer')) || (item.platforms && item.platforms.includes('api')))
+    .filter(item => (item.categories && item.categories.includes(DEVHUB.id)) || (item.platforms && item.platforms.includes('api')))
     .sort((a, b) => (a.yearEstablished || 9999) - (b.yearEstablished || 9999));
 
   if (devChip) {
@@ -368,9 +387,9 @@ function renderDeveloperCorner(traditionFiltered) {
         </div>` : '';
 
   container.innerHTML = `
-    <section id="developer-hub" class="developer-corner">
+    <section id="${DEVHUB_SECTION_ID}" class="developer-corner">
       <div class="dev-header">
-        <h2>⚡ Developer APIs</h2>
+        <h2>${categoryIconHtml(DEVHUB, 'section')} ${escapeHtml(DEVHUB.name)}</h2>
         <p>Open APIs and liturgical data endpoints across the Orthodox world.</p>
       </div>
 
@@ -465,7 +484,7 @@ function renderCatalog() {
         <section id="category-${category.id}" class="category-section">
           <div class="category-header">
             <div class="category-title-group">
-              <span class="category-icon">${category.icon}</span>
+              <span class="category-icon">${categoryIconHtml(category, 'section')}</span>
               <h2 class="category-title">${escapeHtml(category.name)}</h2>
               <span class="category-count">${categoryItems.length}</span>
             </div>
@@ -779,11 +798,6 @@ function setupLightboxEvents() {
 // Category Navigation & Scroll-Spy
 // ==========================================================================
 
-const SECTION_IDS = [
-  ...CATEGORIES.map(c => `category-${c.id}`),
-  'developer-hub'
-];
-
 function scrollToCategory(sectionId) {
   const targetEl = document.getElementById(sectionId);
   if (!targetEl) return;
@@ -905,17 +919,19 @@ function setupDelegatedEvents() {
 // App Initialization
 async function initApp() {
   clientOS = detectOS();
-  renderCategoryChips();
   setupDelegatedEvents();
   setupLightboxEvents();
 
   try {
-    const [res, tradRes] = await Promise.all([fetch('data/resources.json'), fetch('data/traditions.json')]);
+    const [res, metaRes] = await Promise.all([fetch('data/resources.json'), fetch('data/meta.json')]);
     if (!res.ok) throw new Error(`Failed to load resources.json (HTTP ${res.status})`);
-    if (!tradRes.ok) throw new Error(`Failed to load traditions.json (HTTP ${tradRes.status})`);
+    if (!metaRes.ok) throw new Error(`Failed to load meta.json (HTTP ${metaRes.status})`);
 
+    const meta = await metaRes.json();
     allResources = await res.json();
-    renderTraditionChips(await tradRes.json());
+    initCategories(meta.categories);
+    renderTraditionChips(meta);
+    renderCategoryChips();
     handleInitialQuery();
     setupTraditionBar();
     setupScrollSpy();

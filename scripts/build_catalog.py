@@ -2,21 +2,26 @@
 """
 OrthodoxApps catalog builder.
 
-Reads every apps/<tradition>.toml file, validates it, enriches each app with
-live App Store / Google Play data (rating, downloads, icon, screenshots), and
-writes the files the website loads:
+Reads apps/_categories.toml and every apps/<tradition>.toml file, validates
+them, enriches each app with live App Store / Google Play data (rating,
+downloads, icon, screenshots), and writes the files the website loads:
 
     data/resources.json   all apps
-    data/traditions.json  tradition list (filter chips), built from each file's [tradition] table
+    data/meta.json        traditions (filter chips) and categories (sections)
 
+Both are build outputs and are not committed; the deploy builds them.
 Store data is cached in data/store_cache.json. If a store can't be reached,
 the build falls back to the last good values instead of dropping them.
 
 Usage:
-    python3 scripts/build_catalog.py              # validate + fetch store data + write
-    python3 scripts/build_catalog.py --offline    # validate + write using cached store data only
-    python3 scripts/build_catalog.py --check      # validate only (used by the PR check); no network, no writes
-    python3 scripts/build_catalog.py --check --check-links   # also verify every link responds
+    python3 scripts/build_catalog.py                   # validate + fetch store data + write
+    python3 scripts/build_catalog.py --refresh-missing # fetch store data only for uncached apps
+    python3 scripts/build_catalog.py --strict-store    # fail if a store-linked app has no data at all
+    python3 scripts/build_catalog.py --offline         # validate + write using cached store data only
+    python3 scripts/build_catalog.py --check           # validate only; no network, no writes
+    python3 scripts/build_catalog.py --check --check-links                      # also verify every link
+    python3 scripts/build_catalog.py --check --check-links --base-ref origin/master
+        # PR mode: dead links fail only for entries added/changed since the ref; others are warnings
 
 Needs Python 3.11+ (tomllib) and nothing else.
 """
@@ -30,6 +35,7 @@ import json
 import math
 import os
 import re
+import subprocess
 import sys
 import tomllib
 import urllib.error
@@ -39,11 +45,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APPS_DIR = os.path.join(ROOT, "apps")
 DATA_DIR = os.path.join(ROOT, "data")
 CACHE_PATH = os.path.join(DATA_DIR, "store_cache.json")
+CATEGORIES_PATH = os.path.join(APPS_DIR, "_categories.toml")
+TEMPLATE_PATH = os.path.join(APPS_DIR, "_TEMPLATE.toml")
+README_PATH = os.path.join(ROOT, "README.md")
 
 FAMILIES = {"oriental": "Oriental Orthodox", "eastern": "Eastern Orthodox"}
 AUDIENCES = ("tradition", "oriental", "eastern", "orthodox", "christian")
-CATEGORIES = ("liturgy", "scripture", "patristics", "sermons", "apologetics",
-              "hymns", "calendar", "language", "games", "developer")
+CATEGORY_KEYS_REQUIRED = ("id", "name", "short_name", "icon")
+CATEGORY_KEYS_OPTIONAL = ("icon_svg", "kind")
+CATEGORY_SVGS = ("cross",)        # must match SVG_ICONS in js/app.js
+CATEGORY_KINDS = ("devhub",)
 LINK_KEYS = ("ios", "android", "web", "github", "docs")
 REQUIRED = ("id", "title", "subtitle", "developer", "audience", "categories", "description", "links")
 OPTIONAL = ("features", "since", "api", "screenshots", "icon", "tech_stack")
@@ -66,6 +77,81 @@ class Problems:
 
     def add(self, where, msg):
         self.errors.append(f"{where}: {msg}")
+
+
+def load_categories(problems):
+    """Load and validate apps/_categories.toml. Returns the categories in display order."""
+    rel = os.path.relpath(CATEGORIES_PATH, ROOT)
+    try:
+        with open(CATEGORIES_PATH, "rb") as f:
+            doc = tomllib.load(f)
+    except FileNotFoundError:
+        problems.add(rel, "file is missing")
+        return []
+    except tomllib.TOMLDecodeError as e:
+        problems.add(rel, f"invalid TOML: {e}")
+        return []
+
+    cats = doc.get("category", [])
+    if not cats:
+        problems.add(rel, "needs at least one [[category]]")
+    seen, devhubs = set(), 0
+    for i, c in enumerate(cats, 1):
+        where = f"{rel} (category #{i}{', ' + c['id'] if isinstance(c.get('id'), str) else ''})"
+        for k in CATEGORY_KEYS_REQUIRED:
+            if not isinstance(c.get(k), str) or not c[k].strip():
+                problems.add(where, f"'{k}' must be a non-empty string")
+        for k in set(c) - set(CATEGORY_KEYS_REQUIRED + CATEGORY_KEYS_OPTIONAL):
+            problems.add(where, f"unknown field '{k}'")
+        cid = c.get("id")
+        if isinstance(cid, str):
+            if not ID_RE.match(cid):
+                problems.add(where, "'id' must be lowercase kebab-case")
+            if cid in seen:
+                problems.add(where, f"duplicate id '{cid}'")
+            seen.add(cid)
+        # Icons are inserted into the page as text; keep them short and markup-free.
+        icon = c.get("icon")
+        if isinstance(icon, str) and (len(icon) > 4 or re.search(r"[<>&\"']", icon)):
+            problems.add(where, "'icon' must be a single emoji (no HTML)")
+        if "icon_svg" in c and c["icon_svg"] not in CATEGORY_SVGS:
+            problems.add(where, f"'icon_svg' must be one of {list(CATEGORY_SVGS)}")
+        if "kind" in c:
+            if c["kind"] not in CATEGORY_KINDS:
+                problems.add(where, f"'kind' must be one of {list(CATEGORY_KINDS)}")
+            devhubs += c["kind"] == "devhub"
+    if devhubs > 1:
+        problems.add(rel, "at most one category may have kind = \"devhub\"")
+    return cats
+
+
+def check_category_docs(categories, problems):
+    """Fail if a category is missing from the contributor docs, so they never drift."""
+    try:
+        with open(TEMPLATE_PATH, encoding="utf-8") as f:
+            template = f.read()
+        with open(README_PATH, encoding="utf-8") as f:
+            readme = f.read()
+    except FileNotFoundError as e:
+        problems.add(os.path.relpath(e.filename, ROOT), "file is missing")
+        return
+    listed = set(re.findall(r"^#\s{3}([a-z0-9-]+)\s{2,}", template, re.M))
+    for c in categories:
+        cid, name = c.get("id"), c.get("name")
+        if isinstance(cid, str) and cid not in listed:
+            problems.add("apps/_TEMPLATE.toml", f"category '{cid}' is not listed in the categories comment")
+        if isinstance(name, str) and name not in readme:
+            problems.add("README.md", f"category '{name}' is not listed under Features")
+
+
+def category_meta(c):
+    """The category as the website sees it (camelCase, optional keys omitted)."""
+    out = {"id": c["id"], "name": c["name"], "shortName": c["short_name"], "icon": c["icon"]}
+    if "icon_svg" in c:
+        out["iconSvg"] = c["icon_svg"]
+    if "kind" in c:
+        out["kind"] = c["kind"]
+    return out
 
 
 def load_tradition_files(problems):
@@ -117,7 +203,7 @@ def is_url(v):
     return isinstance(v, str) and re.match(r"^https?://[^\s]+$", v) is not None
 
 
-def validate_app(app, problems):
+def validate_app(app, category_ids, problems):
     w = app["_where"]
     for k in REQUIRED:
         if k not in app:
@@ -143,8 +229,8 @@ def validate_app(app, problems):
             problems.add(w, "'categories' must list 1 primary category, plus at most 1 secondary")
         else:
             for c in cats:
-                if c not in CATEGORIES:
-                    problems.add(w, f"unknown category '{c}' (allowed: {', '.join(CATEGORIES)})")
+                if c not in category_ids:
+                    problems.add(w, f"unknown category '{c}' (allowed: {', '.join(category_ids)})")
             if len(set(cats)) != len(cats):
                 problems.add(w, "'categories' has duplicates")
 
@@ -189,10 +275,10 @@ def validate_app(app, problems):
         problems.add(w, "'icon' must be an image URL or an existing file in the repo")
 
 
-def validate_all(traditions, apps, problems):
+def validate_all(traditions, apps, category_ids, problems):
     seen = {}
     for app in apps:
-        validate_app(app, problems)
+        validate_app(app, category_ids, problems)
         aid = app.get("id")
         if isinstance(aid, str):
             if aid in seen:
@@ -270,7 +356,8 @@ def fetch_play(package):
     return out
 
 
-def refresh_store_cache(apps, cache, offline):
+def refresh_store_cache(apps, cache, offline, refresh_missing=False):
+    """Update cache in place. Returns "store id: reason" for every store link left with no data."""
     jobs = {}
     for app in apps:
         links = app.get("links", {})
@@ -282,11 +369,13 @@ def refresh_store_cache(apps, cache, offline):
     for store in ("itunes", "play"):
         keep = {sid for (st, sid) in jobs if st == store}
         cache[store] = {k: v for k, v in cache.get(store, {}).items() if k in keep}
-    if offline:
-        return
+
+    to_fetch = {} if offline else {
+        k: fn for k, fn in jobs.items() if not (refresh_missing and k[1] in cache.get(k[0], {}))}
+    reasons = {}
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-        futures = {pool.submit(fn, key[1]): key for key, fn in jobs.items()}
+        futures = {pool.submit(fn, key[1]): key for key, fn in to_fetch.items()}
         for fut in concurrent.futures.as_completed(futures):
             store, sid = futures[fut]
             try:
@@ -296,6 +385,9 @@ def refresh_store_cache(apps, cache, offline):
             except Exception as e:  # keep the last good cached value
                 had = "using cached data" if sid in cache.get(store, {}) else "no cached data"
                 print(f"  ! {store} {sid}: {e} ({had})", file=sys.stderr)
+                reasons[(store, sid)] = str(e)
+    return [f"{store} {sid}: {reasons.get((store, sid), 'not in data/store_cache.json')}"
+            for (store, sid) in sorted(jobs) if sid not in cache.get(store, {})]
 
 
 # --------------------------------------------------------------------------
@@ -378,15 +470,48 @@ def build_resource(app, cache):
     return res
 
 
-def check_links(apps):
-    bad = []
-    urls = {(a["_where"], k, v) for a in apps for k, v in a.get("links", {}).items() if is_url(v)}
+def changed_app_ids(apps, base_ref, problems):
+    """Ids of apps that are new or edited compared to base_ref (a git ref such as origin/master)."""
+    try:
+        subprocess.run(["git", "rev-parse", "--verify", "--quiet", f"{base_ref}^{{commit}}"],
+                       cwd=ROOT, check=True, capture_output=True)
+    except (OSError, subprocess.CalledProcessError):
+        problems.add("--base-ref", f"git ref '{base_ref}' not found (in CI, check out with fetch-depth: 0)")
+        return set()
+
+    base = {}
+    for rel in sorted({a["_file"] for a in apps}):
+        shown = subprocess.run(["git", "show", f"{base_ref}:{rel}"], cwd=ROOT, capture_output=True)
+        if shown.returncode != 0:
+            continue  # file is new in this change, so all its apps count as changed
+        try:
+            doc = tomllib.loads(shown.stdout.decode("utf-8"))
+        except tomllib.TOMLDecodeError:
+            continue
+        for app in doc.get("app", []):
+            if isinstance(app.get("id"), str):
+                base[app["id"]] = app
+
+    def public(app):
+        return {k: v for k, v in app.items() if not k.startswith("_")}
+
+    return {a["id"] for a in apps if a.get("id") not in base or public(a) != base[a["id"]]}
+
+
+def check_links(apps, strict_ids=None):
+    """Probe every link. Returns (errors, warnings).
+
+    With strict_ids, only dead links in those apps are errors; the rest are warnings,
+    so one contributor's PR is never blocked by someone else's site going down.
+    """
+    urls = {(a["_where"], a["id"], k, v) for a in apps for k, v in a.get("links", {}).items() if is_url(v)}
 
     def probe(item):
-        where, k, url = item
+        where, _, k, url = item
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA}, method="GET")
-            urllib.request.urlopen(req, timeout=15).close()
+            with urllib.request.urlopen(req, timeout=15):
+                pass
         except urllib.error.HTTPError as e:
             if e.code in (404, 410):
                 return f"{where}: link '{k}' returns HTTP {e.code}: {url}"
@@ -395,24 +520,43 @@ def check_links(apps):
             return f"{where}: link '{k}' is unreachable ({e.__class__.__name__}): {url}"
         return None
 
+    items = sorted(urls)
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
-        bad = [r for r in pool.map(probe, sorted(urls)) if r]
-    return bad
+        results = list(pool.map(probe, items))
+    errors, warnings = [], []
+    for (_, app_id, _, _), msg in zip(items, results):
+        if msg:
+            (errors if strict_ids is None or app_id in strict_ids else warnings).append(msg)
+    return errors, warnings
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--check", action="store_true", help="validate only; no network, no writes")
     ap.add_argument("--check-links", action="store_true", help="with --check: also verify every link responds")
+    ap.add_argument("--base-ref", metavar="REF",
+                    help="with --check-links: only fail on dead links in apps added/changed since this git ref")
     ap.add_argument("--offline", action="store_true", help="don't contact the stores; use data/store_cache.json")
+    ap.add_argument("--refresh-missing", action="store_true", help="only fetch store data for apps not in data/store_cache.json")
+    ap.add_argument("--strict-store", action="store_true", help="fail if a store-linked app ends up with no store data")
     args = ap.parse_args()
 
     problems = Problems()
+    categories = load_categories(problems)
+    check_category_docs(categories, problems)
     traditions, apps = load_tradition_files(problems)
-    validate_all(traditions, apps, problems)
+    validate_all(traditions, apps, [c["id"] for c in categories if isinstance(c.get("id"), str)], problems)
+    warnings = []
     if args.check and args.check_links and not problems.errors:
-        problems.errors += check_links(apps)
+        strict_ids = changed_app_ids(apps, args.base_ref, problems) if args.base_ref else None
+        if not problems.errors:
+            if strict_ids is not None:
+                print(f"  checking links; failures count only for changed apps: {', '.join(sorted(strict_ids)) or '(none)'}")
+            errors, warnings = check_links(apps, strict_ids)
+            problems.errors += errors
 
+    for w in warnings:
+        print(f"  ! warning (not caused by this change): {w}", file=sys.stderr)
     if problems.errors:
         print(f"✗ Found {len(problems.errors)} problem(s):\n", file=sys.stderr)
         for e in problems.errors:
@@ -431,7 +575,13 @@ def main():
     if os.path.exists(CACHE_PATH):
         with open(CACHE_PATH, encoding="utf-8") as f:
             cache = json.load(f)
-    refresh_store_cache(apps, cache, args.offline)
+    missing_failures = refresh_store_cache(apps, cache, args.offline, args.refresh_missing)
+    if args.strict_store and missing_failures:
+        print(f"✗ {len(missing_failures)} store-linked app(s) have no store data (check the App Store / Google Play links):",
+              file=sys.stderr)
+        for m in missing_failures:
+            print(f"  - {m}", file=sys.stderr)
+        sys.exit(1)
 
     resources = [build_resource(a, cache) for a in apps]
     os.makedirs(DATA_DIR, exist_ok=True)
@@ -439,11 +589,12 @@ def main():
         json.dump(cache, f, indent=2, ensure_ascii=False, sort_keys=True)
     with open(os.path.join(DATA_DIR, "resources.json"), "w", encoding="utf-8") as f:
         json.dump(resources, f, indent=2, ensure_ascii=False)
-    with open(os.path.join(DATA_DIR, "traditions.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(DATA_DIR, "meta.json"), "w", encoding="utf-8") as f:
         json.dump({"families": [{"id": k, "name": v} for k, v in FAMILIES.items()],
-                   "traditions": traditions}, f, indent=2, ensure_ascii=False)
+                   "traditions": traditions,
+                   "categories": [category_meta(c) for c in categories]}, f, indent=2, ensure_ascii=False)
     no_img = [r["id"] for r in resources if not r["screenshots"]]
-    print(f"✓ Wrote data/resources.json ({len(resources)} apps) and data/traditions.json")
+    print(f"✓ Wrote data/resources.json ({len(resources)} apps) and data/meta.json")
     if no_img:
         print(f"  note: no screenshots for: {', '.join(no_img)}")
 
