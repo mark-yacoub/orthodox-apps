@@ -32,7 +32,7 @@ jobs:
             node --check "$tmp"
           done
 
-      - name: Check links (PR: only changed entries can fail)
+      - name: "Check links (PR: only changed entries can fail)"
         if: github.event_name == 'pull_request'
         run: python3 scripts/build_catalog.py --check --check-links --base-ref "origin/${{ github.base_ref }}"
 
