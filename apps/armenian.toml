@@ -8,9 +8,10 @@
 # =============================================================================
 
 [tradition]
-name   = "Armenian"
-family = "oriental"   # oriental | eastern
-color  = "#FB923C"
+name       = "Armenian"
+short_name = "Armenian"
+family     = "oriental"   # oriental | eastern
+color      = "#FB923C"
 
 
 [[app]]

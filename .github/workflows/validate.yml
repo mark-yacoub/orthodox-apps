@@ -24,7 +24,13 @@ jobs:
         run: python3 scripts/build_catalog.py --check
 
       - name: Check the site JavaScript parses
-        run: node --check js/app.js
+        run: |
+          tmp=$(mktemp --suffix=.mjs)
+          trap 'rm -f "$tmp"' EXIT
+          for f in js/*.js; do
+            cp "$f" "$tmp"
+            node --check "$tmp"
+          done
 
       - name: Check links (PR: only changed entries can fail)
         if: github.event_name == 'pull_request'

@@ -18,6 +18,7 @@ Usage:
     python3 scripts/build_catalog.py --refresh-missing # fetch store data only for uncached apps
     python3 scripts/build_catalog.py --strict-store    # fail if a store-linked app has no data at all
     python3 scripts/build_catalog.py --offline         # validate + write using cached store data only
+    python3 scripts/build_catalog.py --stamp-only      # stamp ?v=<hash> cache-busting queries only
     python3 scripts/build_catalog.py --check           # validate only; no network, no writes
     python3 scripts/build_catalog.py --check --check-links                      # also verify every link
     python3 scripts/build_catalog.py --check --check-links --base-ref origin/master
@@ -30,6 +31,7 @@ import argparse
 import concurrent.futures
 import datetime
 import glob
+import hashlib
 import html
 import json
 import math
@@ -44,27 +46,36 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APPS_DIR = os.path.join(ROOT, "apps")
 DATA_DIR = os.path.join(ROOT, "data")
+CSS_DIR = os.path.join(ROOT, "css")
+JS_DIR = os.path.join(ROOT, "js")
+INDEX_PATH = os.path.join(ROOT, "index.html")
 CACHE_PATH = os.path.join(DATA_DIR, "store_cache.json")
 CATEGORIES_PATH = os.path.join(APPS_DIR, "_categories.toml")
 TEMPLATE_PATH = os.path.join(APPS_DIR, "_TEMPLATE.toml")
 README_PATH = os.path.join(ROOT, "README.md")
 
-FAMILIES = {"oriental": "Oriental Orthodox", "eastern": "Eastern Orthodox"}
+FAMILIES = {
+    "oriental": {"name": "Oriental Orthodox", "shortName": "Oriental"},
+    "eastern": {"name": "Eastern Orthodox", "shortName": "Eastern"},
+}
 AUDIENCES = ("tradition", "oriental", "eastern", "orthodox", "christian")
 CATEGORY_KEYS_REQUIRED = ("id", "name", "short_name", "icon")
 CATEGORY_KEYS_OPTIONAL = ("icon_svg", "kind")
-CATEGORY_SVGS = ("cross",)        # must match SVG_ICONS in js/app.js
+CATEGORY_SVGS = ("cross",)        # must match SVG_ICONS in js/util.js
 CATEGORY_KINDS = ("devhub",)
 LINK_KEYS = ("ios", "android", "web", "github", "docs")
 REQUIRED = ("id", "title", "subtitle", "developer", "audience", "categories", "description", "links")
 OPTIONAL = ("features", "since", "api", "screenshots", "icon", "tech_stack")
 TRADITION_KEYS = ("name", "family", "color")
+TRADITION_KEYS_OPTIONAL = ("short_name",)
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 COLOR_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
 ITUNES_RE = re.compile(r"^https://apps\.apple\.com/(?:([a-z]{2})/)?.*/id(\d+)")
 PLAY_RE = re.compile(r"^https://play\.google\.com/store/apps/details\?(?:.*&)?id=([\w.]+)")
+JS_IMPORT_RE = re.compile(r"""(\b(?:from|import)\s+['"])(\./[^'"?]+\.js)(?:\?v=[0-9a-zA-Z_-]+)?(['"])""")
+HTML_ASSET_RE = re.compile(r"""((?:href|src)=['"])((?:css|js)/[^'"?]+\.(?:css|js))(?:\?v=[0-9a-zA-Z_-]+)?(['"])""")
 
 
 # --------------------------------------------------------------------------
@@ -177,14 +188,22 @@ def load_tradition_files(problems):
         for k in TRADITION_KEYS:
             if k not in t:
                 problems.add(rel, f"[tradition] is missing '{k}'")
+        for k in set(t) - set(TRADITION_KEYS + TRADITION_KEYS_OPTIONAL):
+            problems.add(rel, f"[tradition] has unknown field '{k}'")
+        if "name" in t and (not isinstance(t["name"], str) or not t["name"].strip()):
+            problems.add(rel, "[tradition].name must be a non-empty string")
+        if "short_name" in t and (not isinstance(t["short_name"], str) or not t["short_name"].strip()):
+            problems.add(rel, "[tradition].short_name must be a non-empty string")
         if t.get("family") not in FAMILIES:
             problems.add(rel, f"[tradition].family must be one of {list(FAMILIES)}")
         if "color" in t and not COLOR_RE.match(str(t["color"])):
             problems.add(rel, "[tradition].color must look like #RRGGBB")
         if not ID_RE.match(tid):
             problems.add(rel, "file name must be lowercase kebab-case, e.g. 'indian.toml'")
-        traditions.append({"id": tid, "name": t.get("name", tid), "family": t.get("family"),
-                           "color": t.get("color", "#94A3B8")})
+        name = t.get("name", tid)
+        short_name = t.get("short_name", name)
+        traditions.append({"id": tid, "name": name, "shortName": short_name,
+                           "family": t.get("family"), "color": t.get("color", "#94A3B8")})
 
         unknown_top = set(doc) - {"tradition", "app"}
         if unknown_top:
@@ -530,6 +549,58 @@ def check_links(apps, strict_ids=None):
     return errors, warnings
 
 
+# --------------------------------------------------------------------------
+# Asset cache-busting
+# --------------------------------------------------------------------------
+
+def strip_js_import_versions(text):
+    return JS_IMPORT_RE.sub(r"\g<1>\g<2>\g<3>", text)
+
+
+def compute_asset_hash():
+    """Return a short sha256 content hash over all CSS and JS assets (ignoring existing ?v= stamps)."""
+    h = hashlib.sha256()
+    css_paths = sorted(glob.glob(os.path.join(CSS_DIR, "*.css")))
+    js_paths = sorted(glob.glob(os.path.join(JS_DIR, "*.js")))
+    for path in css_paths + js_paths:
+        rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
+        with open(path, encoding="utf-8") as f:
+            content = f.read()
+        if path.endswith(".js"):
+            content = strip_js_import_versions(content)
+        h.update(rel.encode("utf-8"))
+        h.update(b"\0")
+        h.update(content.encode("utf-8"))
+        h.update(b"\0")
+    return h.hexdigest()[:10]
+
+
+def stamp_assets():
+    """Stamp ?v=<hash> onto CSS/JS references in index.html and relative imports in js/*.js."""
+    asset_hash = compute_asset_hash()
+    updated = 0
+
+    for path in sorted(glob.glob(os.path.join(JS_DIR, "*.js"))):
+        with open(path, encoding="utf-8") as f:
+            original = f.read()
+        stamped = JS_IMPORT_RE.sub(rf"\g<1>\g<2>?v={asset_hash}\g<3>", original)
+        if stamped != original:
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(stamped)
+            updated += 1
+
+    if os.path.isfile(INDEX_PATH):
+        with open(INDEX_PATH, encoding="utf-8") as f:
+            original = f.read()
+        stamped = HTML_ASSET_RE.sub(rf"\g<1>\g<2>?v={asset_hash}\g<3>", original)
+        if stamped != original:
+            with open(INDEX_PATH, "w", encoding="utf-8") as f:
+                f.write(stamped)
+            updated += 1
+
+    return asset_hash, updated
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--check", action="store_true", help="validate only; no network, no writes")
@@ -539,7 +610,14 @@ def main():
     ap.add_argument("--offline", action="store_true", help="don't contact the stores; use data/store_cache.json")
     ap.add_argument("--refresh-missing", action="store_true", help="only fetch store data for apps not in data/store_cache.json")
     ap.add_argument("--strict-store", action="store_true", help="fail if a store-linked app ends up with no store data")
+    ap.add_argument("--stamp-only", action="store_true",
+                    help="only stamp ?v=<hash> cache-busting queries in index.html and js/*.js")
     args = ap.parse_args()
+
+    if args.stamp_only:
+        asset_hash, updated = stamp_assets()
+        print(f"✓ Stamped asset version v={asset_hash} ({updated} file(s) updated)")
+        return
 
     problems = Problems()
     categories = load_categories(problems)
@@ -590,11 +668,12 @@ def main():
     with open(os.path.join(DATA_DIR, "resources.json"), "w", encoding="utf-8") as f:
         json.dump(resources, f, indent=2, ensure_ascii=False)
     with open(os.path.join(DATA_DIR, "meta.json"), "w", encoding="utf-8") as f:
-        json.dump({"families": [{"id": k, "name": v} for k, v in FAMILIES.items()],
+        json.dump({"families": [{"id": k, "name": v["name"], "shortName": v["shortName"]} for k, v in FAMILIES.items()],
                    "traditions": traditions,
                    "categories": [category_meta(c) for c in categories]}, f, indent=2, ensure_ascii=False)
+    asset_hash, updated = stamp_assets()
     no_img = [r["id"] for r in resources if not r["screenshots"]]
-    print(f"✓ Wrote data/resources.json ({len(resources)} apps) and data/meta.json")
+    print(f"✓ Wrote data/resources.json ({len(resources)} apps) and data/meta.json (assets v={asset_hash}, {updated} stamped)")
     if no_img:
         print(f"  note: no screenshots for: {', '.join(no_img)}")
 

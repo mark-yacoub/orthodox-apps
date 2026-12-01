@@ -8,9 +8,10 @@
 # =============================================================================
 
 [tradition]
-name   = "Coptic"
-family = "oriental"   # oriental | eastern
-color  = "#38BDF8"
+name       = "Coptic"
+short_name = "Coptic"
+family     = "oriental"   # oriental | eastern
+color      = "#38BDF8"
 
 
 [[app]]

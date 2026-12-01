@@ -8,9 +8,10 @@
 # =============================================================================
 
 [tradition]
-name   = "Greek / Byzantine"
-family = "eastern"   # oriental | eastern
-color  = "#60A5FA"
+name       = "Greek / Byzantine"
+short_name = "Greek"
+family     = "eastern"   # oriental | eastern
+color      = "#60A5FA"
 
 
 [[app]]

@@ -59,9 +59,10 @@ Create `apps/<name>.toml`, e.g. `apps/indian.toml`, starting with:
 
 ```toml
 [tradition]
-name   = "Indian / Malankara"
-family = "oriental"     # oriental | eastern
-color  = "#FACC15"
+name       = "Indian / Malankara"
+short_name = "Indian"   # optional; compact label for the sticky switcher (defaults to name)
+family     = "oriental" # oriental | eastern
+color      = "#FACC15"
 ```
 
 The new filter chip appears automatically.
@@ -79,7 +80,8 @@ apps/*.toml  ──►  scripts/build_catalog.py  ──►  data/resources.json
                      │  validates entries         data/meta.json        (traditions + categories; not committed)
                      │  fetches store data  ◄──►  data/store_cache.json (last good store data; committed)
                      │  picks up assets/icons/<id>.png, assets/screenshots/<id>/*
-index.html + js/app.js + css/style.css load data/*.json (a static site)
+                     │  stamps ?v=<hash> cache-busting queries in index.html & js/*.js
+index.html + js/*.js (ES modules) + css/style.css load data/*.json (a static site)
 ```
 
 **Filtering:** an app shows under its own tradition. If its audience is `oriental` or `eastern`, it also shows under every tradition in that family. If its audience is `orthodox` or `christian`, it shows everywhere.
@@ -94,6 +96,7 @@ Needs Python 3.11+ and nothing else:
 python3 scripts/build_catalog.py                    # validate, fetch store data, write data/*.json
 python3 scripts/build_catalog.py --refresh-missing  # fetch store data only for newly added apps
 python3 scripts/build_catalog.py --offline          # same, using cached store data
+python3 scripts/build_catalog.py --stamp-only       # stamp ?v=<hash> cache-busting queries only
 python3 scripts/build_catalog.py --check            # validate only
 python3 scripts/build_catalog.py --check --check-links --base-ref origin/master  # what the PR check runs
 python3 -m http.server 8080                         # open http://localhost:8080

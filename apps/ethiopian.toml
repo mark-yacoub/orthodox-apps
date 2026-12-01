@@ -8,9 +8,10 @@
 # =============================================================================
 
 [tradition]
-name   = "Ethiopian & Eritrean"
-family = "oriental"   # oriental | eastern
-color  = "#34D399"
+name       = "Ethiopian & Eritrean"
+short_name = "Ethiopian"
+family     = "oriental"   # oriental | eastern
+color      = "#34D399"
 
 
 [[app]]

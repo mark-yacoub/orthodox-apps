@@ -8,9 +8,10 @@
 # =============================================================================
 
 [tradition]
-name   = "Slavic / Russian"
-family = "eastern"   # oriental | eastern
-color  = "#C084FC"
+name       = "Slavic / Russian"
+short_name = "Slavic"
+family     = "eastern"   # oriental | eastern
+color      = "#C084FC"
 
 
 [[app]]

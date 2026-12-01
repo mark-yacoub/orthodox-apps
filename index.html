@@ -21,7 +21,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=dd95d20a25">
 </head>
 <body>
 
@@ -46,17 +46,32 @@
       </div>
     </header>
 
-    <!-- Tradition Filter Bar -->
-    <div class="tradition-bar-wrapper">
-      <div class="tradition-container">
-        <!-- Tradition chips are rendered by js/app.js from data/meta.json -->
-      </div>
-    </div>
-
-    <!-- Category Navigation Bar -->
+    <!-- Category Navigation Bar & Compact Sticky Tradition Switcher -->
     <nav class="category-bar-wrapper" id="category-bar-wrapper" aria-label="Categories">
-      <div class="category-container" id="category-container">
-        <!-- Category chips are rendered by js/app.js from data/meta.json -->
+      <div class="sticky-bar-inner">
+        <div class="sticky-tradition-slot" id="sticky-tradition-slot" inert>
+          <button
+            type="button"
+            class="sticky-tradition-btn"
+            id="sticky-tradition-btn"
+            aria-haspopup="dialog"
+            aria-expanded="false"
+            aria-controls="tradition-panel"
+          >
+            <span class="sticky-tradition-dot" id="sticky-tradition-dot" aria-hidden="true"></span>
+            <span class="sticky-tradition-label" id="sticky-tradition-label">All</span>
+            <svg class="sticky-tradition-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <span class="sticky-divider" aria-hidden="true"></span>
+        </div>
+
+        <div class="category-scroll-wrap" id="category-scroll-wrap">
+          <div class="category-container" id="category-container">
+            <!-- Category chips are rendered by js/categories.js from data/meta.json -->
+          </div>
+        </div>
       </div>
     </nav>
   </div>
@@ -68,13 +83,15 @@
       <a href="https://github.com/mark-yacoub/orthodox-apps#add-your-app" target="_blank" rel="noopener noreferrer">Add your app &rarr;</a>
     </p>
 
+    <section class="tradition-hero" id="tradition-hero" aria-label="Browse by Orthodox tradition"></section>
+
     <div id="catalog-container">
-      <!-- Dynamically rendered by js/app.js -->
+      <!-- Dynamically rendered by js/catalog.js -->
     </div>
 
     <!-- Developer APIs -->
     <div id="developer-corner-container">
-      <!-- Dynamically rendered by js/app.js -->
+      <!-- Dynamically rendered by js/devhub.js -->
     </div>
   </main>
 
@@ -92,10 +109,13 @@
     </div>
   </footer>
 
+  <!-- Responsive Tradition Selector Overlay (Desktop Popover / Mobile Bottom Sheet) -->
+  <div id="tradition-overlay" class="tradition-overlay" inert></div>
+
   <!-- Fullscreen Screenshot Lightbox Carousel Modal -->
   <div id="lightbox-modal" class="lightbox-modal" tabindex="-1" aria-hidden="true" role="dialog" aria-modal="true"></div>
 
   <!-- App Bootstrap -->
-  <script src="js/app.js"></script>
+  <script type="module" src="js/main.js?v=dd95d20a25"></script>
 </body>
 </html>
